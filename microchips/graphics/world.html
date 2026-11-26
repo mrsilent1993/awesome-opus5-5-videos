@@ -1,0 +1,359 @@
+<template id="three-tpl">
+  <div data-composition-id="world-comp" data-width="1920" data-height="1080" data-duration="64.23">
+    <canvas id="webgl" width="1920" height="1080" data-layout-allow-overflow style="position:absolute;inset:0;width:100%;height:100%"></canvas>
+    <script>
+      const studio = Studio3D.create("world-comp", "#webgl", { fogDensity: 0.008 });
+      const { THREE, materials: M, smoothstep: ss, env, lerp } = studio;
+      studio.camera.near = 0.008;
+      const TAU = Math.PI * 2;
+      const D = studio.duration;
+      const rng = studio.seededRng(7);
+      const dummy = new THREE.Object3D();
+      const V = (x, y, z) => new THREE.Vector3(x, y, z);
+      const AX = -14, BX = -7;                 // station centers: A sand, B crucible, C wafer (x=0)
+      const sb = (t, a, b) => ss(a, b, t);
+
+      // ---------- chip (used at start and end) ----------
+      function makeChip() {
+        const g = new THREE.Group();
+        g.add(new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.16, 1.6), M.titaniumDark({ color: 0x0f172a })));
+        const ct = studio.createCanvasTexture(512, 512, (c, w, h) => {
+          const r = studio.seededRng(3);
+          c.fillStyle = "#0b1220"; c.fillRect(0, 0, w, h);
+          c.strokeStyle = "#fbbf24"; c.lineWidth = 3;
+          for (let i = 0; i < 70; i++) {
+            const side = i % 4, u = 60 + r() * 392;
+            let x = side === 0 ? u : side === 1 ? 500 : side === 2 ? u : 12, y = side === 0 ? 12 : side === 1 ? u : side === 2 ? 500 : u;
+            c.beginPath(); c.moveTo(x, y);
+            const mx = 256 + (x - 256) * 0.55, my = 256 + (y - 256) * 0.55;
+            c.lineTo(side % 2 ? mx : x, side % 2 ? y : my); c.lineTo(256 + (x - 256) * 0.32, 256 + (y - 256) * 0.32); c.stroke();
+          }
+          const grd = c.createRadialGradient(256, 256, 10, 256, 256, 120);
+          grd.addColorStop(0, "#a5f3fc"); grd.addColorStop(1, "#0e7490");
+          c.fillStyle = grd; c.fillRect(176, 176, 160, 160);
+          c.strokeStyle = "#e0f2fe"; c.lineWidth = 4; c.strokeRect(176, 176, 160, 160);
+        });
+        const top = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5), new THREE.MeshBasicMaterial({ map: ct.texture, toneMapped: false, color: new THREE.Color(1.35, 1.35, 1.35) }));
+        top.rotation.x = -Math.PI / 2; top.position.y = 0.081; g.add(top);
+        const pinMat = M.vaultGold();
+        for (let s = 0; s < 4; s++) for (let i = 0; i < 10; i++) {
+          const p = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.04, 0.22), pinMat);
+          const u = -0.63 + i * 0.14, a = s * Math.PI / 2;
+          p.position.set(Math.cos(a) * 0.9 - Math.sin(a) * u, -0.05, Math.sin(a) * 0.9 + Math.cos(a) * u);
+          p.rotation.y = -a + Math.PI / 2; g.add(p);
+        }
+        return g;
+      }
+      const chipA = makeChip(); chipA.position.set(AX, 1.2, 0); studio.scene.add(chipA);
+      const chipC = makeChip(); chipC.visible = false; studio.scene.add(chipC);
+
+      // ---------- sand grains ----------
+      const NS = 700;
+      const sandMat = new THREE.MeshStandardMaterial({ color: 0xd9b77a, roughness: 0.85, metalness: 0.05, emissive: 0x000000 });
+      const sand = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.038, 0), sandMat, NS);
+      const sStart = [], sEnd = [], sDelay = [], sOut = [];
+      for (let i = 0; i < NS; i++) {
+        sStart.push(V(AX + (rng() - 0.5) * 1.6, 1.2 + (rng() - 0.5) * 0.16, (rng() - 0.5) * 1.6));
+        const r = 1.35 * Math.sqrt(rng()), a = rng() * TAU;
+        sEnd.push(V(AX + Math.cos(a) * r, -1.0 + 0.95 * (1 - r / 1.35) * rng(), Math.sin(a) * r));
+        sDelay.push(rng() * 0.7);
+        sOut.push(V(Math.cos(a), 0.6 + rng(), Math.sin(a)));
+      }
+      studio.scene.add(sand);
+      const furnace = new THREE.Mesh(new THREE.TorusGeometry(1.55, 0.06, 12, 96), M.emissiveGlow(0xff6a1a, 2.4, { transparent: true, opacity: 0 }));
+      furnace.rotation.x = Math.PI / 2; furnace.position.set(AX, -1.0, 0); studio.scene.add(furnace);
+      const fLight = new THREE.PointLight(0xff7a2a, 0, 8, 1.6); fLight.position.set(AX, -0.3, 0.8); studio.scene.add(fLight);
+      const chunk = new THREE.Mesh(new THREE.IcosahedronGeometry(0.6, 1), M.titaniumBrushed({ color: 0x8b95a5, flatShading: true }));
+      chunk.position.set(AX, -0.4, 0); studio.scene.add(chunk);
+
+      // ---------- crucible + ingot ----------
+      const crucProf = [[0, -1.0], [1.2, -1.0], [1.32, -0.9], [1.32, 0.05], [1.26, 0.05], [1.26, -0.92], [0, -0.92]].map(p => new THREE.Vector2(p[0], p[1]));
+      const crucible = new THREE.Mesh(new THREE.LatheGeometry(crucProf, 80), M.sapphireGlass({ color: 0xcbd5e1, emissive: 0x111827, opacity: 0.55 }));
+      crucible.position.set(BX, 0, 0); studio.scene.add(crucible);
+      const melt = new THREE.Mesh(new THREE.CircleGeometry(1.24, 64), M.emissiveGlow(0xff7a1a, 1.8, { transparent: true, opacity: 0 }));
+      melt.rotation.x = -Math.PI / 2; melt.position.set(BX, -0.15, 0); studio.scene.add(melt);
+      const mLight = new THREE.PointLight(0xff8a3a, 0, 9, 1.5); mLight.position.set(BX, 0.6, 1.2); studio.scene.add(mLight);
+      const SURF = -0.15;
+      const ingot = new THREE.Group(); ingot.position.set(BX, 1, 0); studio.scene.add(ingot);
+      const siMat = M.titaniumBrushed({ color: 0x9aa3b0, transparent: true, opacity: 1 });
+      const body = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 1, 64), siMat);
+      const neck = new THREE.Mesh(new THREE.ConeGeometry(0.62, 0.35, 64), siMat);
+      const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 4, 16), M.chromeMirror());
+      ingot.add(body, neck, rod);
+      const growRing = new THREE.Mesh(new THREE.TorusGeometry(0.66, 0.03, 10, 80), M.emissiveGlow(0xffb347, 2.5, { transparent: true, opacity: 0 }));
+      growRing.rotation.x = Math.PI / 2; growRing.position.set(BX, SURF + 0.02, 0); studio.scene.add(growRing);
+
+      // ---------- wafers sliced off ----------
+      const NW = 6, wafers = [];
+      for (let k = 0; k < NW; k++) {
+        const w = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.035, 80), M.chromeMirror({ color: 0x8e9bb5, roughness: 0.18, transparent: true, opacity: 1 }));
+        w.visible = false; studio.scene.add(w); wafers.push(w);
+      }
+      const saw = new THREE.Mesh(new THREE.TorusGeometry(0.78, 0.022, 10, 90), M.emissiveGlow(0x67e8f9, 2.6, { transparent: true, opacity: 0 }));
+      studio.scene.add(saw);
+
+      // ---------- station C: dies + coating + scanner ----------
+      const SP = 0.36, R = 2.72, dies = [];
+      for (let i = -8; i <= 8; i++) for (let j = -8; j <= 8; j++) {
+        const x = i * SP, z = j * SP;
+        if (Math.hypot(Math.abs(x) + SP / 2, Math.abs(z) + SP / 2) < R + 0.12) dies.push({ x, z, r: Math.hypot(x, z), center: i === 0 && j === 0 });
+      }
+      const dieMat = new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 0.5, roughness: 0.4, envMap: studio.scene.environment, envMapIntensity: 0.45 });
+      const dieMesh = new THREE.InstancedMesh(new THREE.BoxGeometry(0.33, 0.014, 0.33), dieMat, dies.length);
+      const dieBase = [new THREE.Color(0x1d4ed8), new THREE.Color(0x0e7490), new THREE.Color(0x6d28d9)];
+      dies.forEach((d, i) => { d.col = dieBase[i % 3].clone().lerp(new THREE.Color(0x0f172a), 0.55); dieMesh.setColorAt(i, d.col); });
+      studio.scene.add(dieMesh);
+      const coatMat = new THREE.MeshStandardMaterial({ color: 0xb45309, transparent: true, opacity: 0, roughness: 0.5, metalness: 0.1, emissive: 0x451a03, emissiveIntensity: 0.3, depthWrite: false });
+      const coat = new THREE.Mesh(new THREE.CylinderGeometry(2.86, 2.86, 0.012, 96), coatMat); coat.position.y = 0.035; studio.scene.add(coat);
+      const scanner = new THREE.Group(); studio.scene.add(scanner);
+      const bar = new THREE.Mesh(new THREE.BoxGeometry(6.6, 0.34, 0.6), M.titaniumDark()); bar.position.y = 2.2; scanner.add(bar);
+      const maskTex = studio.createCanvasTexture(1024, 96, (c, w, h) => {
+        c.fillStyle = "#0b1220"; c.fillRect(0, 0, w, h); c.fillStyle = "#c4b5fd";
+        for (let x = 6; x < w; x += 22) for (let y = 6; y < h; y += 22) { c.fillRect(x, y, 12, 4); c.fillRect(x, y + 8, 4, 8); }
+      });
+      const mask = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 0.6), new THREE.MeshBasicMaterial({ map: maskTex.texture, toneMapped: false, transparent: true, opacity: 0.95, side: THREE.DoubleSide }));
+      mask.rotation.x = -Math.PI / 2; mask.position.y = 1.62; scanner.add(mask);
+      const sheet = new THREE.Mesh(new THREE.PlaneGeometry(6.3, 1.55), M.emissiveGlow(0xa78bfa, 2.0, { transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+      sheet.position.y = 0.82; scanner.add(sheet);
+
+      // ---------- micro world on the center die ----------
+      const micro = new THREE.Group(); micro.position.set(0, 0.05, 0); micro.scale.setScalar(0.032); studio.scene.add(micro);
+      { const plate = new THREE.Mesh(new THREE.BoxGeometry(10, 0.4, 10), M.titaniumDark({ color: 0x1e293b })); plate.position.y = -0.2; micro.add(plate); }
+      const fins = [], gates = [], slabs = [], wires = [];
+      const finMat = M.titaniumBrushed({ color: 0x94a3b8 });
+      for (let i = 0; i < 6; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.6, 1, 8.6), finMat); f.position.x = -4 + i * 1.6; micro.add(f); fins.push(f); }
+      const gateMat = new THREE.MeshStandardMaterial({ color: 0x475569, metalness: 0.7, roughness: 0.3, emissive: 0x22c55e, emissiveIntensity: 0, envMap: studio.scene.environment });
+      for (let i = 0; i < 4; i++) { const g = new THREE.Mesh(new THREE.BoxGeometry(9.2, 1.4, 0.55), gateMat.clone()); g.position.z = -3 + i * 2; micro.add(g); gates.push(g); }
+      const NA = 140, atomMesh = new THREE.InstancedMesh(new THREE.SphereGeometry(0.09, 8, 6), M.emissiveGlow(0x67e8f9, 2.4), NA);
+      const atomP = []; for (let i = 0; i < NA; i++) atomP.push([(rng() - 0.5) * 9, (rng() - 0.5) * 9, rng() * 0.8]);
+      micro.add(atomMesh);
+      for (let i = 0; i < 5; i++) {
+        const s = new THREE.Mesh(new THREE.BoxGeometry(10, 0.3, 10), new THREE.MeshPhysicalMaterial({ color: i % 2 ? 0x60a5fa : 0xa78bfa, transparent: true, opacity: 0, roughness: 0.1, metalness: 0.1, clearcoat: 1, depthWrite: false }));
+        s.position.y = 2.0 + i * 0.8; micro.add(s); slabs.push(s);
+      }
+      const cuMat = new THREE.MeshStandardMaterial({ color: 0xc2703d, metalness: 0.95, roughness: 0.25, emissive: 0xf97316, emissiveIntensity: 0, envMap: studio.scene.environment, envMapIntensity: 1.4 });
+      for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) {
+        const along = i % 2 === 0;
+        const w = new THREE.Mesh(new THREE.BoxGeometry(along ? 9.4 : 0.28, 0.28, along ? 0.28 : 9.4), cuMat);
+        const off = -3.6 + j * 1.8;
+        w.position.set(along ? 0 : off, 2.15 + i * 0.8, along ? off : 0);
+        w.userData = { along, i, j }; micro.add(w); wires.push(w);
+      }
+
+      // ---------- plaques ----------
+      const PL = [];
+      function plaque(text, pos, t0, t1, width, border) {
+        const m = studio.makePlaque(text, { width: width || 2.6, border: border || "#38BDF8" });
+        m.material.opacity = 0; m.userData.home = V(...pos); studio.scene.add(m); PL.push([m, t0, t1]);
+        return m;
+      }
+      plaque("BILLIONS OF SWITCHES", [AX, 2.35, 0], 1.3, 3.9, 3.6);
+      plaque("SAND", [AX, 0.9, 0], 4.7, 7.3, 1.5, "#E5B85C");
+      plaque("99.9999999% PURE", [AX, 1.25, 0], 10.4, 13.7, 3.2, "#94A3B8");
+      plaque("SEED CRYSTAL", [BX, 2.9, 0], 15.9, 17.6, 2.6, "#FBBF24");
+      plaque("SILICON INGOT", [BX, 3.9, 0], 19.6, 22.2, 2.8);
+      plaque("SILICON WAFERS", [BX + 1.6, 3.4, 0], 23.5, 26.0, 2.9);
+      plaque("MIRROR FINISH", [0, 1.3, 0], 27.0, 28.9, 2.8, "#C7D2FE");
+      plaque("CLEANROOM", [0, 2.4, 0], 28.6, 32.0, 2.4, "#E2E8F0");
+      plaque("LIGHT-SENSITIVE COATING", [0, 1.7, 0], 32.6, 35.0, 4.2, "#F59E0B");
+      plaque("ULTRAVIOLET LITHOGRAPHY", [0, 3.4, -1.0], 35.5, 38.7, 4.4, "#A78BFA");
+      plaque("THINNER THAN A HAIR", [0, 3.0, 0], 39.0, 41.9, 3.6, "#A78BFA");
+      plaque("ETCH", [0, 0.17, 0], 42.3, 43.5, 0.09, "#38BDF8");
+      plaque("ADD ATOMS", [0, 0.2, 0], 43.6, 45.2, 0.14, "#67E8F9");
+      plaque("LAYER AFTER LAYER", [0, 0.27, 0], 45.6, 47.6, 0.2, "#A78BFA");
+      plaque("HUNDREDS OF STEPS", [0, 0.27, 0], 47.9, 49.5, 0.2, "#38BDF8");
+      plaque("~3 MONTHS", [0, 0.27, 0], 49.6, 50.9, 0.13, "#38BDF8");
+      plaque("TRANSISTOR = SWITCH", [0, 0.25, 0], 51.0, 54.2, 0.2, "#22C55E");
+      plaque("COPPER WIRING", [0, 0.27, 0], 54.9, 57.9, 0.17, "#F97316");
+      plaque("TESTED", [0, 2.0, 0], 59.2, 60.2, 1.8, "#22C55E");
+      plaque("CUT INTO CHIPS", [0, 2.0, 0], 60.2, 61.8, 2.8, "#38BDF8");
+      plaque("FROM SAND TO CHIP", [0, 2.3, 0], 62.1, D + 1, 3.4, "#E5B85C");
+
+      // ---------- camera ----------
+      studio.setCameraPath([
+        { t: 0.0, pos: [AX + 1.9, 2.1, 2.9], target: [AX, 1.1, 0], fov: 40 },
+        { t: 3.4, pos: [AX + 1.5, 1.7, 2.5], target: [AX, 1.1, 0], fov: 40 },
+        { t: 6.0, pos: [AX + 3.4, 2.4, 5.0], target: [AX, -0.3, 0], fov: 40 },
+        { t: 9.6, pos: [AX + 1.9, 1.4, 3.5], target: [AX, -0.4, 0], fov: 40 },
+        { t: 13.2, pos: [AX + 3.0, 2.6, 6.2], target: [AX + 3.6, 0, 0], fov: 42 },
+        { t: 15.4, pos: [BX + 2.6, 2.2, 5.0], target: [BX, 0.4, 0], fov: 40 },
+        { t: 18.6, pos: [BX + 3.2, 2.8, 6.0], target: [BX, 1.4, 0], fov: 40 },
+        { t: 21.2, pos: [BX + 3.0, 3.6, 6.6], target: [BX, 2.1, 0], fov: 40 },
+        { t: 24.2, pos: [BX + 3.6, 3.2, 5.4], target: [BX + 1.2, 2.0, 0], fov: 40 },
+        { t: 26.6, pos: [-2.4, 5.0, 6.8], target: [-0.8, 0.4, 0], fov: 42 },
+        { t: 29.0, pos: [2.8, 5.4, 6.4], target: [0, 0, 0], fov: 42 },
+        { t: 33.4, pos: [4.8, 3.8, 4.6], target: [0, 0.1, 0], fov: 40 },
+        { t: 37.0, pos: [4.2, 5.0, 4.0], target: [0, 0.6, 0], fov: 42 },
+        { t: 40.8, pos: [1.6, 2.8, 2.4], target: [0, 0.05, 0], fov: 40 },
+        { t: 42.6, pos: [0.36, 0.36, 0.52], target: [0, 0.07, 0], fov: 40 },
+        { t: 46.4, pos: [0.42, 0.34, 0.36], target: [0, 0.09, 0], fov: 40 },
+        { t: 50.4, pos: [0.28, 0.30, 0.48], target: [0, 0.1, 0], fov: 40 },
+        { t: 54.2, pos: [0.36, 0.24, 0.34], target: [0, 0.11, 0], fov: 40 },
+        { t: 57.6, pos: [0.46, 0.38, 0.44], target: [0, 0.1, 0], fov: 40 },
+        { t: 59.6, pos: [3.4, 5.4, 4.8], target: [0, 0, 0], fov: 42 },
+        { t: 62.0, pos: [2.8, 3.4, 4.8], target: [0, 0.8, 0], fov: 42 },
+        { t: 64.23, pos: [1.8, 2.6, 4.2], target: [0, 1.0, 0], fov: 42 }
+      ]);
+
+      const cGreen = new THREE.Color(0x22c55e), tmpC = new THREE.Color();
+
+      studio.onTick((t) => {
+        // --- s01/s02: chip dissolves into sand, sand melts into silicon ---
+        const dis = sb(t, 3.4, 4.6);
+        chipA.visible = dis < 0.999;
+        chipA.scale.setScalar(1 - 0.85 * dis);
+        chipA.rotation.y = 0.5 + t * 0.35;
+        chipA.position.y = 1.2 + 0.08 * Math.sin(t * 1.6);
+        const meltA = sb(t, 8.0, 10.0);
+        for (let i = 0; i < NS; i++) {
+          const p = sb(t, 3.6 + sDelay[i], 5.0 + sDelay[i]);
+          dummy.position.lerpVectors(sStart[i], sEnd[i], p).addScaledVector(sOut[i], Math.sin(Math.PI * p) * 0.7);
+          if (meltA > 0) dummy.position.lerp(V(AX, -0.45, 0), meltA * (0.5 + 0.5 * (i % 5) / 4));
+          const vis = t >= 3.5 + sDelay[i] * 0.5 ? 1 : 0;
+          dummy.scale.setScalar(vis * (1 - meltA));
+          dummy.rotation.set(i, i * 0.7 + t * 0.4, 0);
+          dummy.updateMatrix(); sand.setMatrixAt(i, dummy.matrix);
+        }
+        sand.instanceMatrix.needsUpdate = true;
+        const heat = env(t, 7.3, 14.4, 0.8, 0.6);
+        furnace.material.opacity = heat; fLight.intensity = heat * 3.0;
+        sandMat.emissive.setRGB(1.0, 0.35, 0.05).multiplyScalar(heat * 0.9);
+        // chunk forms, then flies to the crucible
+        const chunkGrow = sb(t, 8.8, 10.4), fly = sb(t, 13.8, 14.8);
+        chunk.visible = chunkGrow > 0.01 && fly < 0.99;
+        chunk.scale.setScalar(chunkGrow * (1 - 0.7 * fly));
+        chunk.position.set(lerp(AX, BX, fly), -0.4 + Math.sin(Math.PI * fly) * 2.2 + fly * 0.4, 0);
+        chunk.rotation.set(t * 0.4, t * 0.6, 0);
+
+        // --- s03: melt + pull ingot ---
+        const molten = env(t, 14.5, 22.6, 0.6, 0.8);
+        melt.material.opacity = molten; mLight.intensity = molten * 3.2;
+        const seedDown = sb(t, 15.3, 16.3), pull = sb(t, 17.3, 21.0);
+        let tip = lerp(lerp(4.2, SURF + 0.05, seedDown), 3.4, pull);
+        const rot = sb(t, 21.5, 22.6);          // ingot turns horizontal
+        const len = Math.max(0.001, (tip - SURF) - 0.35);
+        const grown = pull > 0.02;
+        growRing.material.opacity = env(t, 17.4, 21.2, 0.3, 0.4) * (0.7 + 0.3 * Math.sin(t * 9));
+        // sliced length reduction
+        let sliced = 0; for (let k = 0; k < NW; k++) if (t >= 22.6 + k * 0.32) sliced++;
+        const bodyLen = grown ? Math.max(0.01, len - sliced * 0.09) : 0.001;
+        const total = (grown ? bodyLen + 0.35 : 0);
+        // ingot local frame: +y up toward seed. center at mid of body+neck
+        body.visible = neck.visible = grown;
+        body.scale.y = bodyLen; body.position.y = -total / 2 + bodyLen / 2;
+        neck.position.y = -total / 2 + bodyLen + 0.175;
+        rod.position.y = -total / 2 + bodyLen + 0.35 + 2.0; rod.visible = rot < 0.3;
+        if (!grown) { rod.position.y = 2.0; }
+        const centerY = grown ? SURF + total / 2 + (pull > 0 ? 0 : 0) : tip;
+        const liftY = lerp(centerY, 2.1, rot);
+        ingot.position.set(BX, grown ? liftY : tip, 0);
+        if (!grown) { rod.position.y = 2.0; }
+        ingot.rotation.set(0, t * 0.5 * (1 - rot), rot * Math.PI / 2);
+        siMat.opacity = 1 - sb(t, 25.0, 26.0);
+        ingot.visible = siMat.opacity > 0.01;
+        // body bottom end in world (axis -> -x after rotation, so bottom end points +x)
+        const endX = BX + total / 2;
+        saw.visible = true;
+        saw.material.opacity = env(t, 22.3, 24.9, 0.2, 0.3) * (0.75 + 0.25 * Math.sin(t * 30));
+        saw.position.set(endX + 0.02, 2.1, 0); saw.rotation.set(0, Math.PI / 2, t * 4);
+        for (let k = 0; k < NW; k++) {
+          const w = wafers[k], tk = 22.6 + k * 0.32;
+          w.visible = t >= tk;
+          if (!w.visible) continue;
+          const out = sb(t, tk, tk + 0.5);
+          const slot = (NW - 1 - k);
+          const baseX = endX + 0.12 + out * (0.25 + slot * 0.22) + (k === 0 ? 0 : 0);
+          if (k === 0) {
+            const hero = sb(t, 25.0, 27.4);
+            w.position.set(lerp(baseX + (NW - 1) * 0.0, 0, hero), lerp(2.1, 0, hero) + Math.sin(Math.PI * hero) * 1.6, 0);
+            w.rotation.set(0, 0, (1 - hero) * Math.PI / 2);
+            w.scale.set(lerp(1, 4.62, hero), lerp(1, 1.3, hero), lerp(1, 4.62, hero));
+            w.material.opacity = 1 - sb(t, 60.0, 61.0);
+          } else {
+            w.position.set(baseX, 2.1, 0); w.rotation.set(0, 0, Math.PI / 2); w.scale.setScalar(1);
+            w.material.opacity = 1 - sb(t, 25.2, 26.2);
+            w.visible = w.material.opacity > 0.01;
+          }
+        }
+        // mirror-finish shimmer on hero wafer
+        wafers[0].material.emissive = wafers[0].material.emissive || new THREE.Color();
+        wafers[0].material.emissive.setRGB(0.5, 0.55, 0.8).multiplyScalar(env(t, 27.0, 28.6, 0.3, 0.6) * 0.25);
+
+        // --- s05: coating + scan exposure ---
+        coatMat.opacity = sb(t, 32.9, 34.0) * 0.45 * (1 - 0.65 * sb(t, 35.4, 41.2)) * (1 - sb(t, 59.9, 60.6));
+        const scanIn = sb(t, 34.0, 35.0), scanOut = sb(t, 41.2, 42.0);
+        scanner.visible = scanIn > 0.01 && scanOut < 0.99;
+        const scanZ = lerp(-3.1, 3.1, sb(t, 35.4, 41.0));
+        scanner.position.set(0, lerp(4.5, 0, scanIn) + scanOut * 4.5, scanZ);
+        sheet.material.opacity = env(t, 35.35, 41.1, 0.12, 0.2) * (0.6 + 0.4 * Math.sin(t * 22));
+        const test = (r) => env(t, 59.1 + r * 0.12, 59.9 + r * 0.12, 0.15, 0.35);
+        const spread = 1 + 0.32 * sb(t, 59.9, 60.9);
+        for (let i = 0; i < dies.length; i++) {
+          const d = dies[i];
+          const ex = t >= 35.4 && d.z + 0.18 < scanZ ? 1 : sb(t, 41.0, 41.3) * (t > 41 ? 1 : 0);
+          const exposed = Math.max(ex, t > 41.3 ? 1 : 0);
+          let sc = exposed;
+          if (d.center && t > 61.4) sc = 0;
+          dummy.position.set(d.x * spread, 0.036 + 0.006 + sb(t, 59.9, 60.9) * 0.02 * (d.r % 1), d.z * spread);
+          dummy.rotation.set(0, 0, 0);
+          dummy.scale.set(sc, sc || 0.0001, sc); dummy.updateMatrix(); dieMesh.setMatrixAt(i, dummy.matrix);
+          tmpC.copy(d.col).lerp(cGreen, test(d.r));
+          dieMesh.setColorAt(i, tmpC);
+        }
+        dieMesh.instanceMatrix.needsUpdate = true; dieMesh.instanceColor.needsUpdate = true;
+
+        // --- s06/s07: micro world ---
+        micro.visible = t > 40.5 && t < 59.4;
+        for (let i = 0; i < fins.length; i++) {
+          const g = sb(t, 42.3 + i * 0.12, 43.1 + i * 0.12);
+          fins[i].scale.y = Math.max(0.001, g); fins[i].position.y = g / 2;
+        }
+        for (let i = 0; i < gates.length; i++) {
+          const g = sb(t, 43.7 + i * 0.18, 44.5 + i * 0.18);
+          gates[i].position.y = 0.7 + (1 - g) * 4; gates[i].visible = g > 0.01;
+          // switch on/off pulses
+          let on = 0;
+          if (t > 52.5 && t < 53.9) on = 1;
+          else if (t >= 53.9 && t < 54.4) on = 0;
+          else if (t >= 54.4) on = 0.5 + 0.5 * Math.sin((t - 54.4) * 7 + i * 1.4);
+          gates[i].material.emissiveIntensity = on * 1.6 * (t > 52.4 ? 1 : 0);
+        }
+        for (let i = 0; i < NA; i++) {
+          const a = atomP[i], p = sb(t, 43.6 + a[2], 44.4 + a[2]);
+          dummy.position.set(a[0], lerp(7, 1.05, p), a[1]);
+          const vis = p > 0 && p < 1 ? 1 : 0;
+          dummy.scale.setScalar(vis * (1 - sb(t, 45.0, 45.6))); dummy.rotation.set(0, 0, 0);
+          dummy.updateMatrix(); atomMesh.setMatrixAt(i, dummy.matrix);
+        }
+        atomMesh.instanceMatrix.needsUpdate = true;
+        for (let i = 0; i < slabs.length; i++) {
+          const g = sb(t, 45.3 + i * 0.45, 45.9 + i * 0.45);
+          slabs[i].material.opacity = g * 0.3 * (1 - 0.82 * sb(t, 54.0, 54.8));
+          slabs[i].position.y = 2.0 + i * 0.8 + (1 - g) * 2.5;
+          slabs[i].visible = g > 0.01;
+        }
+        for (const w of wires) {
+          const { along, i, j } = w.userData;
+          const g = sb(t, 54.5 + i * 0.32 + j * 0.05, 55.2 + i * 0.32 + j * 0.05);
+          w.visible = g > 0.01;
+          if (along) w.scale.set(Math.max(0.001, g), 1, 1); else w.scale.set(1, 1, Math.max(0.001, g));
+        }
+        cuMat.emissiveIntensity = 0.35 * env(t, 56.0, 58.4, 0.5, 0.6) * (0.6 + 0.4 * Math.sin(t * 6));
+
+        // --- s08: chip rises from the center die ---
+        const rise = sb(t, 61.4, 63.4);
+        chipC.visible = rise > 0.001;
+        chipC.scale.setScalar(lerp(0.2, 1.0, rise));
+        chipC.position.set(0, lerp(0.05, 1.05, rise), 0);
+        chipC.rotation.y = 0.4 + (t - 61.4) * 0.35;
+
+        // --- plaques ---
+        for (const [m, t0, t1] of PL) {
+          const a = env(t, t0, t1, 0.25, 0.3);
+          m.material.opacity = a; m.visible = a > 0.01;
+          if (m.visible) { m.position.copy(m.userData.home); studio.faceCamera(m); studio.clampAboveCaptions(m); }
+        }
+      }).finalize();
+    </script>
+  </div>
+</template>

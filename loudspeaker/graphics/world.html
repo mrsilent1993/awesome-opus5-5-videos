@@ -1,0 +1,213 @@
+<template id="three-tpl">
+  <div data-composition-id="world-comp" data-width="1920" data-height="1080" data-duration="26.30">
+    <canvas id="webgl" width="1920" height="1080" data-layout-allow-overflow style="position:absolute;inset:0;width:100%;height:100%"></canvas>
+    <script>
+      const studio = Studio3D.create("world-comp", "#webgl", { fogDensity: 0.012 });
+      const { THREE, materials: M, smoothstep: ss, env, cue } = studio;
+      const TAU = Math.PI * 2;
+      const CUT0 = Math.PI * 0.75, CUTL = Math.PI * 1.5;   // cutaway: a quarter wedge removed
+      const DS = THREE.DoubleSide;
+
+      // ---- helpers ----
+      function lathe(profile, mat, seg) {
+        const pts = profile.map(p => new THREE.Vector2(p[0], p[1]));
+        const m = new THREE.Mesh(new THREE.LatheGeometry(pts, seg || 96, CUT0, CUTL), mat);
+        return m;
+      }
+      function ring(rIn, rOut, y0, y1) { return [[rIn, y0], [rOut, y0], [rOut, y1], [rIn, y1], [rIn, y0]]; }
+      const ds = m => { m.side = DS; return m; };
+
+      // speaker built along local +Y, rotated so +Y points to world +Z (toward listener)
+      const speaker = new THREE.Group();
+      speaker.rotation.x = Math.PI / 2;
+      speaker.rotation.y = 0;
+      studio.scene.add(speaker);
+
+      // ---- magnet assembly (anchor) ----
+      const magnet = new THREE.Group();
+      const ferrite = M.titaniumDark({ color: 0x1f2937, roughness: 0.5 });
+      magnet.add(lathe(ring(0.0, 1.1, -1.42, -1.28), ds(M.chromeMirror())));             // back plate
+      magnet.add(lathe(ring(0.46, 1.1, -1.28, -0.84), ds(ferrite)));                     // ferrite ring magnet
+      magnet.add(lathe(ring(0.43, 1.1, -0.84, -0.72), ds(M.chromeMirror())));            // top plate
+      magnet.add(lathe(ring(0.0, 0.35, -1.28, -0.70), ds(M.titaniumBrushed())));         // pole piece
+      const magGlow = new THREE.Mesh(new THREE.TorusGeometry(1.12, 0.025, 12, 96), M.emissiveGlow(0xf59e0b, 2.2, { transparent: true, opacity: 0 }));
+      magGlow.rotation.x = Math.PI / 2; magGlow.position.y = -1.06;
+      magnet.add(magGlow);
+      speaker.add(magnet);
+
+      // ---- voice coil ----
+      const coil = new THREE.Group();
+      const copper = new THREE.MeshStandardMaterial({ color: 0xc2703d, metalness: 0.95, roughness: 0.28, emissive: 0x000000, envMap: studio.scene.environment, envMapIntensity: 1.4 });
+      for (let i = 0; i < 11; i++) {
+        const w = new THREE.Mesh(new THREE.TorusGeometry(0.39, 0.018, 10, 72, CUTL), copper);
+        w.rotation.x = Math.PI / 2; w.rotation.z = Math.PI / 2 - CUT0 - CUTL;
+        w.position.y = -0.88 + i * 0.042;
+        coil.add(w);
+      }
+      coil.add(lathe(ring(0.37, 0.375, -0.92, -0.38), ds(M.mattePlaque({ color: 0xd6c7a1 }))));   // former tube
+      speaker.add(coil);
+
+      // ---- spider (corrugated suspension) ----
+      const spiderProf = [];
+      for (let i = 0; i <= 40; i++) { const r = 0.38 + i * (0.72 / 40); spiderProf.push([r, -0.46 + 0.03 * Math.sin(i * 0.95)]); }
+      const spider = lathe(spiderProf, ds(M.mattePlaque({ color: 0xe5b85c, roughness: 0.8 })));
+      speaker.add(spider);
+
+      // ---- cone + dust cap ----
+      const coneGrp = new THREE.Group();
+      const coneProf = [];
+      for (let i = 0; i <= 30; i++) { const u = i / 30; coneProf.push([0.38 + 1.42 * u, -0.40 + 0.95 * Math.pow(u, 1.25)]); }
+      const coneMat = ds(M.mattePlaque({ color: 0x1e293b, roughness: 0.75, metalness: 0.1 }));
+      coneGrp.add(lathe(coneProf, coneMat));
+      const capProf = [];
+      for (let i = 0; i <= 16; i++) { const a = (i / 16) * Math.PI / 2; capProf.push([0.42 * Math.sin(a), -0.30 + 0.18 * Math.cos(a)]); }
+      coneGrp.add(lathe(capProf.reverse(), ds(M.titaniumDark())));
+      speaker.add(coneGrp);
+
+      // ---- rubber surround ----
+      const surProf = [];
+      for (let i = 0; i <= 20; i++) { const a = Math.PI * i / 20; surProf.push([1.80 + 0.13 - 0.13 * Math.cos(a), 0.55 + 0.11 * Math.sin(a)]); }
+      const surround = lathe(surProf, ds(M.mattePlaque({ color: 0x0f172a, roughness: 0.55 })));
+      speaker.add(surround);
+
+      // ---- basket (frame) ----
+      const basketMat = M.chromeMirror({ transparent: true, opacity: 1 });
+      const basket = new THREE.Group();
+      const bRing = new THREE.Mesh(new THREE.TorusGeometry(2.08, 0.07, 16, 120), basketMat);
+      bRing.rotation.x = Math.PI / 2; bRing.position.y = 0.6; basket.add(bRing);
+      for (let k = 0; k < 4; k++) {
+        const a = CUT0 + CUTL * (k + 0.5) / 4;
+        const p0 = new THREE.Vector3(1.08 * Math.sin(a), -0.78, 1.08 * Math.cos(a));
+        const p1 = new THREE.Vector3(2.05 * Math.sin(a), 0.6, 2.05 * Math.cos(a));
+        const spoke = new THREE.Mesh(new THREE.TubeGeometry(new THREE.LineCurve3(p0, p1), 4, 0.045, 8), basketMat);
+        basket.add(spoke);
+      }
+      speaker.add(basket);
+
+      // ---- audio signal wire with travelling pulses (world space) ----
+      const wireCurve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(-6.5, -2.2, -4.5), new THREE.Vector3(-3.6, -1.6, -3.4),
+        new THREE.Vector3(-1.4, -0.6, -2.4), new THREE.Vector3(0, 0, -1.45)]);
+      const wire = new THREE.Mesh(new THREE.TubeGeometry(wireCurve, 80, 0.045, 10), M.titaniumDark({ color: 0x334155 }));
+      studio.scene.add(wire);
+      const pulses = [];
+      for (let i = 0; i < 6; i++) {
+        const p = new THREE.Mesh(new THREE.SphereGeometry(0.09, 16, 12), M.emissiveGlow(0x38bdf8, 3.0, { transparent: true, opacity: 1 }));
+        studio.scene.add(p); pulses.push(p);
+      }
+
+      // ---- pressure waves ----
+      const waves = [];
+      for (let i = 0; i < 7; i++) {
+        const w = new THREE.Mesh(new THREE.TorusGeometry(1, 0.018, 8, 120), M.emissiveGlow(0x22d3ee, 1.1, { transparent: true, opacity: 0, depthWrite: false }));
+        studio.scene.add(w); waves.push(w);
+      }
+
+      // ---- plaques ----
+      function plaque(text, pos, opts) {
+        const m = studio.makePlaque(text, Object.assign({ width: 2.4 }, opts || {}, { width: ((opts && opts.width) || 2.4) * 1.25 }));
+        m.material.opacity = 0; m.userData.home = new THREE.Vector3(...pos);
+        m.position.copy(m.userData.home); studio.scene.add(m); return m;
+      }
+      const T = {
+        signal: cue("s01", "electric", 2.6), magnet: cue("s02", "magnet", 1.9), gap: cue("s02", "gap", 3.4),
+        coil: cue("s02", "coil", 4.2), glued: cue("s03", "glued", 0.65), cone: cue("s03", "cone", 1.7),
+        spider: cue("s03", "spider", 3.8), rubber: cue("s03", "rubber", 4.9), flips: cue("s04", "flips", 0.85),
+        pushes: cue("s04", "pushes", 4.3), air: cue("s05", "air", 1.1), pressure: cue("s05", "pressure", 1.9)
+      };
+      const s04 = studio.sceneInfo("s04"), s05 = studio.sceneInfo("s05");
+      const D = studio.duration;
+      const P = {
+        signal: [plaque("AUDIO SIGNAL", [-2.6, 0.2, -2.6], { border: "#38BDF8" }), T.signal - 0.4, T.magnet - 1.6],
+        magnet: [plaque("PERMANENT MAGNET", [0, 1.75, -1.0], { width: 3.0, border: "#F59E0B" }), T.magnet - 0.15, T.coil - 0.4],
+        coil: [plaque("VOICE COIL", [0, 1.55, -0.6], { border: "#FB923C" }), T.coil - 0.1, T.glued + 0.9],
+        cone: [plaque("CONE", [0, 2.3, 1.2], { width: 1.6 }), T.cone - 0.1, T.spider - 0.3],
+        spider: [plaque("SPIDER", [0, 1.9, -0.2], { width: 1.9, border: "#E5B85C" }), T.spider - 0.1, T.rubber - 0.25],
+        surround: [plaque("RUBBER EDGE", [0, 2.6, 1.6], { width: 2.4 }), T.rubber - 0.1, s04.start + 0.3],
+        push: [plaque("PUSH", [0, 1.9, 0.9], { width: 1.6, border: "#38BDF8" }), T.pushes - 0.1, s05.start + 0.2],
+        pull: [plaque("PULL", [0, 1.9, 0.9], { width: 1.6, border: "#FB923C" }), T.pushes - 0.1, s05.start + 0.2],
+        waves: [plaque("PRESSURE WAVES", [0, 2.5, 4.8], { width: 3.0, border: "#67E8F9" }), T.pressure - 0.15, D + 1]
+      };
+
+      // ---- camera ----
+      studio.setCameraPath([
+        { t: 0.0, pos: [4.6, 2.4, 8.2], target: [-0.6, -0.2, -0.4], fov: 40 },
+        { t: 3.6, pos: [6.4, 2.6, 4.8], target: [-1.0, -0.3, -0.8], fov: 40 },
+        { t: 5.4, pos: [11.0, 3.4, 4.2], target: [0, 0.2, 1.5], fov: 42 },
+        { t: 7.0, pos: [6.0, 2.2, 0.2], target: [0, 0.3, -0.8], fov: 40 },
+        { t: 9.2, pos: [5.2, 2.2, 1.2], target: [0, 0.3, -0.4], fov: 40 },
+        { t: 11.8, pos: [8.6, 3.2, 4.0], target: [0, 0.4, 0.8], fov: 40 },
+        { t: 14.6, pos: [8.0, 2.9, 3.0], target: [0, 0.4, 0.3], fov: 40 },
+        { t: 16.6, pos: [7.4, 1.4, 1.0], target: [0, 0.3, -0.1], fov: 38 },
+        { t: 21.2, pos: [6.4, 1.8, 3.0], target: [0, 0.3, 0.3], fov: 38 },
+        { t: 23.0, pos: [3.6, 2.2, 9.0], target: [0, 0.4, 2.2], fov: 42 },
+        { t: 26.3, pos: [2.0, 1.8, 12.0], target: [0, 0.5, 3.2], fov: 44 }
+      ]);
+
+      const cBlue = new THREE.Color(0x38bdf8), cOrange = new THREE.Color(0xfb923c), cBlack = new THREE.Color(0x000000);
+
+      studio.onTick((t) => {
+        // exploded offsets (local +Y)
+        const ex = ss(4.2, 5.6, t);
+        const coilBack = ss(T.gap - 0.2, T.coil + 0.2, t);
+        const coneBack = ss(T.glued - 0.2, T.cone - 0.1, t);
+        const spiderBack = ss(T.spider - 0.6, T.spider + 0.2, t);
+        const surBack = ss(T.rubber - 0.6, T.rubber + 0.25, t);
+        const basketIn = ss(T.rubber + 0.2, s04.start + 0.4, t);
+
+        // vibration during s04/s05 (slow-motion, exaggerated)
+        const vibOn = ss(T.flips - 0.2, T.flips + 0.6, t);
+        const ph = Math.sin(TAU * 1.6 * Math.max(0, t - T.flips));
+        const vib = 0.16 * vibOn * ph;
+
+        coil.position.y = ex * 1.2 * (1 - coilBack) + vib;
+        spider.position.y = ex * 2.1 * (1 - spiderBack) + vib * 0.6;
+        coneGrp.position.y = ex * 3.0 * (1 - coneBack) + vib;
+        surround.position.y = ex * 3.9 * (1 - surBack) + vib * 0.5;
+        basket.visible = basketIn > 0.01 || ex < 0.99;
+        basketMat.opacity = Math.max(1 - ex, basketIn);
+
+        // magnet glow
+        magGlow.material.opacity = env(t, T.magnet - 0.2, T.coil, 0.3, 0.6) * (0.75 + 0.25 * Math.sin(t * 6));
+
+        // coil current color
+        const k = Math.max(env(t, T.coil - 0.1, T.glued + 1.0, 0.3, 0.6) * 0.8, vibOn);
+        copper.emissive.copy(cBlack).lerp(ph >= 0 || vibOn < 0.1 ? cBlue : cOrange, k * 0.9);
+        if (vibOn < 0.1) copper.emissive.copy(cBlack).lerp(cOrange, k * 0.6);
+
+        // signal pulses
+        const pulseOn = Math.max(env(t, 0.0, T.magnet - 1.0, 0.3, 0.8), env(t, T.flips - 0.4, D + 1, 0.5, 0));
+        for (let i = 0; i < pulses.length; i++) {
+          const u = ((t * 0.55 + i / pulses.length) % 1);
+          pulses[i].position.copy(wireCurve.getPoint(u));
+          pulses[i].material.opacity = pulseOn * Math.sin(Math.PI * u);
+          pulses[i].material.color.copy(vibOn > 0.5 && ph < 0 ? cOrange : cBlue).multiplyScalar(3.0);
+          pulses[i].scale.setScalar(0.7 + 0.6 * Math.sin(Math.PI * u));
+        }
+
+        // pressure waves from the cone front (world +Z)
+        const waveOn = ss(s05.start - 0.6, T.air, t);
+        for (let i = 0; i < waves.length; i++) {
+          const age = (t - (s05.start - 0.6)) - i * 0.62;
+          const life = 4.3, u = age / life;
+          const w = waves[i];
+          if (age < 0 || u > 1) { w.material.opacity = 0; continue; }
+          w.position.set(0, 0, 0.75 + u * 7.5);
+          w.scale.setScalar(1.9 + u * 3.2);
+          w.material.opacity = waveOn * Math.sin(Math.PI * Math.min(1, u * 1.15)) * 0.55;
+        }
+
+        // plaques
+        const push = ph >= 0;
+        for (const key in P) {
+          const [m, t0, t1] = P[key];
+          let a = env(t, t0, t1, 0.25, 0.3);
+          if (key === "push") a *= push ? 1 : 0;
+          if (key === "pull") a *= push ? 0 : 1;
+          m.material.opacity = a; m.visible = a > 0.01;
+          if (m.visible) { m.position.copy(m.userData.home); studio.faceCamera(m); studio.clampAboveCaptions(m); }
+        }
+      }).finalize();
+    </script>
+  </div>
+</template>

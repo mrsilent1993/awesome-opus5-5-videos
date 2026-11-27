@@ -1,6 +1,6 @@
 # Chuỗi video "Inside the Machine" – Bên trong cỗ máy đời thường
 
-4 tập, mỗi tập 9 clip × 10 giây ≈ 90 giây, thuyết minh tiếng Anh.
+5 tập, mỗi tập 9 clip × 10 giây ≈ 90 giây, thuyết minh tiếng Anh.
 
 | Tập | Cỗ máy | File |
 |---|---|---|
@@ -8,6 +8,7 @@
 | 2 | Động cơ phản lực máy bay | [02-jet-engine.md](02-jet-engine.md) |
 | 3 | Tủ lạnh | [03-refrigerator.md](03-refrigerator.md) |
 | 4 | Lò vi sóng | [04-microwave.md](04-microwave.md) |
+| 5 | Máy lạnh (điều hòa) | [05-air-conditioner.md](05-air-conditioner.md) |
 
 Mỗi file gồm: cấu tạo (tiếng Việt), kịch bản thuyết minh, 9 prompt Veo có giọng đọc, nhãn chữ cho CapCut, bài đăng Facebook.
 

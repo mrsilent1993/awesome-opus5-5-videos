@@ -13,7 +13,8 @@ Mỗi file gồm: cấu tạo (tiếng Việt), kịch bản thuyết minh, 9 pr
 
 ## Bản sắc chung của cả chuỗi (giữ nguyên ở mọi tập)
 
-- **Hình:** điện ảnh, chân thực, nền studio tối, ánh sáng xanh ngọc + hổ phách, thường dùng góc **cắt bổ đôi (cutaway)** để nhìn thấy bên trong máy.
+- **Hình:** điện ảnh, chân thực, ánh sáng xanh ngọc + hổ phách, dùng góc **cắt bổ đôi (cutaway)** để nhìn thấy bên trong máy.
+- **Vật chủ mờ (ghost X-ray):** cỗ máy luôn nằm đúng vị trí trong **vật chủ hiện mờ như kính/X-quang, viền phát sáng xanh** (động cơ trong thân xe, động cơ phản lực dưới cánh máy bay, đường ống trong tủ lạnh, magnetron trong vỏ lò). Mỗi tập: mở rộng → lặn sâu vào máy → kéo ra cho thấy vị trí trong vật chủ → kết thúc vật chủ hiện rõ lại. Mỗi prompt có dòng `Framing:` lo phần này.
 - **Giọng:** cùng một câu mô tả giọng ở mọi prompt:
   `Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen)`
 - **Mở đầu:** mỗi tập mở bằng một câu hỏi/con số gây tò mò trong 3 giây đầu.

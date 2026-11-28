@@ -1,0 +1,62 @@
+===== CLIP 1 =====
+Cinematic shot, 16:9, 10 seconds. A modern bedroom on a scorching summer afternoon, heat shimmer outside the window; a white wall-mounted split air conditioner opens its louvers and a cool blue breeze flows into the room. Then the camera whips toward an old sepia-toned photograph on a desk showing a 1900s printing press, and pushes into it as it comes to life in color. Photorealistic, teal and amber lighting, smooth continuous camera move.
+Framing: Keep the whole room and the air conditioner in view before moving to the photograph.
+Audio: soft whoosh of cool air, gentle summer cicadas outside, cinematic synth pad underneath.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Air conditioning was never invented to cool people. It was invented to save a printing press."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 2 =====
+Cinematic historical recreation, 16:9, 10 seconds. A busy 1902 lithographic printing plant in Brooklyn, New York: large cast-iron printing presses, workers in period clothing with rolled-up sleeves, hazy humid summer light through tall factory windows. Close-up of a printed color sheet where the red, yellow and blue layers are visibly misaligned and blurry, the paper slightly wavy from humidity. Photorealistic period details, warm sepia-tinted color grade, gentle camera dolly.
+Framing: Start wide on the whole printing hall, then move in to the misprinted sheet on a press.
+Audio: rhythmic clanking of old printing presses, muffled factory ambience, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "In 1902, at a Brooklyn printing plant, humid summer air made the paper swell, so the colors printed out of line."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 3 =====
+Cinematic historical recreation, 16:9, 10 seconds. A young engineer in a 1900s suit, seen from behind and in soft focus, stands beside an early air-handling machine: a fan blowing factory air across rows of metal coils chilled with cold water. Close-up: tiny water droplets condense on the cold coils and drip into a tray, while the air flowing out is visualized as a clear, crisp blue stream. Photorealistic period machinery, warm sepia tones shifting toward cool blue.
+Framing: The printing hall stays visible in the soft-focus background so the viewer knows where the machine is.
+Audio: steady fan whir, delicate water drips, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "A young engineer named Willis Carrier blew air across cold coils. Moisture condensed on them, and the air came out drier, and cooler too."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 4 =====
+Cinematic 3D visualization, 16:9, 10 seconds. A seamless transition from the sepia factory to a modern house in summer; the house becomes a translucent ghosted X-ray shell with thin glowing cyan edge outlines, revealing a wall-mounted indoor unit in the bedroom connected by copper pipes through the wall to an outdoor unit outside. Orange heat flows are visualized being pulled out of the room and pushed outside. Photorealistic, teal and amber lighting, smooth slow orbit.
+Framing: The whole house is visible as a ghosted shell, with the indoor and outdoor units glowing in their real positions.
+Audio: smooth transitional whoosh, steady modern AC hum, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Today's air conditioner still works the same way. It's a refrigerator turned inside out: it pulls heat from your room and dumps it outside."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 5 =====
+Cinematic 3D cutaway, 16:9, 10 seconds. The wall-mounted indoor unit's casing turns transparent: a long cylindrical fan pulls warm orange-tinted room air through the front filter and across frosty aluminum fins and copper coils; inside the coils, light-blue liquid refrigerant bubbles and boils into gas as it absorbs the heat, and cool blue air flows out through the louvers. Camera slowly pushes in. Photorealistic metal and frost, teal and amber lighting.
+Framing: The bedroom around the unit stays visible as a translucent ghosted X-ray shell with thin glowing cyan edge outlines.
+Audio: soft fan whoosh, gentle bubbling refrigerant, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Indoors, a fan pulls warm room air across cold coils. Liquid refrigerant inside soaks up the heat and boils into a gas."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 6 =====
+Cinematic 3D cutaway, 16:9, 10 seconds. The camera follows glowing refrigerant gas through insulated copper pipes passing through the wall to the outdoor unit; the outdoor unit's casing turns transparent revealing the compressor, which squeezes the gas so it glows from blue to bright hot orange. Photorealistic copper and steel, smooth tracking camera, teal and amber lighting.
+Framing: The house wall and outdoor unit are shown as a translucent ghosted X-ray shell with thin glowing cyan edge outlines, so the pipe's path from inside to outside is clear.
+Audio: soft flowing gas sound, the deep hum of the compressor starting, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Copper pipes carry that gas through the wall to the outdoor unit. A compressor squeezes it, making it hotter than the air outside."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 7 =====
+Cinematic 3D cutaway of the outdoor unit, 16:9, 10 seconds. A large fan spins and blows shimmering waves of heat out into the hot summer air; the orange glow in the condenser coils fades as the refrigerant cools and turns into liquid. The camera then follows the liquid into a narrow expansion valve, where it sprays out as a fine mist and instantly turns icy blue, frost forming on the pipe. Photorealistic, heat distortion, teal and amber lighting.
+Framing: The outdoor unit stays in place on the ghosted wall of the house, the indoor unit faintly visible through the translucent wall.
+Audio: strong fan whoosh, a sharp hiss of pressure release, crisp icy crackle, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "A big fan blows that heat away. The refrigerant cools into a liquid, then squeezes through a narrow valve and turns ice cold again."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 8 =====
+Cinematic macro shot, 16:9, 10 seconds. Back inside the indoor unit, extreme close-up of the cold metal fins as tiny droplets of water condense from the humid room air, merge, roll down into a drain tray and flow out through a thin drain hose, dripping outside the house. A brief sepia flash shows the 1902 coils dripping the same way, then back to modern color. Photorealistic water droplets, shallow depth of field, cool blue light.
+Framing: Pull back at the end to show the drain hose running from the ghosted indoor unit, through the translucent wall, to the drip outside.
+Audio: delicate water drips, soft trickle, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "And Carrier's original trick is still at work. Moisture condenses on the cold indoor coils and drips away. That's why your air conditioner drips water."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 9 =====
+Cinematic final shot, 16:9, 10 seconds. The ghosted house turns solid again; inside the cool bedroom, a sheet of crisp color-printed paper rests on a desk beside a glass of iced water with condensation, the air conditioner breathing gently above. The camera slowly pulls back out of the window to the hot summer street, and the frame fades to black in the final second. Photorealistic, cozy teal and amber lighting.
+Framing: End on the whole house with the outdoor unit visible on its wall.
+Audio: gentle AC hum, distant summer cicadas, cinematic synth pad resolves to a warm final chord.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "A refrigerator turned inside out, born to save printing paper. That's what's inside the machine."
+No on-screen text, no subtitles, no logos.

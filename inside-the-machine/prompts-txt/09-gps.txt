@@ -1,0 +1,62 @@
+===== CLIP 1 =====
+Cinematic shot, 16:9, 10 seconds. Close-up of a smartphone in a hand on a busy city street at night, a map app showing a glowing blue location dot. The camera pulls straight up into the sky, past rooftops and clouds, until the whole Earth is visible from space with faint glowing satellite orbits around it. Photorealistic, teal and amber lighting, smooth continuous camera move.
+Framing: As the camera rises, the phone and the city below become a translucent ghosted X-ray shell with thin glowing cyan edge outlines, the blue dot still visible far below.
+Audio: city ambience fading into deep space silence, a soft rising tone, cinematic synth pad underneath.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Your phone has to correct for Einstein to find you. Without his theories, your map would drift by about ten kilometers every single day."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 2 =====
+Cinematic space visualization, 16:9, 10 seconds. The Earth slowly rotating, surrounded by around thirty GPS satellites moving along six tilted orbital rings. The camera glides close to one satellite with gold foil and blue solar panels, and its body turns translucent to reveal a small glowing atomic clock at its core, pulsing with a precise steady rhythm. Photorealistic, dark space, sunlight rim lighting.
+Framing: The Earth stays visible behind the satellite, the city's tiny blue dot faintly glowing on its surface.
+Audio: soft cosmic hum, a precise ticking pulse, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "High above us, about twenty thousand kilometers up, around thirty GPS satellites circle the Earth. Each one carries an extremely precise atomic clock."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 3 =====
+Cinematic space visualization, 16:9, 10 seconds. Several GPS satellites each emit expanding rings of glowing signal waves that spread out and travel down toward Earth, each satellite's waves in a slightly different color. The camera follows one wave down through the atmosphere. Photorealistic Earth and satellites, dark space, glowing signal rings.
+Framing: The Earth and the faint ghosted city with the blue dot remain the destination of every wave.
+Audio: soft rhythmic pinging, gentle whoosh of waves, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Every satellite constantly broadcasts the same simple message: who it is, exactly where it is, and exactly what time it is."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 4 =====
+Cinematic 3D cutaway, 16:9, 10 seconds. The smartphone becomes translucent, revealing a tiny GPS chip and antenna; glowing signal waves from several satellites arrive one after another, each arriving at a slightly different moment, visualized as small timing pulses lighting up the chip. A thin line stretches from the phone up to each satellite, its length glowing. Photorealistic electronics, dark background, teal glow.
+Framing: The phone is held in a hand on the ghosted city street, with the sky above.
+Audio: soft arriving pings at slightly different times, gentle electronic hum, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Your phone doesn't send anything back. It just listens. Because the signal travels at the speed of light, the delay tells your phone how far away each satellite is."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 5 =====
+Cinematic 3D scientific visualization, 16:9, 10 seconds. Around one satellite a huge translucent glowing sphere expands to touch the Earth's surface; a second sphere from another satellite intersects it in a glowing ring; a third sphere crosses that ring at one bright point on the ground, which snaps into the phone's blue location dot. Smooth camera orbit. Clean scientific visualization, dark space, cyan and amber glow.
+Framing: The Earth and the ghosted city are visible beneath the spheres.
+Audio: three soft chimes as each sphere appears, a satisfying lock-on tone, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "One distance puts you somewhere on a huge sphere. Three distances cross at a single point. That point is you."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 6 =====
+Cinematic 3D scientific visualization, 16:9, 10 seconds. A fourth satellite sends its signal; inside the translucent phone, a small quartz clock wobbles slightly out of sync, then the fourth signal snaps it into perfect alignment with the satellites' atomic clocks, and the blue location dot sharpens from a blurry circle to a crisp point. Clean visualization, dark background, teal and amber glow.
+Framing: The phone sits in the hand on the ghosted city street, four satellite signal lines converging on it.
+Audio: a slightly off ticking that locks into a precise beat, a crisp focus tone, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "But your phone has no atomic clock, so a fourth satellite is used to correct your phone's own clock. Four signals, one exact position."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 7 =====
+Cinematic 3D scientific visualization, 16:9, 10 seconds. A GPS satellite streaks across its orbit with motion trails while its atomic clock visibly slows down; then a curved glowing grid of spacetime shows Earth's gravity well, deep near the Earth and shallow at the satellite's height, and the satellite clock speeds up. Two clocks side by side, one on the ground and one in orbit, drift apart. Elegant, dark space, violet and cyan glow.
+Framing: The Earth with the ghosted city stays in view beneath the satellite.
+Audio: a stretched slowing tick, then a quickening tick, a mysterious tone, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Now the Einstein part. The satellites move fast, so their clocks tick slower. But they're far from Earth's gravity, so their clocks also tick faster."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 8 =====
+Cinematic visualization, 16:9, 10 seconds. A ground clock and a satellite clock tick side by side; the satellite clock gradually runs ahead, and on the ground a blue location dot drifts away across a city map, further and further. Then an engineer's hand in a clean lab adjusts a dial on a satellite clock before launch, the clocks snap back in sync, and the blue dot returns precisely to its spot. Photorealistic, teal and amber lighting.
+Framing: The Earth from space appears briefly at the end with the satellite now in orbit.
+Audio: a drifting tick, a subtle warning tone, a precise click as the dial is set, cinematic synth pad continues.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Together, the satellite clocks run ahead by about thirty-eight millionths of a second each day. Engineers set them to tick slightly slower before launch."
+No on-screen text, no subtitles, no logos.
+
+===== CLIP 9 =====
+Cinematic final shot, 16:9, 10 seconds. The camera descends from space, past glowing satellite orbits, through the clouds, back down to the city street; the ghosted city turns solid again, and the phone in the hand shows the crisp blue location dot. The frame fades to black in the final second. Photorealistic, epic yet warm, teal and amber lighting, smooth continuous camera move.
+Framing: End close on the phone in the hand on the street.
+Audio: deep space hum fading into city ambience, a soft location ping, cinematic synth pad resolves to a warm final chord.
+Narrator (calm, warm, clear female documentary narrator, American English, unhurried pace, voiceover only, no one on screen): "Atomic clocks, the speed of light, and Einstein, all to find the blue dot in your hand. That's what's inside the machine."
+No on-screen text, no subtitles, no logos.

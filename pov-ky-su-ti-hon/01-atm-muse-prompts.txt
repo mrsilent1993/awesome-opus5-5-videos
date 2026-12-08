@@ -1,0 +1,98 @@
+POV KỸ SƯ TÍ HON – TẬP 1: BÊN TRONG MÁY ATM
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · ~127 từ
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting).
+
+LƯU Ý NHÂN VẬT: đoạn CHARACTER + STYLE chép y nguyên vào mọi clip, khớp character sheet
+(áo mưa vàng, khăn đỏ, balo máy xanh, ủng xanh lá, kính tròn xanh, cầm remote). Luôn đính kèm ảnh sheet.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool white LED practicals inside the machine with a thin rim light on the engineer. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: inside a bank ATM. The tiny engineer walks along a row of giant metal cash cassettes that tower over him like skyscrapers, each packed with endless layers of generic green banknotes with no readable text. He stops and knocks on one cassette with his knuckle, then looks up at it with a neutral, unimpressed face.
+For motion: the camera tracks sideways alongside the engineer at his walking pace, the cassettes sliding past in the foreground with strong parallax.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside an ATM. It counts your money twice. Day one. I live behind the cash cassettes now. Each cassette holds thousands of bills. Sorted by value."
+Audio: low mechanical hum of the machine, a hollow metal knock, quiet whirring fans.
+No on-screen text, no subtitles, no logos, no readable writing on the bills.
+
+==================================================
+CLIP 2 – The picker (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, hard white practical light from above. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: the engineer stands beside a giant rubber suction roller that grabs one huge green banknote at a time from the stack and lifts it away with a soft puff of air. He nods gravely and presses a button on his remote control; a gauge on his backpack twitches. Then bills begin racing over his head on a conveyor of rollers, one after another, like high-speed trains, with motion blur.
+For motion: completely locked-off camera; only the machine parts and the bills move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "You ask for cash. The picker grabs bills one by one. Vacuum fingers. Friction wheels. Very serious business. Then every bill races past sensors."
+Audio: rhythmic suction puffs, rubber rollers spinning, paper whooshing overhead.
+No on-screen text, no subtitles, no logos, no readable writing on the bills.
+
+==================================================
+CLIP 3 – The check (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, tracking shot along the conveyor, object POV riding on a banknote, red scanning laser light against cool machine darkness. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: the camera rides on a green banknote as it speeds through a thin red laser scanning line; ahead, the engineer stands beside the belt aiming his remote control at it. Two bills stuck together reach a metal flipper arm, which flicks them sideways off the belt into a dark pit below. The engineer leans over the edge of the pit and looks down with a surprised, panicked face, then lets out a long tired sigh.
+For motion: the camera travels forward along the conveyor at the speed of the bill, holding the same low height.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Thickness checked. Size checked. Counted again. One bill stuck to another? Rejected. Suspicious bill? Rejected. Wrong count? Rejected. Bad bills drop into the reject bin. My basement."
+Audio: a fast electronic scanning beep, the snap of the flipper arm, paper fluttering down into a hollow pit, a long sigh.
+No on-screen text, no subtitles, no logos, no readable writing on the bills.
+
+==================================================
+CLIP 4 – The door (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, slow push in, eye level, bright daylight blasting through the cash slot as a backlight with volumetric dust in the beam. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: a neat stack of giant green banknotes slides toward the cash slot; the metal shutter opens and blinding daylight pours in, the engineer squinting in silhouette. The bills sit there, waiting; then the rollers reverse and suck the whole stack back inside. The engineer turns to the camera and shrugs, goggles reflecting the light. Behind him, slightly out of focus, a huge black security camera lens looms; focus racks to the lens in the final second.
+For motion: slow push in toward the engineer over 9 seconds, ending with a quick rack focus to the camera lens behind him.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Good bills stack up. The door opens. Take them. Too slow? Some machines eat them back. Yes. Literally. The camera watches everything. Even me."
+Audio: a metal shutter sliding open, street ambience leaking in, rollers reversing with a whir, a tiny lens focus click.
+No on-screen text, no subtitles, no logos, no readable writing on the bills.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm soft light from a tiny work lamp beside him. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: in the reject bin, the engineer sits on a pile of crumpled rejected banknotes, wrapped in one giant green banknote like a blanket, a tiny lamp glowing beside him. Behind him on the metal wall, an old brass plaque engraved with a simple picture of a 1960s cash machine, no readable text. He looks straight into the lens and speaks to camera, lips synced to the words, with a neutral deadpan face; on the last words he breaks into a big happy smile, then a slow blink.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "First ATM: London, 1967. Nearly sixty years. Still counting twice. Trust issues? Maybe. Robbery issues? Solved. I get paid in rejected bills. Send help."
+Audio: quiet machine hum, the soft rustle of the banknote blanket, a tiny comedic beat of silence at the end.
+No on-screen text, no subtitles, no logos, no readable writing on the bills.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (nếu a muốn tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside an ATM. It counts your money twice. Day one. I live behind the cash cassettes now. Each cassette holds thousands of bills. Sorted by value. You ask for cash. The picker grabs bills one by one. Vacuum fingers. Friction wheels. Very serious business. Then every bill races past sensors. Thickness checked. Size checked. Counted again. One bill stuck to another? Rejected. Suspicious bill? Rejected. Wrong count? Rejected. Bad bills drop into the reject bin. My basement. Good bills stack up. The door opens. Take them. Too slow? Some machines eat them back. Yes. Literally. The camera watches everything. Even me. First ATM: London, 1967. Nearly sixty years. Still counting twice. Trust issues? Maybe. Robbery issues? Solved. I get paid in rejected bills. Send help.
+
+(~127 từ · ~44 giây ở 190 từ/phút)
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (chèn CapCut, phụ đề từng chữ tô vàng)
+==================================================
+0:00  POV: INSIDE AN ATM
+0:04  DAY ONE
+0:07  THOUSANDS OF BILLS
+0:11  ONE BY ONE
+0:16  COUNT #1
+0:19  COUNT #2
+0:21  REJECTED
+0:23  REJECTED
+0:25  MY BASEMENT
+0:31  SOME MACHINES EAT IT BACK
+0:36  LONDON, 1967
+0:39  STILL COUNTING TWICE
+0:42  SEND HELP
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside an ATM. It counts your money twice. 🏧
+
+Our tiny engineer lives behind the cash cassettes now. He gets paid in rejected bills.

@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 19: TÚI KHÍ Ô TÔ
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 129 từ (~41 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside a car airbag. It inflates faster than you can blink.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, soft dim light through fabric folds. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a car steering wheel: a tightly folded white nylon airbag fills the space like stacked mountains of fabric, dusted with white powder. The tiny engineer is squeezed between two folds, only his head and remote sticking out; he looks at the camera with a neutral face.
+For motion: completely locked-off camera; only dust motes drift.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside a car airbag. It inflates faster than you can blink. I'm folded in here with it. Very tightly. I've been folded since the car was built."
+Audio: muffled road noise from outside, a calm engine hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The sensor (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, cool blue light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: In a small module nearby, a crash sensor chip glows: a tiny weight on springs inside it suddenly lurches forward and a red signal flashes along a wire. The tiny engineer stands next to it, watching the needle on his backpack gauge jump.
+For motion: completely locked-off camera; only the sensor, signal and gauge move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "A sensor feels the car slow down. Normal braking? Nothing. A real crash? It decides within milliseconds. And it sends one signal. Here."
+Audio: a sharp electronic beep, then a rising alarm tone.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Inflate (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, eye level, bright white flash then soft light, speed ramp. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: A small metal canister at the center ignites with a bright flash and a puff of gas; the folded white bag explodes open and balloons outward, the action ramping into slow motion so the unfolding fabric is clearly readable, then back to full speed. The tiny engineer is launched upward riding the fabric with a surprised, panicked face.
+For motion: completely locked-off camera; the bag unfolds with a speed ramp: real time, a stretched slow beat, then full speed.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "A charge fires and makes a burst of gas. Mostly nitrogen. The bag fills in about a twentieth of a second. Your blink takes longer than that."
+Audio: a sharp pop, a huge whoosh slowed down, then a soft thump.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Vents (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, slow push in, eye level, soft white light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The bag is fully inflated like a giant white pillow; as a soft dummy shape presses into it, puffs of gas escape through two round vent holes in the fabric and the bag begins to sag. The engineer holds on to the edge of a vent hole, hair blowing out through it.
+For motion: slow push in toward the vent hole over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Then it immediately starts deflating. Through vent holes. On purpose. A hard balloon would bounce you back. A soft one catches you."
+Audio: a long hissing exhale of escaping gas.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft white dusty light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer sits on the deflated airbag, covered head to toe in white powder, his goggles the only clean spot. He coughs a small puff of powder, looks into the lens and speaks to camera, lips synced, deadpan.
+For motion: completely locked-off camera; only the engineer and powder move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "And the white dust? Mostly powder that keeps the folded bag from sticking. Not smoke. Fun fact. I got folded, launched, and powdered. In under a second. Send help."
+Audio: a tiny cough, powder settling, silence.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside a car airbag. It inflates faster than you can blink. I'm folded in here with it. Very tightly. I've been folded since the car was built. A sensor feels the car slow down. Normal braking? Nothing. A real crash? It decides within milliseconds. And it sends one signal. Here. A charge fires and makes a burst of gas. Mostly nitrogen. The bag fills in about a twentieth of a second. Your blink takes longer than that. Then it immediately starts deflating. Through vent holes. On purpose. A hard balloon would bounce you back. A soft one catches you. And the white dust? Mostly powder that keeps the folded bag from sticking. Not smoke. Fun fact. I got folded, launched, and powdered. In under a second. Send help.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE AN AIRBAG
+- FASTER THAN A BLINK
+- CRASH SENSOR
+- GAS GENERATOR
+- ~1/20 SECOND
+- VENT HOLES
+- THE POWDER = ANTI-STICK
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside a car airbag. It inflates faster than you can blink. 💥
+
+Our tiny engineer is folded inside. Very tightly. He has notes.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Túi khí được gấp sẵn trong vô lăng/táp lô. Cảm biến gia tốc phát hiện va chạm mạnh trong vài mili giây; bộ kích nổ đốt chất tạo khí, sinh ra khí (chủ yếu nitơ) bơm căng túi trong khoảng 1/20–1/30 giây — nhanh hơn một cái chớp mắt (~0,1–0,15 giây). Túi có lỗ thoát khí để xẹp ngay khi người đập vào. Bột trên túi (bột talc/bột ngô) giúp túi gấp không dính và bung trơn tru.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is squeezed between tight folds of a white nylon airbag inside a steering wheel, dusted with white powder, only his head and remote sticking out, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, low angle, soft dim light through fabric folds. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside a car steering wheel: a tightly folded white nylon airbag fills the space like stacked mountains of fabric, dusted with white powder. The tiny engineer is squeezed between two folds, only his head and remote sticking out; he looks at the camera with a neutral face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (The sensor) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, worm's-eye view, cool blue light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: In a small module nearby, a crash sensor chip glows: a tiny weight on springs inside it suddenly lurches forward and a red signal flashes along a wire. The tiny engineer stands next to it, watching the needle on his backpack gauge jump. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (Inflate) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, eye level, bright white flash then soft light, speed ramp. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: A small metal canister at the center ignites with a bright flash and a puff of gas; the folded white bag explodes open and balloons outward, the action ramping into slow motion so the unfolding fabric is clearly readable. The tiny engineer is launched upward riding the fabric with a surprised, panicked face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (Vents) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, slow push in, eye level, soft white light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The bag is fully inflated like a giant white pillow; as a soft dummy shape presses into it, puffs of gas escape through two round vent holes in the fabric and the bag begins to sag. The engineer holds on to the edge of a vent hole, hair blowing out through it. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, soft white dusty light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer sits on the deflated airbag, covered head to toe in white powder, his goggles the only clean spot. He coughs a small puff of powder, looks into the lens and looks into the lens with a deadpan face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

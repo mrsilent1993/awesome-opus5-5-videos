@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 21: MÁY QUÉT MÃ VẠCH
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 136 từ (~43 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside a barcode scanner. It reads stripes like words.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, red laser light glowing across the scene. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a supermarket checkout scanner under the glass window: a thin red laser line sweeps back and forth across the scene, bouncing off spinning little mirrors. The tiny engineer stands under the glass and looks at the camera with a neutral face, red light flickering across his goggles.
+For motion: completely locked-off camera; only the sweeping red line moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside a barcode scanner. It reads stripes like words. Black and white lines. That's the whole language. I read it all day. Very short books."
+Audio: a soft electronic hum, a faint whir of spinning mirrors.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Black and white (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, red laser light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Above the glass, a giant barcode slides past; the red beam hits it: the black bars swallow the light, the white gaps bounce the red light back down toward a sensor. The engineer holds his remote up, a gauge on his backpack flicking bright and dark in rhythm.
+For motion: completely locked-off camera; only the barcode and light move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The scanner shines red light on the code. Black bars soak up the light. White spaces bounce it back. A sensor sees flash, dark, flash, dark. Very fast."
+Audio: a fast flickering hum, rhythmic.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Widths = numbers (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, slow push in, eye level, clean soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view of a barcode: thin and thick black bars and white spaces of different widths; groups of bars light up one by one, and above each group a small simple number shape floats like a symbol, with no readable letters. The engineer measures one bar with his arms spread wide.
+For motion: slow push in toward the bars over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The widths of the bars and gaps spell out numbers. Twelve digits on a normal code. The last digit is a check digit. If the math is wrong, no beep."
+Audio: soft ticking as each group lights up.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The beep (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, red light flashing to green. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The scan succeeds: the red sweep stops, a small green light flashes, and the tiny engineer gives a big thumbs up with a happy face as a sound wave ring pops outward around him.
+For motion: completely locked-off camera; only the light and engineer change.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Math checks out? Beep. The computer looks up that number and finds the product and price. The barcode doesn't hold the price. Just the number."
+Audio: the classic checkout beep, a tiny cheer.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm supermarket light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer sits on the scanner glass next to a giant pack of chewing gum with a plain generic wrapper and no readable text. He pats the gum, looks into the lens and speaks to camera, lips synced, deadpan.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "First product ever scanned: a pack of chewing gum. Ohio, 1974. Billions of beeps later, here I am. Counting stripes. Nobody ever buys me gum. Send gum."
+Audio: distant checkout beeps, store ambience.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside a barcode scanner. It reads stripes like words. Black and white lines. That's the whole language. I read it all day. Very short books. The scanner shines red light on the code. Black bars soak up the light. White spaces bounce it back. A sensor sees flash, dark, flash, dark. Very fast. The widths of the bars and gaps spell out numbers. Twelve digits on a normal code. The last digit is a check digit. If the math is wrong, no beep. Math checks out? Beep. The computer looks up that number and finds the product and price. The barcode doesn't hold the price. Just the number. First product ever scanned: a pack of chewing gum. Ohio, 1974. Billions of beeps later, here I am. Counting stripes. Nobody ever buys me gum. Send gum.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE A SCANNER
+- STRIPES = NUMBERS
+- BLACK ABSORBS
+- WHITE REFLECTS
+- CHECK DIGIT
+- 1974: A PACK OF GUM
+- BEEP.
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside a barcode scanner. It reads stripes like words. 🛒
+
+Our tiny engineer counts stripes all day. The first one was gum.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Máy quét chiếu tia sáng đỏ lên mã vạch: vạch đen hấp thụ ánh sáng, khoảng trắng phản xạ; cảm biến đo mẫu sáng–tối và độ rộng các vạch để đọc ra con số. Mã UPC 12 chữ số, chữ số cuối là số kiểm tra (check digit). Lần quét UPC đầu tiên: 26/6/1974, một gói kẹo cao su Wrigley's Juicy Fruit ở siêu thị Marsh, Troy, Ohio (Mỹ).
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing under the glass window of a checkout barcode scanner, a red laser line sweeping across the scene, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, low angle, red laser light glowing across the scene. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside a supermarket checkout scanner under the glass window: a thin red laser line sweeps back and forth across the scene, bouncing off spinning little mirrors. The tiny engineer stands under the glass and looks at the camera with a neutral face, red light flickering across his goggles. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (Black and white) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, worm's-eye view, red laser light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Above the glass, a giant barcode slides past; the red beam hits it: the black bars swallow the light, the white gaps bounce the red light back down toward a sensor. The engineer holds his remote up, a gauge on his backpack flicking bright and dark in rhythm. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (Widths = numbers) ----------
+9:16 vertical still image, the first frame of a video shot. Extreme close-up, slow push in, eye level, clean soft light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Macro view of a barcode: thin and thick black bars and white spaces of different widths; groups of bars light up one by one, and above each group a small simple number shape floats like a symbol, with no readable letters. The engineer measures one bar with his arms spread wide. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (The beep) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, eye level, red light flashing to green. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The scan succeeds: the red sweep stops, a small green light flashes, and the tiny engineer gives a big thumbs up with a happy face as a sound wave ring pops outward around him.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, warm supermarket light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer sits on the scanner glass next to a giant pack of chewing gum with a plain generic wrapper and no readable text. He pats the gum, looks into the lens and looks into the lens with a deadpan face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

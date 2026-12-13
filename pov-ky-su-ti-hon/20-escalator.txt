@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 20: THANG CUỐN
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 148 từ (~47 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside an escalator. The stairs never end.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, warm mall light from above. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Under an escalator, a vast metal tunnel: a long chain of metal steps flipped upside down slides past overhead along rails, like a moving ceiling. The tiny engineer stands below on a beam and looks at the camera with a neutral face.
+For motion: completely locked-off camera; only the upside-down steps slide past overhead.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside an escalator. The stairs never end. Literally. They're not going anywhere. They go up, flip over, and come back down here. Upside down. Over me."
+Audio: a steady mechanical rumble, chain links clicking.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The loop (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, slow pull out, eye level, warm light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: A cutaway view of the whole escalator from the side, drawn like a diagram: the steps travel up on top, flatten at the top, flip underneath and travel back down on the bottom in one big loop around two big gear wheels. The tiny engineer rides one step around the top curve.
+For motion: slow pull out from the top gear over 9 seconds, revealing the whole loop.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The steps are linked into one giant loop of chain. A motor at the top turns a big gear. The chain drags every step around. Up, over, down, around."
+Audio: a turning gear rumble, a rhythmic clack.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Two tracks (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, tracking shot along the rails, object POV riding a step, warm light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Close view of one metal step from the side: it has two pairs of small wheels, front and back, each rolling on its own separate rail; as the rails move apart, the step stays perfectly flat while forming a stair. The engineer stands on the step, balancing a cup of water that doesn't spill.
+For motion: the camera travels along with the step on the rails, holding the same distance.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Each step has two sets of wheels on two different tracks. The tracks split apart to make stairs, and come together to make a flat floor. The step never tilts."
+Audio: small wheels rolling on steel, a calm hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The comb (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, low angle, warm light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: At the top landing, the grooved step slides under a metal comb plate whose teeth fit exactly into the step's grooves, like fingers interlocking. The tiny engineer steps off the moving step onto the comb just in time, with a surprised, panicked face.
+For motion: completely locked-off camera; only the steps slide under the comb.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "At the top, the steps slide under a metal comb. Its teeth fit into the grooves. That's so shoelaces and toys get pushed off instead of pulled in. Watch your feet."
+Audio: a metallic whir, a tiny leap and landing.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm mall light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer sits on a step riding upside down along the bottom of the loop, hanging on with one hand, the underside rails streaming past behind him. He looks into the lens and speaks to camera, lips synced, deadpan, ending with a slow blink.
+For motion: completely locked-off camera riding with the step; the underside streams past behind him.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Fun fact: escalator was a brand name. Otis owned it. In 1950, a court said everyone says it, so now anyone can. Meanwhile I've done four hundred laps. Send a map."
+Audio: steady rumble, distant mall music.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside an escalator. The stairs never end. Literally. They're not going anywhere. They go up, flip over, and come back down here. Upside down. Over me. The steps are linked into one giant loop of chain. A motor at the top turns a big gear. The chain drags every step around. Up, over, down, around. Each step has two sets of wheels on two different tracks. The tracks split apart to make stairs, and come together to make a flat floor. The step never tilts. At the top, the steps slide under a metal comb. Its teeth fit into the grooves. That's so shoelaces and toys get pushed off instead of pulled in. Watch your feet. Fun fact: escalator was a brand name. Otis owned it. In 1950, a court said everyone says it, so now anyone can. Meanwhile I've done four hundred laps. Send a map.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE AN ESCALATOR
+- THE STAIRS NEVER END
+- ONE BIG LOOP
+- TWO TRACKS = FLAT STEPS
+- THE COMB
+- TRADEMARK LOST, 1950
+- SEND A MAP
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside an escalator. The stairs never end. 🔄
+
+Our tiny engineer has been riding the loop since Monday.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Bậc thang cuốn gắn trên một vòng xích kín: lên tới đầu thì các bậc xẹp phẳng thành sàn, lộn xuống dưới và chạy ngược về ở mặt dưới. Mỗi bậc có 2 cặp bánh xe chạy trên 2 ray khác nhau, nên bậc luôn nằm ngang. Lược răng (comb plate) ở đầu cuối chặn vật bị kẹt. 'Escalator' từng là nhãn hiệu của Otis, đến năm 1950 bị tòa xử là từ thông dụng.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing on a beam under an escalator while upside-down metal steps slide past overhead, warm mall light, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, low angle, warm mall light from above. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Under an escalator, a vast metal tunnel: a long chain of metal steps flipped upside down slides past overhead along rails, like a moving ceiling. The tiny engineer stands below on a beam and looks at the camera with a neutral face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (The loop) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, slow pull out, eye level, warm light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: A cutaway view of the whole escalator from the side, drawn like a diagram: the steps travel up on top, flatten at the top, flip underneath and travel back down on the bottom in one big loop around two big gear wheels. The tiny engineer rides one step around the top curve. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (Two tracks) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, tracking shot along the rails, object POV riding a step, warm light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Close view of one metal step from the side: it has two pairs of small wheels, front and back, each rolling on its own separate rail; as the rails move apart, the step stays perfectly flat while forming a stair. The engineer stands on the step, balancing a cup of water that doesn't spill. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (The comb) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, low angle, warm light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: At the top landing, the grooved step slides under a metal comb plate whose teeth fit exactly into the step's grooves, like fingers interlocking. The tiny engineer steps off the moving step onto the comb just in time, with a surprised, panicked face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, warm mall light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer sits on a step riding upside down along the bottom of the loop, hanging on with one hand, the underside rails streaming past behind him. He looks into the lens and looks into the lens with a deadpan face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

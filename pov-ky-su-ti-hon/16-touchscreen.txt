@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 16: MÀN HÌNH CẢM ỨNG
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 129 từ (~41 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your phone screen. Your finger is part of the circuit.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool glowing light from the screen pixels below. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Under the glass of a smartphone: the tiny engineer walks across a vast transparent floor, below him a sea of glowing red, green and blue pixel lights; above him, the thick glass ceiling. He stops and looks at the camera with a neutral face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the pixel lights sliding beneath.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your phone screen. Your finger is part of the circuit. Yes, you. Every tap. Every scroll. I feel all of it from down here. All of it."
+Audio: a faint electronic shimmer, soft footsteps on glass.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The grid (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, faint cyan glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Just under the glass, a fine see-through grid of crossing lines glows faint cyan, rows and columns like a giant invisible net; tiny electric pulses run along the lines. The engineer stands at one crossing point, touching it with his remote.
+For motion: completely locked-off camera; only the pulses move along the grid.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Under the glass, there's a grid of see-through wires. Rows and columns. Each crossing holds a tiny electric charge. And a chip checks them constantly."
+Audio: a rapid soft ticking of electric pulses.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The touch (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, warm glow under a giant fingertip. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: A giant fingertip presses down onto the glass ceiling above the engineer, swirling fingerprint lines visible; the grid crossings under it glow warm orange as their charge flows up toward the finger. The engineer looks up with a surprised, panicked face.
+For motion: slow push in toward the glowing crossing over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Your body conducts electricity. When your finger lands, it pulls a little charge away. The chip sees exactly which crossings changed. That's your touch."
+Audio: a deep soft thud of the finger landing, an electric hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Gloves (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, cool glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: A giant fingertip in a thick knitted wool glove presses on the glass above; the grid below stays cold and unchanged. Then a water droplet lands on the glass and the grid under it flickers falsely. The engineer shrugs at the camera.
+For motion: completely locked-off camera; only the glove, droplet and grid move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "That's why normal gloves don't work. Wool doesn't conduct. But water does. So raindrops can tap your screen for you. Not my fault. Physics."
+Audio: a muffled soft press, a plip of a droplet, a confused beep.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, cool flickering light from scrolling pixels. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer lies on his back under the glass ceiling, while above him a blur of colorful scrolling feed images rush past endlessly. He turns his head to the lens and speaks to camera, lips synced, deadpan, with tired eyes.
+For motion: completely locked-off camera; only the scrolling light and engineer move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "The grid gets scanned over and over, every second. Swipe up. Swipe up. Swipe up. It's two AM. I've seen four hundred videos. Please. Go to sleep."
+Audio: an endless soft swipe-swipe-swipe sound.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your phone screen. Your finger is part of the circuit. Yes, you. Every tap. Every scroll. I feel all of it from down here. All of it. Under the glass, there's a grid of see-through wires. Rows and columns. Each crossing holds a tiny electric charge. And a chip checks them constantly. Your body conducts electricity. When your finger lands, it pulls a little charge away. The chip sees exactly which crossings changed. That's your touch. That's why normal gloves don't work. Wool doesn't conduct. But water does. So raindrops can tap your screen for you. Not my fault. Physics. The grid gets scanned over and over, every second. Swipe up. Swipe up. Swipe up. It's two AM. I've seen four hundred videos. Please. Go to sleep.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR SCREEN
+- YOUR FINGER = CIRCUIT
+- INVISIBLE GRID
+- CHARGE CHANGES
+- GLOVES DON'T WORK
+- SCANNED ALL THE TIME
+- STOP DOOMSCROLLING
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your phone screen. Your finger is part of the circuit. 📱
+
+Our tiny engineer lives under the glass. He sees everything you scroll.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Màn hình cảm ứng điện dung có lưới điện cực trong suốt (thường là indium tin oxide) dưới lớp kính. Ngón tay dẫn điện nên làm thay đổi điện dung tại điểm chạm; chip đo thay đổi đó để biết vị trí, nhiều lần mỗi giây. Găng tay thường cách điện nên không dùng được; giọt nước có thể làm màn hình bấm nhầm. iPhone 2007 phổ biến cảm ứng đa điểm điện dung.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing on the transparent layer under a smartphone's glass, a sea of glowing red, green and blue pixel lights beneath him, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, lateral tracking shot, low angle, cool glowing light from the screen pixels below. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Under the glass of a smartphone: the tiny engineer walks across a vast transparent floor, below him a sea of glowing red, green and blue pixel lights; above him, the thick glass ceiling. He stops and looks at the camera with a neutral face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (The grid) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, worm's-eye view, faint cyan glow. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Just under the glass, a fine see-through grid of crossing lines glows faint cyan, rows and columns like a giant invisible net; tiny electric pulses run along the lines. The engineer stands at one crossing point, touching it with his remote. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (The touch) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, slow push in, eye level, warm glow under a giant fingertip. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: A giant fingertip presses down onto the glass ceiling above the engineer, swirling fingerprint lines visible; the grid crossings under it glow warm orange as their charge flows up toward the finger. The engineer looks up with a surprised, panicked face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (Gloves) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, eye level, cool glow. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: A giant fingertip in a thick knitted wool glove presses on the glass above; the grid below stays cold and unchanged. Then a water droplet lands on the glass and the grid under it flickers falsely. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, cool flickering light from scrolling pixels. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer lies on his back under the glass ceiling, while above him a blur of colorful scrolling feed images rush past endlessly. He turns his head to the lens and looks into the lens with a deadpan face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

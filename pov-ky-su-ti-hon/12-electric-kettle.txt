@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 12: ẤM SIÊU TỐC
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 133 từ (~42 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your kettle. It turns itself off. No computer.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, warm soft light glowing up from the hot base. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside an electric kettle full of water, seen as a huge steel room. The tiny engineer walks along the dry ledge above the waterline as tiny bubbles start rising from the floor. He stops and looks at the camera with a neutral face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the steel wall sliding past with parallax.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your kettle. It turns itself off. No computer. No timer. No chip. Just steam, two metals, and me guarding a very important tunnel."
+Audio: a low rising hiss of heating water, tiny bubble pops.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The heating plate (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, warm orange glow from below. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Under the kettle floor, a flat heating element glows deep orange, and above it the water starts to churn with big bubbles. The tiny engineer stands on the edge of the hot plate holding up his remote like a thermometer, a gauge on his backpack climbing fast.
+For motion: completely locked-off camera; only the bubbles, glow and gauge move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Under the floor, a heating element pours up to three kilowatts into the water. That's a lot. The whole kettle roars. Then the water hits one hundred degrees."
+Audio: a roaring rumble of water about to boil, a gauge ticking upward.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The steam tunnel (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, tracking shot through a narrow tube, object POV riding a puff of steam, warm white steam light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The camera rides a puff of white steam as it rushes up into a narrow tube near the handle, the tiny engineer running beside it inside the tube, raincoat flapping, toward a small round metal disc at the end.
+For motion: the camera travels forward through the tube at the speed of the steam, holding the same height.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Boiling water makes steam. Some of it is guided into this little tunnel. Straight to a tiny round disc. My job: stand next to the disc. Bravely."
+Audio: a whooshing rush of steam through a pipe, his tiny boots running.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Click (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, warm white steam backlight. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: A small round two-layer metal disc, one side copper colored and one side silver, sits in the steam; as it heats it suddenly snaps from curved one way to curved the other way and pushes a little plastic rod, which flips a switch. The tiny engineer jumps back with a surprised, panicked face.
+For motion: slow push in toward the disc over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The disc is two metals glued together. They stretch differently when hot. So the disc bends, then snaps. Click. That pushes the switch off. Done."
+Audio: steam hiss building, then a sharp metallic snap and a loud click.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm soft steam light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer sits on the handle of the kettle in drifting steam, his goggles completely fogged, cheeks red from the heat. He wipes one lens with his finger, looks into the lens and speaks to camera, lips synced, deadpan.
+For motion: completely locked-off camera; only the engineer and steam move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "There's a second cutoff too, in case you boil it dry. Two safety switches. One engineer. Zero breaks. My goggles have been foggy since Tuesday. Send a cloth."
+Audio: gentle steam, the bubbling fading to silence.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your kettle. It turns itself off. No computer. No timer. No chip. Just steam, two metals, and me guarding a very important tunnel. Under the floor, a heating element pours up to three kilowatts into the water. That's a lot. The whole kettle roars. Then the water hits one hundred degrees. Boiling water makes steam. Some of it is guided into this little tunnel. Straight to a tiny round disc. My job: stand next to the disc. Bravely. The disc is two metals glued together. They stretch differently when hot. So the disc bends, then snaps. Click. That pushes the switch off. Done. There's a second cutoff too, in case you boil it dry. Two safety switches. One engineer. Zero breaks. My goggles have been foggy since Tuesday. Send a cloth.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR KETTLE
+- NO COMPUTER
+- HEATING PLATE
+- STEAM TUNNEL
+- BIMETAL DISC → CLICK
+- BOIL-DRY CUTOFF
+- SEND SUNSCREEN
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your kettle. It turns itself off. No computer. ☕
+
+Our tiny engineer guards the steam tunnel. He is not paid enough.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Ấm siêu tốc cơ tự ngắt nhờ đĩa lưỡng kim (2 lớp kim loại giãn nở khác nhau): hơi nước được dẫn qua một ống nhỏ tới đĩa, đĩa nóng lên thì bật cong 'tách' và đẩy công tắc ngắt điện. Ấm còn có lớp bảo vệ thứ hai ngắt điện khi đun cạn. Nước sôi ở 100 °C (ngang mực nước biển). Ấm dùng điện 230 V thường có công suất 2–3 kW.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing on a dry steel ledge inside an electric kettle above the waterline, tiny bubbles rising from the floor, warm light glowing from the hot base, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, lateral tracking shot, low angle, warm soft light glowing up from the hot base. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside an electric kettle full of water, seen as a huge steel room. The tiny engineer walks along the dry ledge above the waterline as tiny bubbles start rising from the floor. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (The heating plate) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, worm's-eye view, warm orange glow from below. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Under the kettle floor, a flat heating element glows deep orange, and above it the water starts to churn with big bubbles. The tiny engineer stands on the edge of the hot plate holding up his remote like a thermometer, a gauge on his backpack climbing fast. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (The steam tunnel) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, tracking shot through a narrow tube, object POV riding a puff of steam, warm white steam light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The camera rides a puff of white steam as it rushes up into a narrow tube near the handle, the tiny engineer running beside it inside the tube, raincoat flapping, toward a small round metal disc at the end.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (Click) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, slow push in, eye level, warm white steam backlight. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: A small round two-layer metal disc, one side copper colored and one side silver, sits in the steam; as it heats it suddenly snaps from curved one way to curved the other way and pushes a little plastic rod, which flips a switch. The tiny engineer jumps back with a surprised, panicked face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, warm soft steam light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer sits on the handle of the kettle in drifting steam, his goggles completely fogged, cheeks red from the heat. He wipes one lens with his finger, looks into the lens and looks into the lens with a deadpan face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

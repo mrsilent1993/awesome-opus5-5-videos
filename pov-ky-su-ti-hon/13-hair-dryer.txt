@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 13: MÁY SẤY TÓC
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 135 từ (~43 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your hair dryer. It's a toaster with a fan.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, warm orange glow from the heating coils ahead. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside the barrel of a hair dryer, a long tube with glowing orange coils wound around a central core ahead. The tiny engineer stands in the middle of the tube, red scarf and hair blown wildly forward by a strong wind, looking at the camera with a neutral face.
+For motion: completely locked-off camera; only the wind, scarf and glowing coils move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your hair dryer. It's basically a toaster with a fan. Same glowing wire. Same heat. Plus a hurricane. I work here. Every morning."
+Audio: a loud steady roar of rushing air, a high whine of a small motor.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The fan (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, cool light from the back grille. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: At the back of the dryer, a small plastic fan with curved blades spins fast behind a round mesh grille, pulling air in. The tiny engineer clings to the grille with both hands, legs flying sideways in the wind, a single hair caught on the mesh next to him.
+For motion: completely locked-off camera; the fan blades spin fast with motion blur.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "At the back, a little motor spins a fan really fast. It sucks room air through this mesh. The mesh catches hair and dust. And small engineers."
+Audio: a whirring fan, air sucking through mesh.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The coil (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, warm orange glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view of zigzag nichrome heating wire wound around a heat-proof mica frame, glowing bright orange; cold blue air flowing over it turns warm orange as it passes, drawn as colored streaks.
+For motion: slow push in toward the glowing coil over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The air blows across a coil of nichrome wire. Same metal as your toaster. Electricity heats it red hot, and the wind carries that heat to your hair."
+Audio: a crackling electric buzz, rushing air.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Thermal cutoff (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, low angle, warm orange glow turning dim. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Dust and hair clog the back mesh; inside, the coils glow hotter and hotter, the gauge on the engineer's backpack swings into the red, then a small safety switch clicks open and all the coils go dark. The engineer looks up with a surprised, panicked face.
+For motion: completely locked-off camera; only the glow, gauge and engineer change.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Clog that mesh, and there's less air to carry the heat away. Things get too hot. A safety switch cuts the power. That's why your dryer suddenly quits."
+Audio: the fan straining, a sharp click, then the hum dying away.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm soft bathroom light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The wind has stopped. The tiny engineer stands at the nozzle opening, his black hair blown into a wild giant puff, scarf wrapped around his face. He pulls the scarf down, looks into the lens and speaks to camera, lips synced, deadpan.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Around eighteen hundred watts of heat, blasting through a tube. And people blame their hair. Clean the filter. Please. And look at my hair. Send a comb."
+Audio: quiet bathroom echo, a dripping tap.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your hair dryer. It's basically a toaster with a fan. Same glowing wire. Same heat. Plus a hurricane. I work here. Every morning. At the back, a little motor spins a fan really fast. It sucks room air through this mesh. The mesh catches hair and dust. And small engineers. The air blows across a coil of nichrome wire. Same metal as your toaster. Electricity heats it red hot, and the wind carries that heat to your hair. Clog that mesh, and there's less air to carry the heat away. Things get too hot. A safety switch cuts the power. That's why your dryer suddenly quits. Around eighteen hundred watts of heat, blasting through a tube. And people blame their hair. Clean the filter. Please. And look at my hair. Send a comb.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR HAIR DRYER
+- TOASTER + FAN
+- THE INTAKE
+- NICHROME COIL
+- THERMAL CUTOFF
+- CLEAN THE FILTER
+- SEND A COMB
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your hair dryer. It's basically a toaster with a fan. 💨
+
+Our tiny engineer works in a wind tunnel. His hair is not okay.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Máy sấy tóc gồm quạt kéo không khí vào từ phía sau và cuộn dây điện trở (nichrome, giống máy nướng bánh mì) làm nóng luồng khí. Phổ biến khoảng 1.800–2.000 W. Có cầu chì/công tắc nhiệt ngắt điện khi quá nóng; lưới phía sau chặn tóc và bụi bị hút vào — lưới bẩn làm máy nóng quá và tự ngắt.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing inside the barrel of a hair dryer with glowing orange heating coils ahead, his hair and red scarf blown forward by strong wind, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, low angle, warm orange glow from the heating coils ahead. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside the barrel of a hair dryer, a long tube with glowing orange coils wound around a central core ahead. The tiny engineer stands in the middle of the tube, red scarf and hair blown wildly forward by a strong wind, looking at the camera with a neutral face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (The fan) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, eye level, cool light from the back grille. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: At the back of the dryer, a small plastic fan with curved blades spins fast behind a round mesh grille, pulling air in. The tiny engineer clings to the grille with both hands, legs flying sideways in the wind, a single hair caught on the mesh next to him. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (The coil) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, slow push in, eye level, warm orange glow. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Macro view of zigzag nichrome heating wire wound around a heat-proof mica frame, glowing bright orange; cold blue air flowing over it turns warm orange as it passes, drawn as colored streaks.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (Thermal cutoff) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, low angle, warm orange glow turning dim. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Dust and hair clog the back mesh; inside, the coils glow hotter and hotter, the gauge on the engineer's backpack swings into the red. The engineer looks up with a surprised, panicked face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, warm soft bathroom light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The wind has stopped. The tiny engineer stands at the nozzle opening, his black hair blown into a wild giant puff, scarf wrapped around his face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 17: BÀN CHẢI ĐIỆN
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 132 từ (~42 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside an electric toothbrush. It charges without touching metal.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, soft cool light through white plastic. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside the sealed white handle of an electric toothbrush: smooth plastic walls glowing softly, a battery like a big cylinder, a small motor, a copper coil at the bottom. The tiny engineer stands next to the battery and looks at the camera with a neutral face.
+For motion: completely locked-off camera; only the soft light shimmers.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside an electric toothbrush. It charges without touching metal. No plug. No contacts. No holes. I'm sealed in here. That's the whole design."
+Audio: a quiet hollow plastic room tone.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Magnetic charging (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, faint cyan glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: At the bottom of the handle, a copper coil glows; below the plastic wall, another copper coil in the charging base pulses, and invisible magnetic waves drawn as soft cyan rings pass up through the plastic between them. The engineer stands on the coil, his hair standing up slightly.
+For motion: completely locked-off camera; only the glowing rings move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The charging base has a coil of wire. So does the handle. The base makes a changing magnetic field. It passes right through the plastic. Into this coil."
+Audio: a gentle pulsing electric hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Waterproof (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, soft cool light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Outside the sealed handle, water splashes and runs down the plastic wall, drawn as big glossy droplets; inside, the tiny engineer stands perfectly dry, raising a thumbs up with a happy face, the battery charging with a soft glow.
+For motion: slow push in toward the engineer over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "That turns back into electricity and charges the battery. No metal contacts means no holes for water. Rinse it all you want. I stay dry. Mostly."
+Audio: splashing water outside, muffled, a calm hum inside.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The shake (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, soft cool light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The brush turns on: the little motor spins and the whole handle vibrates furiously; the tiny engineer clings to the motor with both arms, his whole body shaking in a blur, goggles rattling, with a surprised, panicked face.
+For motion: completely locked-off camera; the interior vibrates with a fast motion blur.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Press the button, the motor shakes the brush head. Sonic brushes shake it tens of thousands of times a minute. Not scrubbing. Vibrating. Very fast."
+Audio: a loud high buzzing hum, rattling.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft warm bathroom light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The brush has stopped. The tiny engineer sits leaning against the battery, hair messy, goggles crooked, still trembling slightly. He looks into the lens and speaks to camera, lips synced, deadpan, ending with a tired blink.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Dentists recommend two minutes, twice a day. Two minutes. Of that. Twice. Every day. I can't feel my teeth. And I don't have teeth to brush. Send a seatbelt."
+Audio: silence after the buzz, a dripping tap.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside an electric toothbrush. It charges without touching metal. No plug. No contacts. No holes. I'm sealed in here. That's the whole design. The charging base has a coil of wire. So does the handle. The base makes a changing magnetic field. It passes right through the plastic. Into this coil. That turns back into electricity and charges the battery. No metal contacts means no holes for water. Rinse it all you want. I stay dry. Mostly. Press the button, the motor shakes the brush head. Sonic brushes shake it tens of thousands of times a minute. Not scrubbing. Vibrating. Very fast. Dentists recommend two minutes, twice a day. Two minutes. Of that. Twice. Every day. I can't feel my teeth. And I don't have teeth to brush. Send a seatbelt.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR TOOTHBRUSH
+- NO METAL CONTACTS
+- MAGNETIC CHARGING
+- SEALED & WATERPROOF
+- TENS OF THOUSANDS / MIN
+- 2 MINUTES
+- SEND A SEATBELT
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside an electric toothbrush. It charges without touching metal. 🪥
+
+Our tiny engineer lives in a sealed, waterproof box. On purpose.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Bàn chải điện sạc bằng cảm ứng điện từ: cuộn dây trong đế tạo từ trường biến thiên, cuộn dây trong thân bàn chải nhận năng lượng qua vỏ nhựa — không có tiếp điểm kim loại, nên thân bàn chải kín, chống nước. Bên trong có pin sạc, mô-tơ rung hoặc mô-tơ xoay; loại sonic rung hàng chục nghìn lần mỗi phút.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing inside the sealed white handle of an electric toothbrush next to a big cylindrical battery and a copper coil, soft light through white plastic, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, low angle, soft cool light through white plastic. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside the sealed white handle of an electric toothbrush: smooth plastic walls glowing softly, a battery like a big cylinder, a small motor, a copper coil at the bottom. The tiny engineer stands next to the battery and looks at the camera with a neutral face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (Magnetic charging) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, worm's-eye view, faint cyan glow. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: At the bottom of the handle, a copper coil glows; below the plastic wall, another copper coil in the charging base pulses, and invisible magnetic waves drawn as soft cyan rings pass up through the plastic between them. The engineer stands on the coil, his hair standing up slightly. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (Waterproof) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, slow push in, eye level, soft cool light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Outside the sealed handle, water splashes and runs down the plastic wall, drawn as big glossy droplets; inside, the tiny engineer stands perfectly dry, raising a thumbs up with a happy face, the battery charging with a soft glow.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (The shake) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, eye level, soft cool light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The brush turns on: the little motor spins and the whole handle vibrates furiously; the tiny engineer clings to the motor with both arms, his whole body shaking in a blur, goggles rattling, with a surprised, panicked face.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, soft warm bathroom light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The brush has stopped. The tiny engineer sits leaning against the battery, hair messy, goggles crooked, still trembling slightly. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

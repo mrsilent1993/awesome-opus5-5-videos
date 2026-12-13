@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 15: BÓNG ĐÈN LED
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 137 từ (~43 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside an LED bulb. The light is actually blue.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, bright clean white light from above. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a frosted LED light bulb dome, like a glowing white sky. The tiny engineer stands on a flat circuit board covered with rows of small yellow square chips that glow brilliantly; he shields his goggles with one hand and looks at the camera with a neutral face.
+For motion: completely locked-off camera; only the glow shimmers.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside an LED bulb. The light is actually blue. Your white light is a trick. A very good trick. I'm standing on it. My eyes are not okay."
+Audio: a faint electronic hum, a soft bright tone.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Blue chip (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, slow push in, eye level, intense blue light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view of one LED chip: a tiny glowing intensely blue crystal at the center, covered by a thick dome of yellow material. Blue light shoots up into the yellow layer, and white light comes out of the top. The tiny engineer peeks at it through his fingers.
+For motion: slow push in toward the chip over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Each chip glows deep blue. It's coated in yellow phosphor. Some blue light turns yellow. Blue plus yellow looks white to your eyes. That's the trick."
+Audio: a pure humming tone, rising.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The Nobel prize (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, warm golden spotlight. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer stands on top of one glowing LED chip like a podium, in a warm golden spotlight, holding his remote up like a trophy, with a big happy face; confetti made of tiny blue sparks falls around him.
+For motion: completely locked-off camera; only the sparks and engineer move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Red and green LEDs were easy. Bright blue took decades. Three scientists cracked it, and won the Nobel Prize in 2014. For this. The chip under my boots."
+Audio: a short triumphant fanfare, tiny applause.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The driver (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, slow push in, low angle, cool light inside the bulb base. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside the base of the bulb, a tiny circuit board with capacitors standing like towers and a coil; zig-zag wavy electric currents come in from the bottom and leave as straight steady lines going up. The engineer stands between the capacitors pressing a button on his remote.
+For motion: slow push in toward the engineer over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Down in the base, a little circuit called the driver changes your wall power into steady current. LEDs hate wobbly power. And the metal base pulls away heat."
+Audio: a soft electrical buzz settling into a smooth hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, bright white light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer sits on the edge of the circuit board in front of the glowing chips, wearing a pair of tiny dark sunglasses over his goggles. He looks into the lens and speaks to camera, lips synced, deadpan, then breaks into a big happy smile.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Result? At least seventy-five percent less power than old bulbs, and it lasts up to twenty-five times longer. Twenty-five times longer with me inside. Send sunglasses."
+Audio: a steady hum, a tiny click of sunglasses.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside an LED bulb. The light is actually blue. Your white light is a trick. A very good trick. I'm standing on it. My eyes are not okay. Each chip glows deep blue. It's coated in yellow phosphor. Some blue light turns yellow. Blue plus yellow looks white to your eyes. That's the trick. Red and green LEDs were easy. Bright blue took decades. Three scientists cracked it, and won the Nobel Prize in 2014. For this. The chip under my boots. Down in the base, a little circuit called the driver changes your wall power into steady current. LEDs hate wobbly power. And the metal base pulls away heat. Result? At least seventy-five percent less power than old bulbs, and it lasts up to twenty-five times longer. Twenty-five times longer with me inside. Send sunglasses.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE AN LED BULB
+- THE LIGHT IS BLUE
+- BLUE + YELLOW = WHITE
+- NOBEL PRIZE 2014
+- DRIVER: AC → DC
+- 75% LESS ENERGY
+- SEND SUNGLASSES
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside an LED bulb. The light is actually blue. 💡
+
+Our tiny engineer is wearing sunglasses over his goggles. For science.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Đèn LED trắng thực chất là chip LED xanh dương phủ lớp phosphor vàng; xanh + vàng → mắt thấy trắng. Nobel Vật lý 2014 trao cho Akasaki, Amano, Nakamura vì phát minh LED xanh hiệu quả. Theo Bộ Năng lượng Mỹ, LED tiết kiệm ít nhất 75% điện so với bóng sợi đốt và bền hơn tới ~25 lần. Bóng có bộ driver đổi điện xoay chiều sang một chiều, và tản nhiệt ở đuôi.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing on a circuit board covered with glowing yellow LED chips inside a frosted bulb dome, shielding his goggles from the bright light, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, low angle, bright clean white light from above. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside a frosted LED light bulb dome, like a glowing white sky. The tiny engineer stands on a flat circuit board covered with rows of small yellow square chips that glow brilliantly; he shields his goggles with one hand and looks at the camera with a neutral face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (Blue chip) ----------
+9:16 vertical still image, the first frame of a video shot. Extreme close-up, slow push in, eye level, intense blue light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Macro view of one LED chip: a tiny glowing intensely blue crystal at the center, covered by a thick dome of yellow material. Blue light shoots up into the yellow layer, and white light comes out of the top. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (The Nobel prize) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, eye level, warm golden spotlight. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer stands on top of one glowing LED chip like a podium, in a warm golden spotlight, holding his remote up like a trophy, with a big happy face; confetti made of tiny blue sparks falls around him.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (The driver) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, slow push in, low angle, cool light inside the bulb base. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside the base of the bulb, a tiny circuit board with capacitors standing like towers and a coil; zig-zag wavy electric currents come in from the bottom and leave as straight steady lines going up. The engineer stands between the capacitors pressing a button on his remote. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, bright white light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer sits on the edge of the circuit board in front of the glowing chips, wearing a pair of tiny dark sunglasses over his goggles. He looks into the lens and looks into the lens with a deadpan face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

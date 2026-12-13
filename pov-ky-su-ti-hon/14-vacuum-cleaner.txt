@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 14: MÁY HÚT BỤI
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 139 từ (~44 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your vacuum cleaner. It doesn't actually suck.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside the long tube of a vacuum cleaner hose. The tiny engineer walks along the ribbed inner wall as crumbs, dust bunnies and a giant lost button tumble past him toward the machine. He stops and looks at the camera with a neutral face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the ribbed hose sliding past.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your vacuum cleaner. It doesn't actually suck. Nothing sucks. Physics doesn't allow it. The air outside is pushing everything in here. Including me."
+Audio: a deep roaring wind, rattling crumbs.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Low pressure (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, cool light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Deep inside, a fast spinning fan with many blades throws air out of the back of the machine. In front of it, the air inside the machine is drawn as sparse, thin and pale, while outside the hose the air is drawn as dense, crowded and pushing. The engineer holds his remote up, a gauge on his backpack dropping.
+For motion: completely locked-off camera; only the fan, air particles and gauge move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "A motor spins a fan that throws air out the back. Now there's less air inside. Lower pressure. And the whole atmosphere outside starts pushing in."
+Audio: a high-pitched motor whine, air rushing out of an exhaust.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Object POV – the dust bunny (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, tracking shot along the hose, object POV riding a dust bunny, cool soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The camera rides on a big fluffy dust bunny shooting through the hose at high speed; the tiny engineer rides on top of the dust bunny like a surfer, arms out for balance, the ribs of the hose streaking past.
+For motion: the camera travels forward along the hose at the speed of the dust, holding the same height.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "That push is strong. Every square centimeter of your floor has about a kilogram of air pressing down on it. Release some pressure, and dust goes flying."
+Audio: a roaring rush of wind, a delighted tiny shout.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The cyclone (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, high angle, cool clear light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a clear plastic dust bin, air spirals around in a fast whirlwind; heavy dust and crumbs are flung outward against the wall and slide down into a pile while clean air rises up the middle. The engineer stands on the pile looking up at the swirl, amazed, with a happy face.
+For motion: completely locked-off camera; only the swirling air and dust move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Many vacuums spin the air into a cyclone. Heavy dust gets flung to the wall and drops. James Dyson built five thousand one hundred twenty-seven prototypes to get this right."
+Audio: a whooshing swirl, crumbs pattering down.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft warm light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: In the dust bin, the tiny engineer sits on a mountain of dust and crumbs wearing his goggles, a lost LEGO-like generic toy brick and a coin beside him. He sneezes, then looks into the lens and speaks to camera, lips synced, deadpan.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "The first powered vacuum, in 1901, was so big a horse pulled it. It parked outside and ran a hose through your window. I'd have taken that job. Send a mask."
+Audio: a tiny sneeze, the motor winding down.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your vacuum cleaner. It doesn't actually suck. Nothing sucks. Physics doesn't allow it. The air outside is pushing everything in here. Including me. A motor spins a fan that throws air out the back. Now there's less air inside. Lower pressure. And the whole atmosphere outside starts pushing in. That push is strong. Every square centimeter of your floor has about a kilogram of air pressing down on it. Release some pressure, and dust goes flying. Many vacuums spin the air into a cyclone. Heavy dust gets flung to the wall and drops. James Dyson built five thousand one hundred twenty-seven prototypes to get this right. The first powered vacuum, in 1901, was so big a horse pulled it. It parked outside and ran a hose through your window. I'd have taken that job. Send a mask.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR VACUUM
+- IT DOESN'T SUCK
+- LOW PRESSURE
+- AIR PUSHES IN
+- CYCLONE
+- 5,127 PROTOTYPES
+- 1901
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your vacuum cleaner. It doesn't actually suck. 🌪️
+
+Our tiny engineer explains air pressure. While being air-pressured.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Máy hút bụi không 'hút': quạt đẩy khí ra, làm áp suất bên trong thấp hơn; áp suất khí quyển bên ngoài đẩy không khí (và bụi) vào ống. Máy hút bụi cơ giới đầu tiên của Hubert Cecil Booth (Anh, 1901) to như xe ngựa, đỗ ngoài đường, gọi là 'Puffing Billy'. Máy lọc xoáy (cyclone) tách bụi bằng lực ly tâm; James Dyson làm 5.127 mẫu thử trước khi thành công.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing inside a ribbed vacuum cleaner hose as crumbs and dust bunnies tumble past him, cool soft light, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, lateral tracking shot, low angle, cool soft light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside the long tube of a vacuum cleaner hose. The tiny engineer walks along the ribbed inner wall as crumbs, dust bunnies and a giant lost button tumble past him toward the machine. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (Low pressure) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, worm's-eye view, cool light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Deep inside, a fast spinning fan with many blades throws air out of the back of the machine. In front of it, the air inside the machine is drawn as sparse, thin and pale, while outside the hose the air is drawn as dense, crowded and pushing. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (Object POV – the dust bunny) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, tracking shot along the hose, object POV riding a dust bunny, cool soft light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The camera rides on a big fluffy dust bunny shooting through the hose at high speed; the tiny engineer rides on top of the dust bunny like a surfer, arms out for balance, the ribs of the hose streaking past.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (The cyclone) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, static locked-off, high angle, cool clear light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside a clear plastic dust bin, air spirals around in a fast whirlwind; heavy dust and crumbs are flung outward against the wall and slide down into a pile while clean air rises up the middle. The engineer stands on the pile looking up at the swirl, amazed, with a happy face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, soft warm light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: In the dust bin, the tiny engineer sits on a mountain of dust and crumbs wearing his goggles, a lost LEGO-like generic toy brick and a coin beside him. He sneezes. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

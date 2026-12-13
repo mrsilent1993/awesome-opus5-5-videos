@@ -1,0 +1,121 @@
+POV KỸ SƯ TÍ HON – TẬP 18: PIN AA
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 129 từ (~41 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside a battery. There's no electricity in here.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool silver light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside an AA battery, a tall cylindrical room: a thick dark ring of black powder lines the outer wall, a gray paste fills the center, and a papery wall separates them. The tiny engineer walks along the papery wall and looks at the camera with a neutral face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the layers sliding past with parallax.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside a battery. There's no electricity in here. None. It's chemicals. Waiting. Zinc on one side. Manganese dioxide on the other. And me in the middle."
+Audio: a quiet low hum, the crunch of powder under boots.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Two chemicals (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, cool soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: On one side, gray zinc powder particles glow faintly and want to give away tiny sparkling electrons; on the other side, dark manganese dioxide particles reach out to grab them. The engineer stands between them on the papery wall, arms spread like a referee.
+For motion: completely locked-off camera; only the sparkling electrons move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Zinc really wants to get rid of electrons. Manganese dioxide really wants them. They're desperate to trade. Just one problem. This wall."
+Audio: a crackling static tension, a tiny whistle.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The wall (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, cool blue light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view of the separator wall: small round ions drift right through tiny pores in the wall, but glowing electrons bounce off it and pile up, unable to pass. The engineer stands on top of the wall with folded arms, very serious.
+For motion: slow push in toward the wall over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "This separator lets charged atoms called ions through. But not electrons. Electrons are blocked. So they're stuck. Until you give them another road."
+Audio: soft pops of electrons bouncing off, a gentle flow sound.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The long way around (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, tracking shot along the wire, object POV riding an electron, warm light from a glowing bulb ahead. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The camera rides a glowing electron as it leaves the bottom of the battery, races along a copper wire, through a small light bulb that lights up warm, and back into the top of the battery; the tiny engineer rides along on the electron, holding on.
+For motion: the camera travels forward along the wire at the speed of the electron, in one smooth loop.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Connect a device, and electrons finally run the long way around. Out one end, through your flashlight, into the other end. That flow is electricity."
+Audio: a fast electric zip, a warm glow sound as the bulb lights.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, dim warm light that slowly fades. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer sits on the papery wall inside the battery as the zinc around him slowly turns dull and gray, the glow fading. He looks into the lens and speaks to camera, lips synced, deadpan, then gives a slow tired blink.
+For motion: completely locked-off camera; only the fading light and engineer change.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "One point five volts. When the zinc is used up, the battery is dead. Alessandro Volta built the first one in 1800. From a stack of metal discs. I want a raise."
+Audio: a slow fading hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside a battery. There's no electricity in here. None. It's chemicals. Waiting. Zinc on one side. Manganese dioxide on the other. And me in the middle. Zinc really wants to get rid of electrons. Manganese dioxide really wants them. They're desperate to trade. Just one problem. This wall. This separator lets charged atoms called ions through. But not electrons. Electrons are blocked. So they're stuck. Until you give them another road. Connect a device, and electrons finally run the long way around. Out one end, through your flashlight, into the other end. That flow is electricity. One point five volts. When the zinc is used up, the battery is dead. Alessandro Volta built the first one in 1800. From a stack of metal discs. I want a raise.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE A BATTERY
+- NO ELECTRICITY STORED
+- ZINC
+- MANGANESE DIOXIDE
+- THE WALL
+- 1.5 VOLTS
+- VOLTA, 1800
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside a battery. There's no electricity in here. 🔋
+
+Our tiny engineer guards a wall that electrons are not allowed to cross.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Pin không chứa sẵn điện mà chứa năng lượng hóa học. Pin AA kiềm: cực âm là bột kẽm, cực dương là mangan dioxit, chất điện phân kali hydroxit; điện áp danh định 1,5 V. Lớp ngăn (separator) cho ion đi qua nhưng không cho electron đi qua, nên electron buộc phải chạy vòng qua mạch ngoài — qua thiết bị của bạn. Alessandro Volta làm pin đầu tiên (pin Volta) năm 1800.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT (tạo TRƯỚC, rồi dùng làm khung hình đầu cho Muse)
+==================================================
+Cách dùng:
+  B1. Tạo ẢNH KHÓA TẬP bên dưới (Muse / Gemini / Midjourney…), ĐÍNH KÈM character sheet. Tạo vài lần, chọn ảnh giống nhân vật nhất.
+  B2. Tạo 5 ẢNH KHUNG ĐẦU cho 5 clip, mỗi lần ĐÍNH KÈM character sheet + ảnh khóa tập ở B1.
+  B3. Trong Muse chọn chế độ ảnh → video (image-to-video): đặt ảnh khung đầu của clip làm frame đầu, dán prompt clip tương ứng ở trên.
+  → Nhân vật bị 'khóa' theo ảnh, không bị đổi mặt / đổi áo giữa các clip.
+
+---------- ẢNH KHÓA TẬP ----------
+9:16 vertical still image. Full-body shot, low angle, giant-scale environment around a tiny character. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. He is standing on the papery separator wall inside an AA battery, black powder on one side and gray paste on the other, cool silver light, looking at the viewer with a neutral deadpan face. Macro-lens feel, shallow depth of field. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 1 (Hook) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, lateral tracking shot, low angle, cool silver light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Inside an AA battery, a tall cylindrical room: a thick dark ring of black powder lines the outer wall, a gray paste fills the center, and a papery wall separates them. The tiny engineer walks along the papery wall and looks at the camera with a neutral face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 2 (Two chemicals) ----------
+9:16 vertical still image, the first frame of a video shot. Medium shot, static locked-off, worm's-eye view, cool soft light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: On one side, gray zinc powder particles glow faintly and want to give away tiny sparkling electrons; on the other side, dark manganese dioxide particles reach out to grab them. The engineer stands between them on the papery wall, arms spread like a referee. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 3 (The wall) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, slow push in, eye level, cool blue light. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: Macro view of the separator wall: small round ions drift right through tiny pores in the wall, but glowing electrons bounce off it and pile up, unable to pass. The engineer stands on top of the wall with folded arms, very serious. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 4 (The long way around) ----------
+9:16 vertical still image, the first frame of a video shot. Wide shot, tracking shot along the wire, object POV riding an electron, warm light from a glowing bulb ahead. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The camera rides a glowing electron as it leaves the bottom of the battery, races along a copper wire, through a small light bulb that lights up warm, and back into the top of the battery; the tiny engineer rides along on the electron, holding on.  Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.
+
+---------- ẢNH KHUNG ĐẦU – CLIP 5 (Punchline) ----------
+9:16 vertical still image, the first frame of a video shot. Close-up, static locked-off, eye level, dim warm light that slowly fades. Macro-lens feel, shallow depth of field. A single frozen still frame. Shows the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly: same face, hair, outfit, colors and proportions. Same character as the attached episode key image. Scene, frozen at the very first moment: The tiny engineer sits on the papery wall inside the battery as the zinc around him slowly turns dull and gray, the glow fading. He looks into the lens and looks into the lens with a deadpan face. Hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, exactly matching the character sheet's drawing style. No text, no logos.

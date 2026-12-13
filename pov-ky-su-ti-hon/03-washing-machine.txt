@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 3: MÁY GIẶT
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 129 từ (~41 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your washing machine. Your clothes drown on purpose.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, soft daylight through the round glass door. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside the steel drum of a front-loading washing machine, full of holes. The tiny engineer stands among giant socks and a huge T-shirt; behind him the round glass door glows with daylight. Water starts pouring in through every hole around him.
+For motion: completely locked-off camera; only the water and clothes move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your washing machine. Your clothes drown on purpose. Day one. The drum is full of holes. Water rushes in through every single one."
+Audio: a click of the door lock, then rushing water filling the drum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Lift and drop (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, soft daylight through the door glass. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The drum slowly turns; a raised paddle along the drum wall lifts a pile of wet clothes high and drops them with a splash. The tiny engineer clings to the paddle with both hands, riding it up and down, goggles splashed.
+For motion: completely locked-off camera; the drum, paddle and clothes rotate in front of it.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "These paddles lift your clothes, then drop them. Lift. Drop. Over and over. Every splash forces water straight through the fabric. I ride paddle number two."
+Audio: heavy wet flops of fabric, sloshing water, a slow tumbling rhythm.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Detergent molecules (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, slow push in, eye level, clean soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Microscopic view of a fabric thread covered in a greasy brown blob. Tiny detergent molecules shaped like tadpoles swarm in: their tails dig into the grease, their round heads face the water, and together they lift the grease blob off the thread. The tiny engineer watches from a fiber, impressed.
+For motion: slow push in toward the grease blob over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Detergent molecules have two ends. One end loves water. One end loves grease. They grab the dirt, pull it off, and drag it away into the water."
+Audio: soft bubbling, tiny squeaks of molecules, gentle fizz.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The spin (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, high angle, bright even light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The drum spins at full speed; clothes are pressed flat against the drum wall and water sprays out through every hole in fine streaks. The tiny engineer is pinned flat against the wall like a pancake, cheeks wobbling, goggles pressed to his face, with a surprised, panicked face.
+For motion: completely locked-off camera; the drum spins fast with motion blur.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Then the spin. Over a thousand turns a minute. Water gets flung out the holes. And so do I. Pressed flat against the wall. Like a pancake."
+Audio: a rising high-pitched whine of the motor, water spraying, his tiny muffled yell.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft warm work-lamp light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: In the dark base of the machine, the dizzy engineer sits on a huge rough gray concrete block bolted inside, goggles crooked, hair dripping. He pats the concrete, looks into the lens and speaks to camera, lips synced, deadpan, then sways slightly from dizziness.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Why doesn't it walk across your floor mid-spin? Concrete. Real concrete blocks, bolted inside. I live in a building now. I'm dizzy. Send towels."
+Audio: dripping water, the motor winding down, a tiny dizzy sigh.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your washing machine. Your clothes drown on purpose. Day one. The drum is full of holes. Water rushes in through every single one. These paddles lift your clothes, then drop them. Lift. Drop. Over and over. Every splash forces water straight through the fabric. I ride paddle number two. Detergent molecules have two ends. One end loves water. One end loves grease. They grab the dirt, pull it off, and drag it away into the water. Then the spin. Over a thousand turns a minute. Water gets flung out the holes. And so do I. Pressed flat against the wall. Like a pancake. Why doesn't it walk across your floor mid-spin? Concrete. Real concrete blocks, bolted inside. I live in a building now. I'm dizzy. Send towels.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR WASHER
+- DROWN ON PURPOSE
+- LIFT. DROP. REPEAT.
+- WATER END / GREASE END
+- 1,000+ RPM
+- REAL CONCRETE
+- SEND TOWELS
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your washing machine. Your clothes drown on purpose. 🌀
+
+Our tiny engineer found concrete in here. Real concrete.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Lồng giặt đục lỗ; các gờ (lifter) nhấc quần áo lên rồi thả xuống. Phân tử chất tẩy có 1 đầu ưa nước, 1 đầu ưa dầu mỡ. Vắt thường 1.000–1.400 vòng/phút, tạo lực gấp hàng trăm lần trọng lực. Nhiều máy giặt cửa trước có khối bê tông làm đối trọng để máy không 'đi bộ' khi vắt.

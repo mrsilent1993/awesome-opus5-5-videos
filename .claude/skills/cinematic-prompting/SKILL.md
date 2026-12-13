@@ -107,3 +107,16 @@ Default look: `low-key, one motivated source (torch / dawn window), chiaroscuro,
 4. Light source named; atmosphere attached to a source.
 5. Consecutive clips vary shot size (wide → medium → ECU) so the edit breathes.
 6. Keep the series' fixed lines (e.g. `Framing:` ghost host-object line, `Audio:`, `Narrator (...)`, "No on-screen text").
+
+### C. POV Kỹ Sư Tí Hon (comedy explainer, 9:16, hand-drawn colored pencil)
+
+| Use (priority) | Avoid |
+|---|---|
+| Low Angle / Worm's-eye (parts tower over the tiny engineer) | Crash Zoom, Whip Pan, Handheld |
+| Macro-lens feel + shallow focus (miniature world) | Low-Key / Noir (machine must stay readable) |
+| Object POV (ride the bill / gas / light pulse) + Tracking | Dutch Angle |
+| Static Locked-Off for gags; Slow Push In for reveals | Two effects in one clip (no push-in + rack focus) |
+| Close-up to lens for the punchline (lip-sync, sheet expressions: neutral / surprised / happy) | Readable text on props (AI garbles it) |
+
+- Paste the same CHARACTER + STYLE block in every clip and attach the character sheet.
+- 5 clips per episode (9+9+9+9+8 s), shot sizes vary: wide → medium → close/object POV → medium → close-up punchline.

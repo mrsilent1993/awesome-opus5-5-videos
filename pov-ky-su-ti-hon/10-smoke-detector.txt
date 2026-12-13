@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 10: MÁY BÁO KHÓI
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 129 từ (~41 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your smoke alarm. There's radioactive metal in here.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool white LED light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a ceiling smoke alarm. The tiny engineer walks past a small metal chamber where a tiny button glows faintly and flicks out little sparks. He stops, pulls his goggles down tight and looks at the camera with a surprised, panicked face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, circuit parts sliding past in the foreground.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your smoke alarm. There's radioactive metal in here. Americium-241. Less than a millionth of a gram. I checked my goggles twice. Then twice more."
+Audio: a faint Geiger-counter crackle, a quiet electronic hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Stopped by paper (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, profile side view, clean even light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer holds up a sheet of white paper like a shield; glowing alpha particle streaks fly toward it from the glowing button and stop dead against the paper. He peeks over the top of the paper with a relieved, happy face.
+For motion: completely locked-off camera; only the particles and engineer move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "It fires alpha particles. Weak ones. A sheet of paper stops them. So do a few centimeters of air. The plastic case is plenty. Phew. Okay. Back to work."
+Audio: tiny taps of particles hitting paper, a relieved exhale.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The current (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, soft cool light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Between two parallel metal plates, alpha streaks knock tiny glowing electrons off air molecules, and a calm stream of glowing blue charged air flows steadily between the plates. The tiny engineer sits on the edge of one plate watching the stream like a river.
+For motion: slow push in toward the plates over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The particles knock electrons off air molecules. That charged air lets a tiny current flow between two plates. Day and night. Steady. Boring. Perfect."
+Audio: a steady soft electrical hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Smoke! (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, cool light turning to flashing red. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Gray smoke rolls into the chamber and swallows the blue stream, which fades to a trickle; the whole chamber flashes red. The tiny engineer clamps his hands over his ears with a surprised, panicked face as the horn blasts.
+For motion: completely locked-off camera; only the smoke, light and engineer move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Smoke drifts in and grabs the charged air. The current drops. The circuit panics. Eighty-five decibels at three meters. I'm at zero meters."
+Audio: a swirl of smoke, the hum fading, then loud piercing alarm beeps.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, cool blue night light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: In the dark alarm at night, the tiny engineer hugs a giant battery whose glow is fading; a small red light blinks once with a chirp above him. He looks into the lens and speaks to camera, lips synced, deadpan, flinching at the chirp.
+For motion: completely locked-off camera; only the engineer and blinking light change.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "A single chirp every minute? Not a fire. Low battery. It loves three AM, when cold air weakens the battery. Your problem. And mine. Send a battery."
+Audio: night silence, one short high chirp, crickets.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your smoke alarm. There's radioactive metal in here. Americium-241. Less than a millionth of a gram. I checked my goggles twice. Then twice more. It fires alpha particles. Weak ones. A sheet of paper stops them. So do a few centimeters of air. The plastic case is plenty. Phew. Okay. Back to work. The particles knock electrons off air molecules. That charged air lets a tiny current flow between two plates. Day and night. Steady. Boring. Perfect. Smoke drifts in and grabs the charged air. The current drops. The circuit panics. Eighty-five decibels at three meters. I'm at zero meters. A single chirp every minute? Not a fire. Low battery. It loves three AM, when cold air weakens the battery. Your problem. And mine. Send a battery.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR SMOKE ALARM
+- AMERICIUM-241
+- STOPPED BY PAPER
+- TINY CURRENT
+- SMOKE → ALARM
+- 85 dB
+- 3 AM CHIRP = LOW BATTERY
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your smoke alarm. There's radioactive metal in here. ☢️
+
+Our tiny engineer checked his goggles twice. Then the battery died at 3 AM.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Máy báo khói loại ion hóa chứa americium-241, dưới một phần triệu gam; phát hạt alpha, bị tờ giấy hoặc vài cm không khí chặn. Hạt alpha ion hóa không khí → dòng điện nhỏ giữa 2 tấm kim loại; khói bám vào ion → dòng giảm → còi kêu. Còi chuẩn 85 dB ở 3 m. Tiếng 'chíp' lẻ mỗi phút = pin yếu, hay xảy ra ban đêm vì nhiệt độ thấp làm giảm điện áp pin.

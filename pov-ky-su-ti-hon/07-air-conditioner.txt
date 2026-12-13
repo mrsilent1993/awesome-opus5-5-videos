@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 7: ĐIỀU HÒA
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 142 từ (~45 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your air conditioner. It's a fridge for your room.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool blue light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside the indoor unit of a wall air conditioner. The tiny engineer walks along rows of thin metal fins that tower over him like a silver forest, a cold breeze blowing his red scarf. He stops and looks at the camera with a neutral face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the fins sliding past in the foreground with parallax.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your air conditioner. It's basically a fridge for your room. It doesn't make cold either. It carries your room's heat outside. Every bit of it."
+Audio: a steady whoosh of air, the low hum of a fan.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Cold coils (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, cold blue light glowing from the coils. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Looking up at the copper coils behind the fins: inside them a liquid bubbles and boils, shown through see-through pipes. Warm orange room air is pulled through by a big drum fan and comes out the other side cool blue.
+For motion: completely locked-off camera; only the air, fan and bubbles move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "A fan pulls warm room air through these cold coils. The liquid inside boils and soaks up the heat. Cool air comes out. Your room feels amazing. I feel windy."
+Audio: gurgling liquid in pipes, a whirring drum fan.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The drip (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, cool soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view of the cold fins: tiny water droplets form out of thin air on the metal, grow, and roll down into a tray. The tiny engineer holds up both hands and catches a giant droplet, which splashes over him.
+For motion: slow push in toward the droplets over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "These cold coils also pull water out of the air. That's the drip pipe outside. The first AC, in 1902, was built for a printing plant. To fight humidity. Not heat."
+Audio: tiny drips, a big splash, a gurgle of a drain pipe.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Object POV – outside (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, tracking shot through the pipe, object POV riding the gas, bright summer sunlight ahead. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The camera rides inside a copper pipe with the warm gas, through the wall and out to the outdoor unit in blazing sunshine, where a compressor squeezes the gas until it glows hot orange and a big fan blows the heat away into the street.
+For motion: the camera travels forward through the pipe at the speed of the gas, bursting out into daylight at the end.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The warm gas travels outside. A compressor squeezes it hotter than summer air. Then the big outdoor fan dumps your heat into the street. Yes. Into the street."
+Audio: a whoosh through the pipe, a compressor thrum, a loud outdoor fan.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, harsh bright summer sunlight. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: On top of the outdoor unit in blazing sun, the tiny engineer stands sweating with his raincoat hood up, the big fan roaring below and hot air rippling around him. He speaks to camera, lips synced, deadpan, then fans himself with his remote control.
+For motion: completely locked-off camera; only the engineer and the heat shimmer move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "So your AC makes the street hotter to make you cooler. That's science. Your room? Lovely. Me? I got the outdoor shift. In summer. Send ice."
+Audio: a loud outdoor fan, distant city traffic, cicadas.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your air conditioner. It's basically a fridge for your room. It doesn't make cold either. It carries your room's heat outside. Every bit of it. A fan pulls warm room air through these cold coils. The liquid inside boils and soaks up the heat. Cool air comes out. Your room feels amazing. I feel windy. These cold coils also pull water out of the air. That's the drip pipe outside. The first AC, in 1902, was built for a printing plant. To fight humidity. Not heat. The warm gas travels outside. A compressor squeezes it hotter than summer air. Then the big outdoor fan dumps your heat into the street. Yes. Into the street. So your AC makes the street hotter to make you cooler. That's science. Your room? Lovely. Me? I got the outdoor shift. In summer. Send ice.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR AC
+- A FRIDGE FOR YOUR ROOM
+- COLD COILS
+- THE DRIP = HUMIDITY
+- 1902
+- HEAT → STREET
+- SEND ICE
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your air conditioner. It's a fridge for your room. ❄️
+
+Our tiny engineer got the outdoor shift. In summer.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Điều hòa cũng là bơm nhiệt như tủ lạnh: quạt kéo khí nóng trong phòng qua dàn lạnh, môi chất sôi hút nhiệt; máy nén ở cục nóng ép khí nóng hơn không khí ngoài trời, quạt dàn nóng thải nhiệt ra ngoài. Dàn lạnh cũng ngưng tụ hơi nước → ống nước nhỏ giọt. Willis Carrier làm hệ thống đầu tiên năm 1902 cho nhà in ở Brooklyn để kiểm soát độ ẩm.

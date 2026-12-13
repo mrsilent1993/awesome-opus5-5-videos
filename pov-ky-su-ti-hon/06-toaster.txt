@@ -1,0 +1,95 @@
+POV KỸ SƯ TÍ HON – TẬP 6: MÁY NƯỚNG BÁNH MÌ
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 125 từ (~39 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your toaster. Over 500 degrees. Zero fire.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, warm orange glow from the heating wires. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a toaster slot. The tiny engineer walks between two giant slices of bread standing like walls, while zigzag wires on both sides start glowing red-orange. He stops and looks at the camera with a neutral face, the glow reflected in his goggles.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the glowing wires sliding past in the foreground.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your toaster. Over five hundred degrees. Zero fire. These glowing wires are nichrome. Nickel and chromium. They glow red hot without burning out."
+Audio: an electric click, a rising crackle of hot wires.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The wire (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, warm orange glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Looking up at the toaster wall: shiny zigzag wires wound around a flat, glassy, flaky mineral sheet of mica, glowing brighter and brighter red. The tiny engineer holds up his remote control like a thermometer, a gauge on his backpack climbing.
+For motion: completely locked-off camera; only the glow and gauge change.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Electricity struggles through this wire. That struggle becomes heat. A red glow means over five hundred degrees Celsius. Wrapped on mica, a mineral that won't burn."
+Audio: a steady electric buzz, the gauge ticking upward.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Browning (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, slow push in, eye level, warm orange glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view of the bread surface as waves of warm infrared light hit it: the pale bread slowly turns golden, then brown, tiny bubbles and crisp edges forming. The tiny engineer kneels and sniffs the crust, delighted.
+For motion: slow push in toward the bread surface over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The heat shoots out as invisible infrared light. It hits the bread. Around a hundred forty degrees, sugars and proteins react. That's browning. That's flavor."
+Audio: a soft crackle of crisping bread, a gentle sizzle.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Magnet and spring (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, low angle, warm orange glow from above. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: At the bottom of the toaster, the engineer stands next to the lever mechanism: a metal plate held down by a humming electromagnet, and a big coiled spring under tension. A small timer clicks; the magnet lets go and the spring snaps up.
+For motion: completely locked-off camera; only the mechanism moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "When you push the lever, a magnet holds it down. A timer counts. Time's up, the magnet lets go. And a spring launches everything upward. Everything."
+Audio: a magnetic hum, a ticking timer, then a sharp spring twang.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft morning kitchen window light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The toast has popped; the tiny engineer has landed on the kitchen counter next to a slice of toast, his hair slightly smoking, goggles askew. He turns to the lens and speaks to camera, lips synced, deadpan, then breaks into a big happy smile.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Pop-up toaster patent: 1921. A hundred years of launching bread. I ride it every single morning. Free flight. No seatbelt. Send a helmet."
+Audio: a pop, a soft thud of landing, birds outside the window.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your toaster. Over five hundred degrees. Zero fire. These glowing wires are nichrome. Nickel and chromium. They glow red hot without burning out. Electricity struggles through this wire. That struggle becomes heat. A red glow means over five hundred degrees Celsius. Wrapped on mica, a mineral that won't burn. The heat shoots out as invisible infrared light. It hits the bread. Around a hundred forty degrees, sugars and proteins react. That's browning. That's flavor. When you push the lever, a magnet holds it down. A timer counts. Time's up, the magnet lets go. And a spring launches everything upward. Everything. Pop-up toaster patent: 1921. A hundred years of launching bread. I ride it every single morning. Free flight. No seatbelt. Send a helmet.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR TOASTER
+- 500°C+. ZERO FIRE
+- NICHROME
+- INFRARED
+- ~140°C = BROWN
+- MAGNET + SPRING
+- 1921
+- SEND A HELMET
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your toaster. Over 500 degrees. Zero fire. 🍞
+
+Our tiny engineer commutes by toast. Every morning.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Dây nichrome (niken + crom) đỏ rực mà không cháy đứt vì có lớp oxit crom bảo vệ; dây quấn trên tấm mica cách điện. Vật bắt đầu phát sáng đỏ thấy được ở khoảng 500 °C (Celsius) trở lên. Nhiệt truyền chủ yếu bằng bức xạ hồng ngoại; bánh vàng nâu nhờ phản ứng Maillard từ khoảng 140 °C. Cần gạt được giữ bởi nam châm điện, hết giờ thì nhả, lò xo bật bánh lên. Bằng sáng chế máy nướng tự bật (Charles Strite) năm 1921.

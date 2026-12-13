@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 9: NỒI CƠM ĐIỆN
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 135 từ (~43 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your rice cooker. It knows when rice is done. No timer.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, warm soft light through drifting steam. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a rice cooker pot. The tiny engineer stands on the rim of the inner pot, looking down at a lake of water with rice grains at the bottom, steam beginning to curl up around him. He looks at the camera with a neutral face.
+For motion: completely locked-off camera; only the steam and water move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your rice cooker. It knows when rice is done. No timer. No clock. No computer, in the classic ones. Just water, heat, and one very dramatic magnet."
+Audio: a soft click of the switch, a gentle warming hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The sensor (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, warm orange glow from the heating plate. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Under the pot: a round heating plate glows orange, and in its center a spring-loaded metal button presses up against the bottom of the pot. The button turns see-through, showing a small magnet inside. The engineer pats the button proudly.
+For motion: completely locked-off camera; only the glow and the engineer move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Under the pot sits a heater. In the middle, a spring-loaded sensor pressed against the bottom. Inside the sensor? A magnet. Holding the switch on. For now."
+Audio: a warm electric hum, a faint spring creak.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Boiling (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, static locked-off, eye level, warm soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view inside the pot: water boils between rice grains, big bubbles rising, the grains swelling as they drink. The tiny engineer holds up his remote like a thermometer; a gauge on his backpack stays stuck at the same spot no matter how hard it boils.
+For motion: completely locked-off camera; only bubbles, grains and the gauge move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "While there's water, the pot can't get much past a hundred degrees. Boiling water won't get hotter. It just turns into steam. The rice drinks the rest."
+Audio: rolling bubbling water, a steady gauge tick.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Click (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, eye level, warm orange glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The water is gone; the rice is fluffy. Under the pot, the gauge on the engineer's backpack climbs; the magnet in the sensor suddenly lets go, the spring snaps down, and a switch flips with a click from a red light to a soft yellow warm light.
+For motion: slow push in toward the sensor over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "When the rice drinks the last water, the bottom heats past a hundred. Around a hundred and three degrees, the magnet loses its magnetism. Click. Switch flips to warm."
+Audio: a rising tone, then a loud satisfying click.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft warm yellow keep-warm light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer lies back on a bed of fluffy warm rice grains like a mattress, steam drifting, a tiny grain on his cheek. He turns his head to the lens and speaks to camera, lips synced, deadpan, then breaks into a big happy smile.
+For motion: completely locked-off camera; only the engineer and steam move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "First automatic rice cooker: Toshiba, 1955. Seventy years of perfect rice. The magnet just quits at a hundred and three degrees. Honestly? Same."
+Audio: a soft warm hum, gentle steam.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your rice cooker. It knows when rice is done. No timer. No clock. No computer, in the classic ones. Just water, heat, and one very dramatic magnet. Under the pot sits a heater. In the middle, a spring-loaded sensor pressed against the bottom. Inside the sensor? A magnet. Holding the switch on. For now. While there's water, the pot can't get much past a hundred degrees. Boiling water won't get hotter. It just turns into steam. The rice drinks the rest. When the rice drinks the last water, the bottom heats past a hundred. Around a hundred and three degrees, the magnet loses its magnetism. Click. Switch flips to warm. First automatic rice cooker: Toshiba, 1955. Seventy years of perfect rice. The magnet just quits at a hundred and three degrees. Honestly? Same.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR RICE COOKER
+- NO TIMER
+- THE MAGNET
+- 100°C MAX (WITH WATER)
+- 103°C → CLICK
+- 1955
+- SAME.
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your rice cooker. It knows when rice is done. No timer. 🍚
+
+Our tiny engineer relates to the magnet. Deeply.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Nồi cơm cơ (loại cổ điển) không có hẹn giờ: khi còn nước, đáy nồi không vượt quá ~100 °C vì nước sôi không nóng hơn. Khi gạo hút hết nước, đáy nóng vượt 100 °C; nam châm ferrite trong bộ cảm biến mất từ tính ở khoảng 103 °C (điểm Curie) → lò xo bật công tắc sang chế độ giữ ấm. Nồi cơm điện tự động đầu tiên: Toshiba, 1955.

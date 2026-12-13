@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 2: TỦ LẠNH
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 133 từ (~42 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your fridge. It doesn't make cold.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool white interior fridge light from above. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a home refrigerator. The tiny engineer walks along a glass shelf past a towering milk carton, giant eggs and a frosty jar, his breath fogging in the cold air. He stops and looks up at the camera with a neutral, unimpressed face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the food sliding past in the foreground with strong parallax.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your fridge. It doesn't make cold. Nothing makes cold. My job here is moving heat out. Day one. It's freezing. Ironically, it's a heat job."
+Audio: low steady fridge hum, faint crackle of frost, his tiny footsteps on glass.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Boiling below freezing (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, cold blue light glowing from the frosty back wall. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The engineer stands at the back wall of the fridge. The wall turns see-through, revealing thin metal pipes coated in frost; inside them a liquid bubbles and boils, shown as tiny rising bubbles, pulling glowing warm wisps out of the food on the shelves.
+For motion: completely locked-off camera; only the bubbles and warm wisps move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Behind this wall, pipes carry a special liquid. It boils far below freezing. Boiling soaks up heat. So it quietly steals the heat from your food."
+Audio: soft gurgling of liquid in pipes, a faint cold hiss.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Object POV – the compressor (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, tracking shot through the pipe, object POV riding the gas, warm orange glow building ahead. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The camera rides inside a pipe with the swirling gas, flowing down to a round black compressor at the bottom of the fridge; the tiny engineer clings to the outside of the pipe as it starts to vibrate. The gas is squeezed and glows hot orange.
+For motion: the camera travels forward through the pipe at the speed of the gas, holding the same height.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The warm gas flows down to the compressor. It squeezes the gas hard. Squeezed gas gets hot. Hotter than your kitchen. That's the humming you hear at night."
+Audio: a rising whoosh of gas, then the deep rhythmic hum of a compressor.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – The warm back (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, slow push in, eye level, warm orange glow from the coils. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Behind the fridge, the engineer stands in front of a black zigzag grid of coils glowing warm orange, heat shimmering off them. He wipes his forehead and fans himself with his hand, the propeller on his backpack spinning to cool him.
+For motion: slow push in toward the engineer over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Then the heat dumps out through these coils on the back. Touch the back of your fridge. Warm? That's your food's heat. I live on the hot side now."
+Audio: a warm low hum, the soft whir of his backpack propeller.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft white fridge light that switches off. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The engineer sits inside an egg tray slot on the door, facing the lens. As he talks, the door swings shut and the light clicks off; only his goggles catch a faint glow. He speaks to camera, lips synced, neutral deadpan face, and ends with a tired blink in the dark.
+For motion: completely locked-off camera; only the engineer and the light change.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Fridge: four degrees. Freezer: minus eighteen. And the light? It turns off when the door shuts. I checked. Every night. Send a flashlight."
+Audio: the thud of the door closing, a click, then silence and the hum.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your fridge. It doesn't make cold. Nothing makes cold. My job here is moving heat out. Day one. It's freezing. Ironically, it's a heat job. Behind this wall, pipes carry a special liquid. It boils far below freezing. Boiling soaks up heat. So it quietly steals the heat from your food. The warm gas flows down to the compressor. It squeezes the gas hard. Squeezed gas gets hot. Hotter than your kitchen. That's the humming you hear at night. Then the heat dumps out through these coils on the back. Touch the back of your fridge. Warm? That's your food's heat. I live on the hot side now. Fridge: four degrees. Freezer: minus eighteen. And the light? It turns off when the door shuts. I checked. Every night. Send a flashlight.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR FRIDGE
+- IT DOESN'T MAKE COLD
+- BOILS BELOW FREEZING
+- COMPRESSOR = THE HUM
+- FEEL THE BACK: WARM
+- 4°C / −18°C
+- SEND A FLASHLIGHT
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your fridge. It doesn't make cold. 🧊
+
+Our tiny engineer moved in behind the milk. He has questions about the light.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Tủ lạnh không tạo ra lạnh mà bơm nhiệt ra ngoài: môi chất sôi ở nhiệt độ dưới 0 °C trong dàn lạnh, máy nén ép khí nóng lên, dàn ở mặt sau tủ tỏa nhiệt (nên sờ sau tủ thấy ấm). Nhiệt độ khuyến nghị: ngăn mát 4 °C, ngăn đá −18 °C. Đèn tắt nhờ công tắc ở cửa.

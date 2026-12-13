@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 5: MÁY RỬA BÁT
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 127 từ (~40 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your dishwasher. There is no brush in here.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, low angle, cool white interior light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a dishwasher at night. The tiny engineer stands in the lower rack between giant dirty plates that tower over him like stone monoliths, food stuck on them. He pulls up the hood of his yellow raincoat and looks at the camera with a neutral face.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your dishwasher. There is no brush in here. No sponge. Nobody scrubs anything. Just water, chemistry, and me. In a raincoat. For a reason."
+Audio: a click of the door latch, a low hum, water starting to rush in.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The spray arm (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, cool white interior light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Looking up from the floor of the dishwasher: a long plastic spray arm above the engineer starts spinning by itself as jets of water blast out of angled holes, sweeping the plates. The engineer looks up, water spraying around him.
+For motion: completely locked-off camera; only the spray arm and water move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "This spray arm has no motor. Water shoots out of angled holes, and the push spins the whole arm. Like a garden sprinkler. Pointed directly at me."
+Audio: hissing water jets, the whirling swish of the arm.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Enzymes (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, slow push in, eye level, clean soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Microscopic view of a plate surface with stuck egg yolk and grains of starch. Tiny round enzyme creatures shaped like little chomping pac-man shapes swarm over the food and chop it into small pieces that wash away. The engineer watches from the edge of the plate, impressed.
+For motion: slow push in toward the stuck food over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The detergent is full of enzymes. Tiny proteins that chop up egg, starch and fat. Basically, they eat your leftovers. Faster than you did, honestly."
+Audio: tiny munching sounds, soft bubbling.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Hot rounds (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, slow push in, eye level, warm backlight through rising steam. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: At the bottom of the dishwasher a heating element glows orange, and thick steam rises around the plates, lit from behind. The tiny engineer stands in the hot spray, raincoat hood up, goggles fogged, wiping them with one finger.
+For motion: slow push in toward the engineer over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The water heats up to around sixty degrees Celsius. Hot water. Enzymes. Pressure. Round after round. This is why I wear the raincoat. It's not fashion."
+Audio: a steady hot hiss of steam, pounding spray.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, soft warm light as the door cracks open. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The cycle is over; the door opens a crack and soft warm light and steam drift in. The engineer sits inside an upturned drinking glass, dripping, a water drop sliding off his goggles. He speaks to camera, lips synced, deadpan, ending with a slow blink.
+For motion: completely locked-off camera; only the engineer and steam move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "First dishwasher patent? 1886. Josephine Cochrane. She was tired of servants chipping her fancy china. I'm tired too. Every night. Send a towel."
+Audio: the door clicking open, dripping water, a calm silence.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your dishwasher. There is no brush in here. No sponge. Nobody scrubs anything. Just water, chemistry, and me. In a raincoat. For a reason. This spray arm has no motor. Water shoots out of angled holes, and the push spins the whole arm. Like a garden sprinkler. Pointed directly at me. The detergent is full of enzymes. Tiny proteins that chop up egg, starch and fat. Basically, they eat your leftovers. Faster than you did, honestly. The water heats up to around sixty degrees Celsius. Hot water. Enzymes. Pressure. Round after round. This is why I wear the raincoat. It's not fashion. First dishwasher patent? 1886. Josephine Cochrane. She was tired of servants chipping her fancy china. I'm tired too. Every night. Send a towel.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR DISHWASHER
+- NO BRUSH
+- NO MOTOR ON THE ARM
+- ENZYMES EAT FOOD
+- ~60°C
+- 1886
+- SEND A TOWEL
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your dishwasher. There is no brush in here. 🍽️
+
+Our tiny engineer works the night shift. In a raincoat. For a reason.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Không có bàn chải: cánh tay phun tự quay nhờ phản lực của tia nước (như vòi tưới cỏ). Chất tẩy chứa enzyme phân giải protein (trứng), tinh bột, chất béo. Nước được đun nóng khoảng 50–70 °C. Josephine Cochrane được cấp bằng sáng chế máy rửa bát năm 1886, vì muốn bảo vệ bộ bát đĩa quý khỏi bị người làm làm sứt mẻ.

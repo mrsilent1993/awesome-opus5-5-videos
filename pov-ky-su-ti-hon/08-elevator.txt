@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 8: THANG MÁY
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 129 từ (~41 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside the elevator shaft. A giant weight does half the work.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, worm's-eye view looking up the shaft, cool white work lights along the walls. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a tall concrete elevator shaft. The tiny engineer stands on a ledge at the bottom looking up; far above, steel ropes stretch into the dark, and a huge stack of steel blocks in a frame slides down toward him along its rails.
+For motion: completely locked-off camera; only the counterweight moves down the shaft.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside the elevator shaft. A giant weight does half the work. That stack of steel blocks? The counterweight. It rides the opposite way from your car."
+Audio: an echoing shaft ambience, the creak of ropes, a deep motor hum far above.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – Balance (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, eye level, cool white work lights. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer stands on a rail bracket as the elevator car rises past on one side and the counterweight drops past on the other, balanced like a seesaw, the two crossing in the middle of the frame. He nods gravely and presses a button on his remote.
+For motion: completely locked-off camera; the car and counterweight pass each other.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "It weighs about as much as the car plus half a typical load. So the motor barely lifts anything. It just tips the balance. Very lazy. Very smart."
+Audio: a smooth whoosh as they pass, the hum of the motor.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – The ropes (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow push in, low angle, cool white work light from above. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: At the top of the shaft, several thick steel ropes wrap over a huge grooved wheel, turning slowly. The tiny engineer stands on the edge of the wheel's groove like a mountain ridge, gripping a rope that is thicker than his whole body.
+For motion: slow push in toward the wheel and the engineer over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Up top, steel ropes hang over a grooved wheel. They don't wind up. Friction grips them. And there are several. Each rope alone could hold the car."
+Audio: a deep rumble of the turning wheel, the hum of steel ropes.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Safety jaws (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, low angle, cool white work light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Next to a guide rail, a set of steel safety jaws under the car snap shut and clamp the rail with a burst of sparks, the car stopping dead. The tiny engineer, standing on the rail, gives a satisfied thumbs up with a happy face.
+For motion: completely locked-off camera; only the safety jaws and sparks move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "If the car ever drops too fast, a speed governor trips. Steel jaws clamp the rails. Elevators stopped falling in 1854. Thanks, Elisha Otis."
+Audio: a metallic clunk, a short screech and a burst of sparks, then silence.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, cool white work lights streaking past. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer rides on top of the counterweight, sitting cross-legged, as it slides down the shaft; the concrete wall streams past behind him. He looks into the lens and speaks to camera, lips synced, deadpan, ending with a slow blink.
+For motion: completely locked-off camera riding with the counterweight; the wall streams past behind him.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "Car goes up, I go down. Every ride. Same counterweight. Same view. Twenty floors of concrete wall. No windows. No music. Send music."
+Audio: a steady whoosh, the rope creak, a faint cheesy elevator-music melody.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside the elevator shaft. A giant weight does half the work. That stack of steel blocks? The counterweight. It rides the opposite way from your car. It weighs about as much as the car plus half a typical load. So the motor barely lifts anything. It just tips the balance. Very lazy. Very smart. Up top, steel ropes hang over a grooved wheel. They don't wind up. Friction grips them. And there are several. Each rope alone could hold the car. If the car ever drops too fast, a speed governor trips. Steel jaws clamp the rails. Elevators stopped falling in 1854. Thanks, Elisha Otis. Car goes up, I go down. Every ride. Same counterweight. Same view. Twenty floors of concrete wall. No windows. No music. Send music.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE THE SHAFT
+- THE COUNTERWEIGHT
+- CAR + HALF A LOAD
+- FRICTION, NOT WINDING
+- SAFETY JAWS
+- 1854
+- SEND MUSIC
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside the elevator shaft. A giant weight does half the work. 🛗
+
+Our tiny engineer rides the counterweight. Every ride. Opposite direction.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Đối trọng nặng bằng cabin cộng khoảng 40–50% tải định mức, nên mô-tơ chỉ phải kéo phần chênh lệch. Cáp không cuộn lại mà vắt qua puly có rãnh, kéo bằng ma sát; thang dùng nhiều sợi cáp, mỗi sợi đủ giữ cabin. Bộ khống chế vượt tốc kích hoạt hàm phanh kẹp vào ray. Elisha Otis trình diễn phanh an toàn năm 1854.

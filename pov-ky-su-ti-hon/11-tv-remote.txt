@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 11: REMOTE TV
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 127 từ (~40 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your TV remote. It talks in invisible light.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, soft diffused light glowing through rubber. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a TV remote. The tiny engineer walks under a ceiling of giant soft rubber button domes that bulge down like hills, each with a black pad underneath, over a green circuit board with gold patterns. He stops and holds up his own remote to compare, with a neutral face.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the button domes sliding past overhead.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your TV remote. It talks in invisible light. Above me, rubber buttons. Under each one, a tiny black carbon pad. That's the whole keyboard."
+Audio: a muffled quiet hum, soft footsteps on the circuit board.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The press (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, soft diffused light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: A giant fingertip presses down from above; a rubber dome collapses and its carbon pad slams onto the gold contacts right next to the engineer, sparking a tiny glow along the circuit. It happens again and again. He looks up with a surprised, panicked face.
+For motion: completely locked-off camera; only the button, finger and glow move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Press a button, the rubber dome collapses. Carbon touches the circuit. The chip knows which button. Volume up. Volume up. Volume up. Why?"
+Audio: a squishy rubber press, a click, again and again.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Invisible light (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, static locked-off, eye level, faint red infrared glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: At the front tip of the remote, a small clear LED bulb blinks in fast pulses of faint red light, drawn as glowing dashes and dots shooting forward. The tiny engineer stands beside it, wearing his goggles, counting the pulses on his fingers.
+For motion: completely locked-off camera; only the light pulses move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Then this LED blinks infrared light. Invisible to your eyes. It flickers about thirty-eight thousand times a second, in a pattern. Every button has its own code."
+Audio: a fast electronic flutter, tiny rhythmic beeps.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Object POV – to the TV (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, tracking shot riding the light pulse, object POV, warm living-room lamp light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The camera rides on a glowing pulse of light as it flies out of the remote, across a cozy living room over a sofa and a coffee table, toward a small dark sensor window under a big TV screen; the tiny engineer rides on the pulse, holding on.
+For motion: the camera flies forward with the light pulse in one smooth line to the TV sensor.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The pulses fly to a little sensor on your TV. Try it. Point your phone camera at the remote and press a button. Many cameras can see the blink."
+Audio: a whoosh of flight, then a soft click as the TV turns on.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm soft living-room light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer sits on the coffee table next to the giant remote, holding up his own little remote beside it and looking from one to the other. He turns to the lens and speaks to camera, lips synced, deadpan, then breaks into a big happy smile.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "First wireless TV remote: 1955. Later ones literally clicked. That's why people called them clickers. Me? I already carry one. Promotion pending."
+Audio: soft TV sound in the background, a tiny click from his remote.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your TV remote. It talks in invisible light. Above me, rubber buttons. Under each one, a tiny black carbon pad. That's the whole keyboard. Press a button, the rubber dome collapses. Carbon touches the circuit. The chip knows which button. Volume up. Volume up. Volume up. Why? Then this LED blinks infrared light. Invisible to your eyes. It flickers about thirty-eight thousand times a second, in a pattern. Every button has its own code. The pulses fly to a little sensor on your TV. Try it. Point your phone camera at the remote and press a button. Many cameras can see the blink. First wireless TV remote: 1955. Later ones literally clicked. That's why people called them clickers. Me? I already carry one. Promotion pending.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR REMOTE
+- INVISIBLE LIGHT
+- CARBON PAD
+- 38,000 / SECOND
+- TRY YOUR PHONE CAMERA
+- 1955
+- PROMOTION PENDING
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your TV remote. It talks in invisible light. 📺
+
+Our tiny engineer already carries one. Now he lives in one.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Dưới mỗi nút cao su là miếng carbon dẫn điện, ấn xuống thì chạm mạch. Chip gửi mã riêng cho mỗi nút qua đèn LED hồng ngoại (~940 nm, mắt người không thấy), thường bật tắt với sóng mang ~38 kHz. Nhiều camera điện thoại thấy được ánh chớp. Remote không dây đầu tiên: Zenith Flash-Matic, 1955; mẫu Space Command 1956 phát ra tiếng 'click' thật nên người Mỹ gọi remote là 'clicker'.

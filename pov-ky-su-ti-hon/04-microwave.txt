@@ -1,0 +1,94 @@
+POV KỸ SƯ TÍ HON – TẬP 4: LÒ VI SÓNG
+9:16 dọc · 5 clip (9+9+9+9+8 giây) ≈ 44 giây · 136 từ (~43 giây ở 190 từ/phút)
+Mỗi clip: ĐÍNH KÈM ảnh character sheet + dán nguyên khối prompt.
+Mỗi clip = [Cỡ cảnh] + [Chuyển động máy] + [Góc máy] + [Ánh sáng] (skill cinematic-prompting, preset Kỹ Sư Tí Hon).
+
+HOOK: POV: inside your microwave. Your soup gets shaken 2.4 billion times a second.
+
+==================================================
+CLIP 1 – Hook (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, warm yellow interior lamp. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a microwave oven. The tiny engineer walks across the glass turntable beside a giant steaming bowl of soup, the metal walls around him like a hangar. He stops, looks at the camera with a neutral face and taps the bowl.
+For motion: the camera tracks sideways alongside the engineer at walking pace, the bowl sliding past in the foreground with parallax.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "POV: inside your microwave. It doesn't heat the air. It doesn't heat the plate. It shakes the water in your food. Two point four billion times a second."
+Audio: a low electric hum, the soft rumble of the turntable motor.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – The magnetron (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, cool blue glow. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Behind a wall of the microwave, the tiny engineer stands beneath a big copper block with cooling fins: the magnetron. Glowing blue ripples of waves pour out of it and travel down a rectangular metal tunnel toward the cooking box.
+For motion: completely locked-off camera; only the glowing waves move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Behind this wall sits the magnetron. Same idea as wartime radar. It fires microwaves down this metal tunnel, straight into the box with your food."
+Audio: a deep electric buzz, a rhythmic pulsing whoosh of waves.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – Water molecules (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, static locked-off, eye level, clean soft light. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Microscopic view inside the soup: water molecules drawn as round shapes with two small ears flip back and forth in rhythm with blue waves passing through, rubbing against each other and glowing warmer and warmer orange. The tiny engineer is jostled among them.
+For motion: completely locked-off camera; only the molecules and waves move.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The waves wiggle two point four billion times a second. Water molecules try to follow. They twist, rub against each other, and heat up. That's your hot soup."
+Audio: a fast buzzing vibration, a rising warm tone.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – Hot spots (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, slow push in, eye level, warm interior lamp. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The tiny engineer stands on the slowly rotating glass turntable; on the plate around him, patches glow hot orange and patches stay cold blue. He steps from a hot patch to a cold patch and back as the turntable carries him around.
+For motion: slow push in toward the engineer over 9 seconds.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The waves bounce off the metal walls and pile up into hot spots and cold spots. That's why the plate spins. Round and round. I spin with it."
+Audio: the turntable rumble, a sizzle on the hot patches, a cool tone on the cold ones.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm interior lamp. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The engineer stands against the inside of the door, its metal mesh of tiny holes behind him like a wall of windows; outside, a giant blurry human eye peers in. He turns to the lens and speaks to camera, lips synced, deadpan, then glances nervously back at the eye.
+For motion: completely locked-off camera; only the engineer moves.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "The door mesh has holes too small for the waves to escape. Invented after a radar engineer's candy bar melted. Patented in 1945. I'm the snack now."
+Audio: the hum, then a loud ding of the timer at the very end.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ (tự lồng 1 giọng TTS cho đều, tốc độ 1,15–1,3x)
+==================================================
+POV: inside your microwave. It doesn't heat the air. It doesn't heat the plate. It shakes the water in your food. Two point four billion times a second. Behind this wall sits the magnetron. Same idea as wartime radar. It fires microwaves down this metal tunnel, straight into the box with your food. The waves wiggle two point four billion times a second. Water molecules try to follow. They twist, rub against each other, and heat up. That's your hot soup. The waves bounce off the metal walls and pile up into hot spots and cold spots. That's why the plate spins. Round and round. I spin with it. The door mesh has holes too small for the waves to escape. Invented after a radar engineer's candy bar melted. Patented in 1945. I'm the snack now.
+
+==================================================
+CHỮ TRÊN MÀN HÌNH (CapCut, phụ đề từng chữ tô vàng)
+==================================================
+- POV: INSIDE YOUR MICROWAVE
+- MAGNETRON
+- 2.4 BILLION / SECOND
+- HOT SPOTS + COLD SPOTS
+- HOLES < WAVES
+- 1945
+- I'M THE SNACK
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+POV: inside your microwave. Your soup gets shaken 2.4 billion times a second. 📡
+
+Our tiny engineer rides the turntable. Against his will.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Magnetron (công nghệ từ radar thời chiến) phát vi sóng 2,45 GHz qua ống dẫn sóng vào khoang kim loại. Trường điện dao động 2,45 tỷ lần/giây, phân tử nước bị kéo xoay theo và nóng lên. Sóng dội tạo điểm nóng/lạnh nên đĩa phải xoay. Lưới cửa có lỗ nhỏ hơn bước sóng (~12 cm) nên sóng không lọt ra. Percy Spencer phát hiện khi thanh kẹo trong túi bị chảy; bằng sáng chế nộp năm 1945.

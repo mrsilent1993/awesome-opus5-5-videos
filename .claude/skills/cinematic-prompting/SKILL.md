@@ -154,3 +154,27 @@ Rules:
 - #36 Top-Down Drop-In / #35 God's-eye Pull-Up — "ALL TOGETHER" overview.
 - #55 Through-Glass Push, #98 Simulated One-Take — entering the machine / following the flow.
 - #74 Hands-Down POV, #08 Breathing Push — punchline close-ups.
+
+## 6. Style library — 204 phong cách (PC001–PC204)
+
+Full list: `phong-cach-204.md` in this folder (index table with code / name / group / best channel, then one entry per code: source, description, prompt or keywords; Chinese prompts kept verbatim for Flow). Look one up with `grep -n "^### PC086" phong-cach-204.md`; list a channel's picks with `grep "| Tiny Engineer |" phong-cach-204.md` (channels: Tiny Engineer, Đại Việt, X, làng quê, cưới, Linh).
+
+How to use a style code in a video prompt:
+- The style goes ONLY in the `STYLE:` line; the formula line, timeline, character block and red lines stay the same. Swapping style = swapping one line.
+- Translate a Chinese entry into a short English STYLE line (Muse/Veo read English better); keep its material words (matte clay, resin face, wireframe on blue grid…).
+- Drop anything in a style entry that breaks the red lines (on-screen text, captions, UI labels, signboards): HUD/text is added in editing, never generated.
+- Recurring character + new style → always attach the character sheet and say "rebuilt in this style, same outfit and proportions".
+- Entries marked "(không có prompt nguyên văn)" are keywords only: write the STYLE line yourself.
+
+### Tiny Engineer — ready STYLE lines (swap into any episode)
+| Code | STYLE line |
+|---|---|
+| PC086 3D cutaway (default for "3D cắt đôi") | clean 3D product-cutaway render, the machine sliced open along its side like a technical cutaway model; brushed steel, dark rubber, colored plastic parts; pale gray studio background; one amber glow marks the working part. |
+| PC002 clay stop-motion | handmade clay stop-motion miniature: matte clay with visible thumb marks, slightly jerky 12 fps stop-motion movement, real miniature set, soft side light, real contact shadows; no glossy plastic. |
+| PC007 sculpted puppet | tactile sculpted puppet cinema: resin-matte faces, real felt and embroidered fabric, miniature aged wood and brass set, close-up film photography, soft warm-cool side light. |
+| PC128 blueprint | blueprint animation: white line wireframe on a deep blue grid, parts drawn stroke by stroke, dimension arrows without numbers or letters. |
+| PC200 X-ray | X-ray view: the machine glowing translucent blue-white on a black background, inner parts readable as a diagram, no thermal palette. |
+| PC073 low-poly | low-poly 3D, under 300 flat-shaded faces per object, hard light, pastel gradient sky. |
+| PC184 steampunk / PC178 clockpunk | brass, copper and riveted iron, exposed gears and steam pipes, warm gaslight (use for history-of-the-machine episodes). |
+
+Channel notes from the library (14/12): real-3D teardown channels win at 57–158 s and "one strange part inside" beats "how the whole machine works"; washing machine, fridge, microwave, drill are saturated; pixel-art cutaway (PC068) is @engineeredwithin1's look — borrow its mechanics (PC122), not its look.

@@ -1,0 +1,100 @@
+POV KỸ SƯ TÍ HON – TẬP 1 (FORMAT MỚI): MÁY ATM v2
+9:16 dọc · 5 clip (9+9+9+9+8 giây) = 44 giây · 119 từ · có HUD overlay render sẵn (hud-alpha.mov / hud-green.mp4)
+Format mới mượn 3 cơ chế: (1) hook con số cực đoan giây đầu, (2) chương = câu hỏi CHỮ HOA, (3) HUD tua chậm 4x→1024x + bộ đếm + thanh tiến trình + loop về khung đầu.
+Giữ nguyên: kỹ sư tí hon, giọng đọc, nét bút chì màu. Mỗi clip = [Cỡ cảnh] + [Chuyển động] + [Góc] + [Ánh sáng].
+
+HOOK: This machine feels the thickness of one bill. 0.1 mm.
+
+==================================================
+CLIP 1 – Hook – 0.1 mm (WHERE'S THE CASH?) (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, lateral tracking shot, low angle, cool white LED practical lights inside the machine. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Inside a bank ATM. The tiny engineer holds up a single generic green banknote edge-on toward the camera, showing how paper-thin it is, then walks along a row of giant metal cash cassettes that tower over him like skyscrapers, packed with endless layers of banknotes with no readable text. He knocks on one cassette with a neutral, unimpressed face.
+For motion: the camera tracks sideways alongside the engineer at his walking pace, the cassettes sliding past with strong parallax.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, because a HUD overlay is added there in editing.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "This machine feels the thickness of one bill. Zero point one millimeters. POV: inside an ATM. The money? Stacked in cassettes. Thousands per box."
+Audio: low mechanical hum, a hollow metal knock, a punchy electronic beat starts at 120 BPM.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 2 – HOW DOES IT GRAB ONE? – slow motion (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Medium shot, static locked-off, worm's-eye view, hard white practical light from above, slow motion. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: The engineer stands beside a giant rubber pick roller with suction cups that lifts one huge green banknote off the stack; the action plays in smooth slow motion that gets slower and slower, so the single bill peeling away is clearly readable. He presses a button on his remote control as if slowing time himself.
+For motion: completely locked-off camera; the picker and bill move in progressively slower slow motion.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, because a HUD overlay is added there in editing.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "You ask for cash. A picker grabs bills one at a time. Suction cups or friction wheels. Slow it down sixty-four times and you can actually see it."
+Audio: suction puffs stretched and slowed down, a deep slowed whoosh, the beat continues.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 3 – HOW DOES IT KNOW? – extreme slow motion (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, static locked-off, eye level, cool light with a thin red sensor glow, extreme slow motion. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: Macro view: a banknote slides between two metal rollers past a small sensor arm, nearly frozen in extreme slow motion; then two bills stuck together arrive and the sensor arm lifts visibly higher, glowing red. The tiny engineer points at the gap between the rollers with a surprised, panicked face.
+For motion: completely locked-off camera; the bills move in extreme slow motion.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, because a HUD overlay is added there in editing.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Every bill squeezes past a sensor. It measures thickness. One bill: point one millimeters. Two stuck together? Double. Slowed down a thousand times. There."
+Audio: a slowed low rumble, a single sharp sensor beep when the double bill arrives.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 4 – WHAT IF IT'S WRONG? → ALL TOGETHER (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Wide shot, static locked-off, high angle, cool white LED practical lights. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: First, a metal flipper arm flicks the double bill sideways into a dark reject bin while the engineer watches it fall. Then the whole machine runs at full speed: bills fly from the cassette through the rollers, past the sensor, onto a neat growing stack, in one fast continuous flow; the engineer stands in the middle like a traffic controller.
+For motion: completely locked-off camera; the action goes from a single reject to the full pipeline at real speed.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, because a HUD overlay is added there in editing.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Double bill? Rejected. Torn bill? Rejected. Into the reject bin. My basement. All together now: pick, check, count, stack. In seconds."
+Audio: a flipper snap, paper fluttering down, then a fast rhythmic paper-flow rattle locked to the beat.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+CLIP 5 – Punchline + loop (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Close-up, static locked-off, eye level, warm soft light from a tiny work lamp. Macro-lens feel, shallow depth of field, giant-scale machine parts around a tiny character.
+CHARACTER: the tiny engineer from the attached character sheet, about 2 centimeters tall: a small boy with messy spiky black hair, big round goggles with blue lenses, rosy cheeks, a yellow hooded raincoat, a red scarf, a blue mechanical backpack with gauges, pipes and a little antenna propeller, green rubber boots, holding a gray remote control with colorful buttons. Match the character sheet exactly. Same character, same outfit, same proportions in every shot.
+STYLE: hand-drawn colored-pencil storybook illustration with visible pencil strokes and paper texture, matching the character sheet; the machine interior drawn in the same colored-pencil style, rich detail.
+Scene: In the reject bin, the engineer sits on a pile of crumpled rejected banknotes, wrapped in one like a blanket. He speaks to camera, lips synced, deadpan, then breaks into a big happy smile; in the last second he stands up and holds a single banknote edge-on toward the camera, exactly like the opening shot, so the video loops.
+For motion: completely locked-off camera; only the engineer moves.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, because a HUD overlay is added there in editing.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, speaking on camera): "First ATM: London, 1967. Nearly sixty years later, it still checks every single bill. I get paid in rejected ones. Send help."
+Audio: quiet machine hum, the beat drops out, then restarts on the very last frame for the loop.
+No on-screen text, no subtitles, no logos, no readable writing anywhere.
+
+==================================================
+LỜI ĐỌC ĐẦY ĐỦ
+==================================================
+This machine feels the thickness of one bill. Zero point one millimeters. POV: inside an ATM. The money? Stacked in cassettes. Thousands per box. You ask for cash. A picker grabs bills one at a time. Suction cups or friction wheels. Slow it down sixty-four times and you can actually see it. Every bill squeezes past a sensor. It measures thickness. One bill: point one millimeters. Two stuck together? Double. Slowed down a thousand times. There. Double bill? Rejected. Torn bill? Rejected. Into the reject bin. My basement. All together now: pick, check, count, stack. In seconds. First ATM: London, 1967. Nearly sixty years later, it still checks every single bill. I get paid in rejected ones. Send help.
+(119 từ)
+
+==================================================
+HUD OVERLAY – LỊCH HIỆN (đã render sẵn, chỉ cần đặt lên track trên cùng ở 0:00)
+==================================================
+0:00–0:03  Số lớn "0.1 mm" + THE THICKNESS OF ONE BILL
+Chương (chữ hoa):  0:03 WHERE'S THE CASH? · 0:09 HOW DOES IT GRAB ONE? · 0:18 HOW DOES IT KNOW? · 0:27 WHAT IF IT'S WRONG? · 0:31.5 ALL TOGETHER
+Huy hiệu tốc độ:  0:11 4x → 0:13.5 16x → 0:15.5 64x → 0:20.5 256x → 0:23 1024x SLOWER → 0:27 REAL SPEED
+Bộ đếm BILLS CHECKED: tăng dần, 0:31–0:36 chạy nhanh lên 40
+Đồng hồ độ dày 0:18–0:27: 0.11 mm → 0:23.6 nhảy 0.22 mm DOUBLE! (đỏ) · dấu REJECTED 0:27.4 và 0:29.2
+Thanh tiến trình chạy suốt 44s, 0:43.4 tua về 0 để loop.
+Cách ghép CapCut: video clip Muse ở track chính → hud-alpha.mov (hoặc hud-green.mp4 + Chroma key màu xanh) ở track trên → phụ đề từng chữ tô vàng ở dưới thanh tiến trình.
+
+==================================================
+BÀI ĐĂNG X
+==================================================
+This machine can feel 0.1 millimeters. 🏧
+
+POV: inside an ATM. Slowed down 1,024 times so you can see how it knows you're not getting two bills.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN
+==================================================
+Tờ tiền giấy dày khoảng 0,1 mm (tiền đô Mỹ ~0,11 mm). Máy ATM có cảm biến đo độ dày/phát hiện 2 tờ dính (double-note detection); tờ lỗi bị gạt vào hộp loại (reject bin). Bộ nhặt tiền dùng giác hút hoặc bánh ma sát. Mỗi hộp tiền chứa vài nghìn tờ. ATM đầu tiên: Barclays, Enfield (London), 27/6/1967.

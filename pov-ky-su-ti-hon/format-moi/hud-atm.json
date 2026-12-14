@@ -1,0 +1,113 @@
+{
+ "duration": 44.0,
+ "hook": {
+  "t0": 0.0,
+  "t1": 3.2,
+  "big": "0.1 mm",
+  "sub": "THE THICKNESS OF ONE BILL"
+ },
+ "chapters": [
+  [
+   3.4,
+   "WHERE'S THE CASH?"
+  ],
+  [
+   9.0,
+   "HOW DOES IT GRAB ONE?"
+  ],
+  [
+   18.0,
+   "HOW DOES IT KNOW?"
+  ],
+  [
+   27.0,
+   "WHAT IF IT'S WRONG?"
+  ],
+  [
+   31.5,
+   "ALL TOGETHER"
+  ]
+ ],
+ "speed": [
+  [
+   0,
+   "REAL SPEED"
+  ],
+  [
+   11.0,
+   "4x SLOWER"
+  ],
+  [
+   13.5,
+   "16x SLOWER"
+  ],
+  [
+   15.5,
+   "64x SLOWER"
+  ],
+  [
+   20.5,
+   "256x SLOWER"
+  ],
+  [
+   23.0,
+   "1024x SLOWER"
+  ],
+  [
+   27.0,
+   "REAL SPEED"
+  ],
+  [
+   31.5,
+   "REAL SPEED"
+  ]
+ ],
+ "counter": [
+  [
+   0,
+   0
+  ],
+  [
+   9.0,
+   0
+  ],
+  [
+   17.5,
+   5
+  ],
+  [
+   27.0,
+   6
+  ],
+  [
+   31.0,
+   9
+  ],
+  [
+   35.8,
+   40
+  ],
+  [
+   44,
+   40
+  ]
+ ],
+ "gauge": {
+  "t0": 18.0,
+  "t1": 27.2,
+  "single": 0.11,
+  "double": 0.22,
+  "double_at": 23.6
+ },
+ "stamps": [
+  [
+   27.4,
+   "REJECTED"
+  ],
+  [
+   29.2,
+   "REJECTED"
+  ]
+ ],
+ "loop_reset": 43.4
+}

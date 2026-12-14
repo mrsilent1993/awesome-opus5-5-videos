@@ -1,5 +1,5 @@
 POV KỸ SƯ TÍ HON – TẬP 1: MÁY ATM – BẢN 3D CẮT ĐÔI (PROMPT MUSE)
-9:16 dọc · 5 clip (9+9+9+9+8 giây) = 44 giây · có lời dẫn của kỹ sư (122 từ, ~44s), nhạc 120 BPM + HUD ghép sau
+9:16 dọc · 5 clip (9+9+9+9+8 giây) = 44 giây · có lời dẫn của kỹ sư (113 từ, ~40s), nhạc 120 BPM + HUD ghép sau
 Cú pháp: [Cỡ cảnh]+[Chuyển động]+[Góc]+[Ánh sáng] + dòng thời gian từng giây + 5 lằn ranh đỏ. Mốc giây trong mỗi clip khớp sẵn với hud-alpha.mov và hud-music-sfx.wav.
 Cách dùng: đính kèm character sheet ở MỌI clip (nhân vật cố định → bắt buộc ảnh tham chiếu). Nếu Muse cho chọn khung đầu/cuối: dùng khung cuối clip trước làm khung đầu clip sau.
 

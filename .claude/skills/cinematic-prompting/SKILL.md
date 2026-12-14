@@ -120,3 +120,37 @@ Default look: `low-key, one motivated source (torch / dawn window), chiaroscuro,
 
 - Paste the same CHARACTER + STYLE block in every clip and attach the character sheet.
 - 5 clips per episode (9+9+9+9+8 s), shot sizes vary: wide → medium → close/object POV → medium → close-up punchline.
+
+## 5. Timeline grammar (100 vận kính Feishu, tested 88/100)
+
+Full library: `van-kinh-100-feishu.md` in this folder (100 techniques #01–#100, each a tested prompt + pass/partial notes). Find one with `grep -n "^#### #69" van-kinh-100-feishu.md`.
+
+The Melies formula decides WHAT the shot is; the timeline grammar tells the model WHEN each thing happens. Use both: the formula line first, then a timestamped `[Shot 1] Camera timeline:` paragraph instead of a loose "Scene:" + "For motion:".
+
+Skeleton (scale timestamps to clip length; library prompts are ~6 s, Muse clips 8–9 s):
+```
+<one-sentence summary: movement + subject + purpose>
+<style line>, <lens>, <named light source>, real-time 1x speed. All left/right directions are from the viewer's perspective.
+[Shot 1] Camera timeline: <movement name>. At 0.0 s, <start frame: shot size, subject position, pose>. From 0.3 s to X s, <camera path + pace + what is revealed>. At Y s, <one beat of action/expression>. From Y s to END s, <settle/landing frame>. Single continuous uncut take.
+```
+Rules:
+- Exact second marks for every beat; never "then…" without a time.
+- Speed changes are written as a ramp with numbers: `fast 1.5x -> ultra-slow 0.15x -> 1x` and the second they switch (#92).
+- End with `Single continuous uncut take.` (prevents hidden cuts) and add `zero text, no numbers, no logos anywhere`.
+- Placeholders: `<Subject 1>` = subject, `<Subject 2>` = setting, defined in two lines above the prompt.
+
+### 5 red lines (raised pass rate 50% → 92%)
+1. Foreground occlusion ≤ 1 s: start with the blocker at ≤ 1/3 of frame, write `clears completely within 0.8 seconds, zero blackout`.
+2. No signs/lettering in cities or machines: replace with unlit tubes, reflections, bokeh + `zero text, no signboards, no lettering anywhere`.
+3. Big orbits: single centered subject, `strictly unidirectional clockwise 360-degree orbit without reversing`; any recurring character → attach the reference sheet.
+4. Whip pan/tilt: one direction, one light zone, once: `single unidirectional whip pan with 0.6s continuous motion blur smear`.
+5. Side tracking: wide open space, never narrow alleys: `strict 90-degree side profile parallel tracking, never drifting behind the subject`.
+
+### Best picks for the inside-the-machine channels (preset A and C)
+- #69 Macro Extreme Push-In — creep millimeter by millimeter toward one part.
+- #93 Probe-Lens Micro Pass-Through — thread under gear bridges/rollers, `zero dark occlusion`.
+- #92 Speed Ramp fast→slow→fast — the "4x→1024x SLOWER" chapters.
+- #07 Low-Angle Floor Push, #19 Low-Angle Tilt Up, #12 Tilt Up Reveal — giant parts towering over the tiny engineer.
+- #36 Top-Down Drop-In / #35 God's-eye Pull-Up — "ALL TOGETHER" overview.
+- #55 Through-Glass Push, #98 Simulated One-Take — entering the machine / following the flow.
+- #74 Hands-Down POV, #08 Breathing Push — punchline close-ups.

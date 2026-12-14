@@ -1,0 +1,77 @@
+POV KỸ SƯ TÍ HON – TẬP 1: MÁY ATM – BẢN 3D CẮT ĐÔI (PROMPT MUSE)
+9:16 dọc · 5 clip (9+9+9+9+8 giây) = 44 giây · không lời thoại (giống kênh mẫu), nhạc 120 BPM + HUD ghép sau
+Cú pháp: [Cỡ cảnh]+[Chuyển động]+[Góc]+[Ánh sáng] + dòng thời gian từng giây + 5 lằn ranh đỏ. Mốc giây trong mỗi clip khớp sẵn với hud-alpha.mov và hud-music-sfx.wav.
+Cách dùng: đính kèm character sheet ở MỌI clip (nhân vật cố định → bắt buộc ảnh tham chiếu). Nếu Muse cho chọn khung đầu/cuối: dùng khung cuối clip trước làm khung đầu clip sau.
+
+==================================================
+CLIP 1 – HOOK 0.1 mm → WHERE'S THE CASH? (0:00–0:09)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up to wide shot, reveal pull-back, slight high angle, soft white studio key light from above-right.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render, an ATM sliced open along its side so the inner mechanism is visible like a technical cutaway model; brushed steel, dark rubber rollers, blue plastic cash cassettes, bright money-green blank banknotes that pop against the gray machine; pale gray studio background; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale machine parts around a tiny character.
+A continuous reveal pull-back from the paper-thin edge of a cash bundle at the ATM slot out to the whole ATM opened as a cutaway.
+[Shot 1] Camera timeline: single smooth reveal pull-back. At 0.0 s, extreme close-up: a neat bundle of green banknotes sticks out of the ATM cash slot, seen edge-on so every paper-thin layer is visible; the tiny engineer stands on the metal lip beside it, pointing at the edge with a neutral deadpan face. From 0.0 s to 3.0 s the camera holds almost still with a very slight drift. At 3.2 s the bundle slides out of frame to the right as if taken by a customer. From 3.3 s to 6.5 s the camera pulls back smoothly to a wide shot of the entire ATM. From 5.0 s to 6.5 s the ATM's side panel and the safe door fade to transparent, revealing the inside: three blue cash cassettes packed with standing banknotes in the safe below, roller transports and a sensor above. From 6.5 s to 9.0 s the camera settles on the full cutaway, slightly lowering toward the cassettes. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere; banknotes are plain green with no print.
+Audio: mechanical sound effects only, no music, no voice. a soft paper rustle, a low machine hum swelling as the cutaway opens.
+
+==================================================
+CLIP 2 – HOW DOES IT GRAB ONE? – tua chậm dần (0:09–0:18)
+==================================================
+9:16 vertical, 9 seconds. Close-up, slow macro push-in, low angle, hard white practical light from above with amber glow on the pick roller, speed ramp into slow motion.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render, an ATM sliced open along its side so the inner mechanism is visible like a technical cutaway model; brushed steel, dark rubber rollers, blue plastic cash cassettes, bright money-green blank banknotes that pop against the gray machine; pale gray studio background; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale machine parts around a tiny character.
+A slow macro push-in on the pick roller at the end of the top cassette while time ramps down from real speed into deep slow motion.
+[Shot 1] Camera timeline: continuous macro push-in, optical speed ramp (1x -> 0.25x -> 0.06x -> 0.015x). At 0.0 s, the top cassette's end: a long stack of standing green banknotes, a rubber pick roller spinning against the last note, the tiny engineer standing on the cassette lid at screen right. From 0.0 s to 9.0 s the camera creeps steadily closer to the roller. At 2.0 s the engineer presses a button on his remote and motion drops to slow motion; at 4.5 s it slows further; at 6.5 s it is nearly frozen. Between 2.0 s and 6.5 s the glowing amber pick roller peels exactly one note off the stack and pushes it upward into a pair of rollers, clearly readable as a single sheet. From 6.5 s to 9.0 s the lifted note floats upward in ultra-slow motion. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere; banknotes are plain green with no print.
+Audio: mechanical sound effects only, no music, no voice. slowed rubber squeak, a deep stretched whoosh.
+
+==================================================
+CLIP 3 – HOW DOES IT KNOW? – cực chậm, phát hiện 2 tờ dính (0:18–0:27)
+==================================================
+9:16 vertical, 9 seconds. Extreme close-up, static locked-off, eye level along the roller axis, cool white light with a small amber sensor lamp, extreme slow motion.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render, an ATM sliced open along its side so the inner mechanism is visible like a technical cutaway model; brushed steel, dark rubber rollers, blue plastic cash cassettes, bright money-green blank banknotes that pop against the gray machine; pale gray studio background; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale machine parts around a tiny character.
+A locked-off extreme macro looking straight along two steel rollers pressed together, where a thickness sensor checks every banknote.
+[Shot 1] Camera timeline: completely locked-off camera, ultra-slow 0.01x motion throughout. At 0.0 s, two large polished rollers fill the left and right of the frame, touching in a narrow nip at the center; a single green banknote, seen edge-on as a thin bright line, passes up through the nip while the right roller is pushed aside by the tiny thickness of one sheet; a small sensor lamp at the top right glows amber; the tiny engineer stands on a small bracket at the lower right watching. At 2.0 s the note's tail leaves the nip and the right roller settles back. From 2.0 s to 5.5 s the nip is empty and still. At 5.6 s two notes stuck together arrive as a visibly thicker double line; the right roller is pushed noticeably farther aside and the sensor lamp snaps from amber to bright red; the engineer turns to camera with a surprised, panicked face and holds it to 9.0 s. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere; banknotes are plain green with no print.
+Audio: mechanical sound effects only, no music, no voice. a slowed low rumble, one sharp electronic beep at 5.6 s.
+
+==================================================
+CLIP 4 – WHAT IF IT'S WRONG? → ALL TOGETHER (0:27–0:36)
+==================================================
+9:16 vertical, 9 seconds. Medium shot to wide shot, crane up and pull out, high angle, soft white studio light with amber glow on the diverter.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render, an ATM sliced open along its side so the inner mechanism is visible like a technical cutaway model; brushed steel, dark rubber rollers, blue plastic cash cassettes, bright money-green blank banknotes that pop against the gray machine; pale gray studio background; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale machine parts around a tiny character.
+A crane-up pull-out from the reject gate to the whole ATM running at full speed.
+[Shot 1] Camera timeline: single smooth crane up and pull out, real-time 1x speed. At 0.0 s, medium shot from above of a metal diverter flap beside the vertical note path, a small open reject bin to its left. At 0.4 s the flap swings with an amber glow and deflects the stuck double note sideways into the reject bin, where it lands flat. At 2.2 s a second double note is deflected into the bin the same way. From 4.5 s to 9.0 s the camera rises and pulls back to a wide high-angle view of the whole cutaway: notes stream one by one from the cassette up through the rollers, past the sensor, across the top and onto a neat growing stack beside a spinning stacker wheel, in one fast continuous flow; the tiny engineer stands near the top transport like a traffic controller. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere; banknotes are plain green with no print.
+Audio: mechanical sound effects only, no music, no voice. a flipper snap, paper flutter, then a fast rhythmic paper-flow rattle.
+
+==================================================
+CLIP 5 – Cash out + loop về khung đầu (0:36–0:44)
+==================================================
+9:16 vertical, 8 seconds. Medium shot to extreme close-up, slow push-in, slight high angle, soft white studio key light from above-right.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render, an ATM sliced open along its side so the inner mechanism is visible like a technical cutaway model; brushed steel, dark rubber rollers, blue plastic cash cassettes, bright money-green blank banknotes that pop against the gray machine; pale gray studio background; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale machine parts around a tiny character.
+A slow push-in from outside the ATM front to the cash slot, ending on exactly the opening frame so the video loops.
+[Shot 1] Camera timeline: smooth slow push-in, real-time 1x speed. At 0.0 s, a medium shot of the ATM front from outside, the side panel fading back to solid by 0.5 s; the slot shutter slides open. From 0.4 s to 2.0 s the neat bundle of green notes glides out of the slot and stops, sticking out of the machine. From 2.0 s to 7.4 s the camera pushes in steadily toward the edge of the bundle while the tiny engineer climbs onto the metal lip beside it and points at the edge with a neutral deadpan face. From 7.4 s to 8.0 s hold perfectly still on the extreme close-up of the bundle edge, every paper-thin layer visible, identical to the first frame of the video. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere; banknotes are plain green with no print.
+Audio: mechanical sound effects only, no music, no voice. a shutter whir, a soft paper slide, then silence on the last frame.
+
+==================================================
+ẢNH KHÓA NHÂN VẬT 3D (tạo 1 lần, dùng làm ảnh tham chiếu cho cả 5 clip)
+==================================================
+9:16 vertical still image. the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot. Full-body front view standing on a brushed-steel ledge, neutral deadpan face, plus a small inset of the same figure from the side and back. Clean 3D render, pale gray studio background, soft key light from above-right. Zero text, no logos.
+
+==================================================
+GHÉP CAPCUT
+==================================================
+1. 5 clip Muse nối nhau ở track chính (0:00 → 0:44).
+2. hud-alpha.mov ở track trên, bắt đầu 0:00 (CapCut không đọc trong suốt → dùng hud-green.mp4 + Chroma key xanh).
+3. Âm thanh: hud-music-sfx.wav (nhạc 120 BPM + whoosh/beep/thud đã khớp), hạ tiếng clip Muse xuống ~30%.
+4. Kiểm tra loop: khung cuối clip 5 phải giống khung đầu clip 1; nếu lệch, cắt 2–3 khung cuối.

@@ -178,3 +178,11 @@ How to use a style code in a video prompt:
 | PC184 steampunk / PC178 clockpunk | brass, copper and riveted iron, exposed gears and steam pipes, warm gaslight (use for history-of-the-machine episodes). |
 
 Channel notes from the library (14/12): real-3D teardown channels win at 57–158 s and "one strange part inside" beats "how the whole machine works"; washing machine, fridge, microwave, drill are saturated; pixel-art cutaway (PC068) is @engineeredwithin1's look — borrow its mechanics (PC122), not its look.
+
+## 7. Sound effects — SFX Kit (wyzowl/sfx-kit, CC0, 320 WAV 48 kHz)
+
+Get it: `GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/wyzowl/sfx-kit` (119 MB). Read its `GUIDE.md` table "On screen → sounds", pick from `catalogue.md`, place with `sounds.json`.
+- One placement rule: `start = moment − sync.at` (divide by rate if sped/slowed, within `adapt.rate`).
+- While the voice runs, lower each sound by its `under_voiceover_db`; skip sounds whose `avoid_for` starts "On top of speech" (booms, stings, alarms) under narration.
+- Tiny Engineer cue map: hook number → `impact-heavy-firm` + `data-number-land`; chapter card → `whoosh-medium-soft`; "Nx SLOWER" → `faller-1s-soft`; back to REAL SPEED → `reverse-whoosh-short-soft`; part moving in slow-mo → `foley-paper-slide`/`mechanical-*` at rate 0.9; error/double → `digital-denied` + `notification-error-soft`; REJECTED stamp → `impact-heavy-hard`; ALL TOGETHER → `riser-2s-soft` ending on `impact-heavy-hard`; counting → `money-notes`/`data-countup-*`, landing `data-number-land`; loop cut → `reverse-whoosh-medium-soft` arriving on the last frame.
+- Script: `pov-ky-su-ti-hon/format-moi/code/sfxmix.py <music_bed.wav> <hud.json> <out.wav>` (writes a cue sheet next to it), then loudnorm to −16 LUFS, true peak ≤ −1 dB.

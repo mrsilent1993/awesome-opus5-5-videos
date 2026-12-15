@@ -134,6 +134,7 @@ SỐ THẬT DÙNG TRONG KỊCH BẢN (đã đối chiếu 15/12/2026; trang Bả
 CHƯA KIỂM CHỨNG (lời đọc đã viết mềm hoặc đã bỏ số):
 - Hướng bay của chim (lời đọc clip 3 nói 'ngược chiều kim đồng hồ': hay được nhắc nhưng chưa có nguồn trong đợt đối chiếu này; nếu muốn chắc, đổi thành 'đàn chim mỏ dài nối nhau bay quanh mặt trống').
 - Số quai và hình quai → lời đọc đã đổi thành 'các quai đúc liền thân'.
+- 'Đúc liền một khối' (clip 1) và hợp kim 'đồng, thiếc, chì' (clip 7): đúng với trống Đông Sơn nói chung theo nghiên cứu, chưa có nguồn riêng cho Ngọc Lũ trong đợt này.
 - Kỹ thuật đúc khuôn đất có lõi, dấu con kê, thành mỏng vài mm: là đặc điểm chung của trống Đông Sơn trong các nghiên cứu, chưa có nguồn riêng cho trống Ngọc Lũ → lời đọc giữ 'nhiều nhà nghiên cứu cho rằng'.
 - Ảnh mẫu a gửi là trống đồng màu vàng bóng (giống bản phục chế); trống gốc trong bảo tàng màu đồng sẫm hơn. Prompt đang theo ảnh mẫu (vàng ấm, vết lõm sẫm). Muốn giống hiện vật gốc thì đổi 'warm golden bronze' thành 'dark green-brown aged bronze'.
 

@@ -1,0 +1,129 @@
+LỊCH SỬ VIỆT – TRỐNG ĐỒNG NGỌC LŨ – 3D BỔ ĐÔI, THÁO TUNG (PROMPT MUSE)
+9:16 dọc · 8 clip × 8 giây = 64 giây · thuyết minh tiếng Việt (giọng nam miền Bắc, chậm, trang trọng) · không nhân vật dẫn
+Cú pháp: [Cỡ cảnh]+[Chuyển động]+[Góc]+[Ánh sáng] + dòng thời gian từng giây + 5 lằn ranh đỏ. Phong cách: PC086 (3D mổ xẻ) + preset B (low-key, một nguồn sáng ấm).
+Cách dùng: dán nguyên cả khối của từng clip. Tạo ẢNH KHÓA TRỐNG ở cuối file trước, đính kèm vào cả 8 clip để chiếc trống giữ đúng hình dáng và hoa văn. Khung cuối clip trước làm khung đầu clip sau nếu Muse cho chọn.
+
+==================================================
+CLIP 1 – Hook: ngôi sao giữa mặt trống (0:00–0:08)
+==================================================
+9:16 vertical, 8 seconds. Extreme close-up to medium shot, reveal pull-back, top-down angle, warm key light grazing from above-left.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+A continuous reveal pull-back from the star at the center of the drumhead to the whole bronze drum standing on a black plinth.
+[Shot 1] Camera timeline: single smooth reveal pull-back. At 0.0 s, extreme close-up from straight above on the raised fourteen-pointed star at the center of the drumhead, light glinting along its rays. From 0.3 s to 4.0 s the camera rises straight up, revealing ring after ring of concentric relief bands spreading out from the star. From 4.0 s to 8.0 s the camera arcs smoothly down to a slightly high three-quarter view until the whole drum is visible: flat tympanum, bulging upper body, straight waist, flared foot, two pairs of rope-twisted handles. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Mười sáu vòng hoa văn. Một ngôi sao mười bốn cánh. Đúc liền một khối đồng, hơn hai nghìn năm trước."
+Audio: one deep resonant bronze drum strike at 0.0 s ringing out, low ambient hum. No music, music is added in editing.
+
+==================================================
+CLIP 2 – Tháo tung: mặt, tang, thân, chân, quai (0:08–0:16)
+==================================================
+9:16 vertical, 8 seconds. Medium shot, slow 90-degree orbit, slightly high angle, warm key light from above-left with cool rim light.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+A slow orbit around the bronze drum as it separates into an exploded view of its parts.
+[Shot 1] Camera timeline: strictly unidirectional clockwise 90-degree orbit around the single centered drum, never reversing. At 0.0 s, the complete drum in a three-quarter view. From 1.0 s to 5.0 s the drum separates vertically into four floating sections with clean gaps: the flat drumhead lifts highest, then the bulging upper body, then the straight middle body, and the flared foot stays lowest; at the same time the four rope-twisted handles slide outward in two pairs. From 5.0 s to 8.0 s the exploded parts hover still, cut edges glowing golden, while the camera finishes its quarter turn. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Trống đồng Ngọc Lũ, văn hóa Đông Sơn. Tách ra bốn phần: mặt trống, tang, thân, chân. Và bốn quai như sợi thừng bện."
+Audio: a soft metallic slide as each part lifts, a low airy whoosh. No music, music is added in editing.
+
+==================================================
+CLIP 3 – Mặt trống: các vành đồng tâm (0:16–0:24)
+==================================================
+9:16 vertical, 8 seconds. Wide shot of the drumhead, top-down drop-in, straight overhead angle, warm key light from above-left.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+A top-down drop-in over the floating drumhead while its concentric bands lift apart like stacked rings.
+[Shot 1] Camera timeline: continuous top-down drop-in, straight overhead. At 0.0 s, the whole round drumhead seen from directly above, centered. From 0.5 s to 5.5 s the concentric relief bands lift apart one by one into a shallow stack of separate rings, the central star lowest, each ring catching the light in turn. From 5.5 s to 8.0 s the camera descends steadily toward the widest figurative ring, where a circle of long-beaked birds with spread wings flies counterclockwise around the drumhead. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Giữa mặt là ngôi sao mười bốn cánh. Quanh nó, từng vành đồng tâm. Vành lớn nhất: đàn chim mỏ dài bay ngược chiều kim đồng hồ."
+Audio: soft bronze chimes, one per ring as it lifts. No music, music is added in editing.
+
+==================================================
+CLIP 4 – Hoa văn sống dậy (0:24–0:32)
+==================================================
+9:16 vertical, 8 seconds. Extreme close-up, macro push-in, low angle across the relief, warm key light grazing from the left.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+An extreme macro push-in along one relief band where the bronze figures quietly come to life.
+[Shot 1] Camera timeline: continuous extreme macro forward push-in, real-time 1x speed. At 0.0 s, the lens skims millimeters above the bronze surface, low across a relief band: a stilt house with a boat-shaped curved roof, dancers in tall feather headdresses, two figures pounding rice with long pestles. From 0.3 s to 8.0 s the camera glides slowly forward along the band while the bronze relief figures move gently in place, still made of bronze: the dancers sway and raise their arms, the pestles rise and fall, the feathers stir. Dust drifts in the grazing light. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Nhìn sát vào: nhà sàn mái cong, người đội mũ lông chim nhảy múa, giã gạo. Một ngày của người Việt cổ, khắc trong đồng."
+Audio: faint rhythmic pestle thuds and a soft hollow drumbeat, distant and echoing. No music, music is added in editing.
+
+==================================================
+CLIP 5 – Tang trống: đoàn thuyền (0:32–0:40)
+==================================================
+9:16 vertical, 8 seconds. Medium close-up, lateral tracking shot, eye level, warm key light from above-left.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+A side-tracking shot along the bulging upper body of the drum as a fleet of long boats sails around it.
+[Shot 1] Camera timeline: strict 90-degree side profile parallel tracking around the curved upper body, never drifting behind the subject. At 0.0 s, the bulging upper body of the drum fills the frame at eye level, a long relief boat with a high curved prow at screen left. From 0.3 s to 8.0 s the camera tracks steadily to the right along the curve while the bronze boats glide in the same direction, warriors in feather headdresses standing on deck holding spears, a slight ripple of relief waves beneath the hulls. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Vòng quanh tang trống là những con thuyền dài, chở chiến binh đội mũ lông chim. Người Đông Sơn sống cùng sông nước."
+Audio: soft water lapping, slow oar strokes, low bronze hum. No music, music is added in editing.
+
+==================================================
+CLIP 6 – Bổ đôi: thành đồng mỏng và dấu con kê (0:40–0:48)
+==================================================
+9:16 vertical, 8 seconds. Medium shot to close-up, slow push-in, eye level, warm key light from above-left lighting the cut face.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+A slow push-in as the drum is sliced cleanly in half to show how thin its bronze wall is.
+[Shot 1] Camera timeline: smooth slow push-in, real-time 1x speed. At 0.0 s, the reassembled drum in a medium shot. At 0.8 s a clean vertical cut divides it and the front half slides away to screen left, out of frame by 2.0 s, revealing the hollow inside and the cut edge of the wall, a thin golden line all the way from the drumhead down to the foot. From 2.0 s to 8.0 s the camera pushes steadily toward the cut wall; on the inner surface small square marks are visible in the bronze, and the edge of the wall stays razor-thin in the light. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Bổ đôi chiếc trống. Thành đồng chỉ dày vài milimét. Những ô vuông nhỏ này là dấu con kê, giữ khoảng cách giữa lõi và khuôn."
+Audio: a clean metallic slice, a soft resonant ring fading out. No music, music is added in editing.
+
+==================================================
+CLIP 7 – Đúc trống: khuôn đất, lõi, đồng nóng chảy (0:48–0:56)
+==================================================
+9:16 vertical, 8 seconds. Medium shot, crane down to subject, high angle, the orange glow of molten bronze as the main light against the dark studio.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+A crane-down shot onto an exploded clay casting mold as molten bronze fills the thin gap between core and mold.
+[Shot 1] Camera timeline: single smooth crane down toward the subject. At 0.0 s, from high above: a drum-shaped clay core in the center with the outer clay mold split into several curved pieces floating around it, their inner faces carved with the same relief patterns in reverse. From 0.5 s to 3.5 s the mold pieces close in around the core, leaving a thin dark gap. From 3.5 s to 8.0 s glowing orange molten bronze pours in from the top and spreads down through the gap, lighting the cracks of the clay from inside, sparks and smoke rising, while the camera settles at a close high angle. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Nhiều nhà nghiên cứu cho rằng trống được đúc bằng khuôn đất có lõi. Đồng, thiếc, chì nung chảy, rót vào khe hở mỏng ấy."
+Audio: a deep roar of molten metal, hissing steam, crackling clay. No music, music is added in editing.
+
+==================================================
+CLIP 8 – Ráp lại + loop về ngôi sao (0:56–1:04)
+==================================================
+9:16 vertical, 8 seconds. Wide shot to extreme close-up, slow push-in, top-down angle at the end, warm key light from above-left.
+STYLE: photoreal 3D museum cutaway render of an ancient Dong Son bronze drum: dark green-brown bronze with turquoise patina and worn golden high points, fine cast relief decoration (a central star, concentric bands, flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses, long boats with warriors), all decoration as raised bronze relief, no letters or writing anywhere; black museum studio, one warm key light from above-left grazing the relief, soft cool rim light, faint dust drifting in the light beam, low-key chiaroscuro, natural grade, subtle film grain. When the drum is taken apart (exploded view), its parts float apart with clean thin gaps and every cut face shows raw golden bronze.
+A slow push-in as the broken mold falls away, the drum reassembles, and the camera lands on the central star exactly like the first frame.
+[Shot 1] Camera timeline: smooth slow push-in rising to straight overhead, real-time 1x speed. At 0.0 s, the cooled clay mold cracks and falls away, revealing the finished bronze drum. From 1.0 s to 4.0 s the floating parts and both halves glide back together into one complete drum with a soft settle. From 4.0 s to 7.4 s the camera rises and pushes in from straight above toward the center of the drumhead. From 7.4 s to 8.0 s hold perfectly still on the extreme close-up of the fourteen-pointed star, identical to the first frame of the video. Single continuous uncut take.
+Composition: keep the top 12% and the bottom 20% of the frame calm, captions are added in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no labels, no lettering anywhere.
+Voice (male Vietnamese narrator, deep calm documentary voice, Northern Vietnamese accent, slow measured pace, voiceover, Vietnamese language): "Đồng nguội, phá khuôn, chiếc trống hiện ra. Hơn hai nghìn năm sau, mười sáu vòng hoa văn vẫn còn đó."
+Audio: clay cracking, a soft metallic settle, then one deep bronze drum strike on the last frame. No music, music is added in editing.
+
+==================================================
+ẢNH KHÓA TRỐNG (tạo 1 lần, đính kèm cả 8 clip)
+==================================================
+9:16 vertical still image. A single ancient Dong Son bronze drum standing on a black museum plinth, three-quarter view from slightly above: flat round drumhead with a raised fourteen-pointed star in the center and many concentric relief bands (flying long-beaked birds, stilt houses with curved roofs, dancers in feather headdresses), a bulging upper body with long boats carrying warriors, a straight middle body with panels of feathered warriors, a flared foot, two pairs of rope-twisted handles. Dark green-brown bronze with turquoise patina and worn golden high points. Black studio, one warm key light from above-left grazing the relief, soft cool rim light, photoreal, subtle film grain. Zero text, no labels, no lettering.
+
+==================================================
+THUYẾT MINH ĐẦY ĐỦ (192 âm tiết, ~60 giây ở nhịp chậm)
+==================================================
+Mười sáu vòng hoa văn. Một ngôi sao mười bốn cánh. Đúc liền một khối đồng, hơn hai nghìn năm trước. Trống đồng Ngọc Lũ, văn hóa Đông Sơn. Tách ra bốn phần: mặt trống, tang, thân, chân. Và bốn quai như sợi thừng bện. Giữa mặt là ngôi sao mười bốn cánh. Quanh nó, từng vành đồng tâm. Vành lớn nhất: đàn chim mỏ dài bay ngược chiều kim đồng hồ. Nhìn sát vào: nhà sàn mái cong, người đội mũ lông chim nhảy múa, giã gạo. Một ngày của người Việt cổ, khắc trong đồng. Vòng quanh tang trống là những con thuyền dài, chở chiến binh đội mũ lông chim. Người Đông Sơn sống cùng sông nước. Bổ đôi chiếc trống. Thành đồng chỉ dày vài milimét. Những ô vuông nhỏ này là dấu con kê, giữ khoảng cách giữa lõi và khuôn. Nhiều nhà nghiên cứu cho rằng trống được đúc bằng khuôn đất có lõi. Đồng, thiếc, chì nung chảy, rót vào khe hở mỏng ấy. Đồng nguội, phá khuôn, chiếc trống hiện ra. Hơn hai nghìn năm sau, mười sáu vòng hoa văn vẫn còn đó.
+Câu cuối "mười sáu vòng hoa văn vẫn còn đó" nối vào câu đầu "Mười sáu vòng hoa văn" → loop cả tiếng lẫn hình.
+Nếu giọng tiếng Việt của Muse không tự nhiên: tắt giọng trong Muse, thu thuyết minh riêng (hoặc TTS) theo đoạn trên rồi ghép.
+
+==================================================
+GHÉP CAPCUT
+==================================================
+1. 8 clip nối nhau, cắt 2–3 khung đầu/cuối nếu bị nháy khi chuyển.
+2. Phụ đề tiếng Việt ở 20% dưới; tên phần (MẶT TRỐNG / TANG TRỐNG / BỔ ĐÔI / ĐÚC TRỐNG) làm chữ trên 12% trên nếu muốn mượn kiểu chương.
+3. Nhạc: nền trầm, nhịp chậm (gõ đồng, sáo trúc nhẹ). Hiệu ứng thêm từ sfx-kit: impact-deep-soft lúc tiếng trống mở/kết, whoosh-slow-soft khi tháo tung, riser-2s-soft trước lúc rót đồng.
+
+==================================================
+SỐ THẬT DÙNG TRONG KỊCH BẢN (nên đối chiếu lại với Bảo tàng Lịch sử Quốc gia trước khi đăng)
+==================================================
+- Trống đồng Ngọc Lũ: văn hóa Đông Sơn (khoảng thế kỷ 7 TCN – thế kỷ 1 SCN), tìm thấy ở Hà Nam cuối thế kỷ 19; Bảo vật quốc gia (đợt đầu, 2012); lưu tại Bảo tàng Lịch sử Quốc gia, Hà Nội.
+- Kích thước thường được nêu: cao 63 cm, đường kính mặt 79 cm, nặng khoảng 86 kg (không đưa vào lời đọc).
+- Mặt trống: ngôi sao 14 cánh ở tâm, 16 vành hoa văn đồng tâm; vành người/cảnh: nhà sàn mái cong, người đội mũ lông chim nhảy múa, giã gạo, đánh trống; vành ngoài: chim mỏ dài bay ngược chiều kim đồng hồ.
+- Tang trống: thuyền dài chở chiến binh đội mũ lông chim. Thân: các ô hình chiến binh. 4 quai hình bện thừng, chia 2 cặp.
+- Kỹ thuật: hợp kim đồng – thiếc – chì; nhiều nhà nghiên cứu cho rằng đúc bằng khuôn đất nhiều mảnh có lõi (còn tranh luận, nên lời đọc dùng "nhiều nhà nghiên cứu cho rằng"); dấu "con kê" là vết các miếng đệm giữ khoảng cách giữa lõi và khuôn; thành trống mỏng (vài mm).
+- Chim trên trống thường gọi "chim Lạc"; lời đọc dùng "chim mỏ dài" cho an toàn vì việc định danh loài còn bàn cãi.

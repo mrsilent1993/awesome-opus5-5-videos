@@ -155,9 +155,9 @@ Rules:
 - #55 Through-Glass Push, #98 Simulated One-Take — entering the machine / following the flow.
 - #74 Hands-Down POV, #08 Breathing Push — punchline close-ups.
 
-## 6. Style library — 204 phong cách (PC001–PC204)
+## 6. Style library — 224 phong cách (PC001–PC224, cập nhật 16/12)
 
-Full list: `phong-cach-204.md` in this folder (index table with code / name / group / best channel, then one entry per code: source, description, prompt or keywords; Chinese prompts kept verbatim for Flow). Look one up with `grep -n "^### PC086" phong-cach-204.md`; list a channel's picks with `grep "| Tiny Engineer |" phong-cach-204.md` (channels: Tiny Engineer, Đại Việt, X, làng quê, cưới, Linh).
+Full list: `phong-cach.md` in this folder (index table with code / name / group / best channel, then one entry per code: source, description, prompt or keywords; Chinese prompts kept verbatim for Flow). Look one up with `grep -n "^### PC086" phong-cach.md`; list a channel's picks with `grep "Tiny Engineer" phong-cach.md` (channels: Tiny Engineer, Đại Việt, Đại Việt ngoại truyện, Ancient Armies, Lam Sơn, Giỏ Cam, X, làng quê, cưới, Linh; since 16/12 a row can list several channels split by " / ", so grep the name without the pipes).
 
 How to use a style code in a video prompt:
 - The style goes ONLY in the `STYLE:` line; the formula line, timeline, character block and red lines stay the same. Swapping style = swapping one line.
@@ -176,6 +176,14 @@ How to use a style code in a video prompt:
 | PC200 X-ray | X-ray view: the machine glowing translucent blue-white on a black background, inner parts readable as a diagram, no thermal palette. |
 | PC073 low-poly | low-poly 3D, under 300 flat-shaded faces per object, hard light, pastel gradient sky. |
 | PC184 steampunk / PC178 clockpunk | brass, copper and riveted iron, exposed gears and steam pipes, warm gaslight (use for history-of-the-machine episodes). |
+
+### Added 16/12 (PC205–PC224) — what each means for us
+- Workflow styles we already follow, now named: PC214 seamless loop (last frame = first frame, every Tiny Engineer episode), PC222 editable motion-type layer (= our HUD-in-editing rule), PC223 code/CC0 sound synced to picture (= section 7 SFX Kit), PC221 layered set (foreground/mid/back/sky built separately).
+- PC220 animatic: cut still keyframes to the real voice + music timing before spending Muse credits. Use it whenever an episode has more than 4 clips.
+- Tiny Engineer: PC212 single-file HTML 3D world and PC210 global-illumination look-dev point at the code route (section 8 / teardown skill), not at Muse.
+- Đại Việt ngoại truyện: PC205 ink wash on dó paper, PC224 ink figure steps out of the paper into the real world (five materials in one take, one vermilion accent, ends on real wet footprints), PC208 same place two eras, PC209 ruins reclaimed by nature. PC205/PC224 say "paste the STYLE LOCK from mau-prompt-thuy-mac-16-12.md / mau-prompt-thuy-mac-vao-doi-that-16-12.md": those files are NOT in this repo yet, so ask Anh for them; until then write the STYLE line from the entry's description.
+- PC206–PC223 come from the Movez Astra playbook, rewritten in our own words; never paste their original prompts.
+- Mega-libraries listed at the end of the file (Odysseus 5,109 styles, VigoZhao 351, Clio 414) are for digging deeper; skip SenpaiSpide664/ai-visual-prompt-cookbook (suspicious installer).
 
 Channel notes from the library (14/12): real-3D teardown channels win at 57–158 s and "one strange part inside" beats "how the whole machine works"; washing machine, fridge, microwave, drill are saturated; pixel-art cutaway (PC068) is @engineeredwithin1's look — borrow its mechanics (PC122), not its look.
 

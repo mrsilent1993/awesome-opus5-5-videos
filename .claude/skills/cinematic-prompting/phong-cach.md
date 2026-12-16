@@ -1,6 +1,6 @@
 # Tất cả phong cách video & hình ảnh đã thu thập
 
-**Tổng: 204 phong cách duy nhất** (gộp 17 bản trùng từ 221 mục gốc), cập nhật 14/12/2026.
+**Tổng: 224 phong cách duy nhất** (gộp 17 bản trùng từ 221 mục gốc, thêm PC205 thủy mặc, PC206–PC223 từ Movez Astra, PC224 thủy mặc vào đời thật 16/12/2026), cập nhật 16/12/2026.
 
 ## Nguồn đã gom
 - Thư viện 13 phong cách @HaileyAILabs (12/12) + Frame Atlas 32 phong cách (14/12, 18 mới)
@@ -219,6 +219,26 @@ Chọn mã PCxxx trong bảng mục lục, nhắn Muse mã đó để tạo hìn
 | PC202 | Kiến trúc thô mộc | Khác / chưa phân nhóm | X |
 | PC203 | Bóng đen ngược sáng (mã 03, ★★★★) | Khác / chưa phân nhóm | Đại Việt |
 | PC204 | Đen trắng điểm đỏ (mã 05, ★★★★) | Khác / chưa phân nhóm | Đại Việt |
+| PC205 | Thủy mặc giấy dó sống dậy | Hội họa & tranh truyền thống | Đại Việt ngoại truyện |
+| PC206 | Phố mưa neon dựng mã thời gian thực | 3D, mô hình & sa bàn | X / Ancient Armies ngoại truyện |
+| PC207 | Đường sắt ven biển lát cắt đời thường 3D | 3D, mô hình & sa bàn | làng quê / Linh |
+| PC208 | Cùng địa điểm hai thời đại đối chiếu | Định dạng viral & kỹ thuật | Đại Việt ngoại truyện |
+| PC209 | Phế tích bị thiên nhiên nuốt | Kỳ ảo, siêu thực & thế giới tưởng tượng | Đại Việt ngoại truyện |
+| PC210 | Chiếu sáng toàn cục tùy biến trong cảnh mã | Nhiếp ảnh & điện ảnh | Tiny Engineer |
+| PC211 | Đua xe thế giới mở neon | Nhiếp ảnh & điện ảnh | X |
+| PC212 | Thế giới 3D trọn trong một file HTML | Định dạng viral & kỹ thuật | Tiny Engineer / X |
+| PC213 | Thành phố đu dây hội họa 2.5D | Hoạt hình & cel | X / làng quê |
+| PC214 | Vòng lặp điện ảnh liền mạch | Định dạng viral & kỹ thuật | Tiny Engineer / Giỏ Cam |
+| PC215 | Anime bước vào thế giới game tương tác | Hoạt hình & cel | X |
+| PC216 | Thành phố chật chội retro 1987 | Nhiếp ảnh & điện ảnh | X / Đại Việt ngoại truyện đô thị |
+| PC217 | Công viên chủ đề dark fantasy game | Kỳ ảo, siêu thực & thế giới tưởng tượng | Ancient Armies |
+| PC218 | Chạy vô tận nhịp tăng dần | Định dạng viral & kỹ thuật | X / Giỏ Cam hook |
+| PC219 | Bay cưỡi sinh vật góc nhìn điện ảnh | Nhiếp ảnh & điện ảnh | Ancient Armies / Đại Việt trailer |
+| PC220 | Phân cảnh tĩnh đặt trên nhịp thật | Định dạng viral & kỹ thuật | Lam Sơn / mọi kênh |
+| PC221 | Thế giới chia lớp dựng song song | 3D, mô hình & sa bàn | Đại Việt / Tiny Engineer |
+| PC222 | Chữ chuyển động là lớp sửa được | Đồ họa, poster & thiết kế | Giỏ Cam / Tiny Engineer |
+| PC223 | Âm thanh tổng hợp bằng mã đồng bộ hình | Định dạng viral & kỹ thuật | Lam Sơn / Tiny Engineer |
+| PC224 | Thủy mặc bước vào đời thật năm chất liệu | Hội họa & tranh truyền thống | Đại Việt ngoại truyện |
 
 ## Hội họa & tranh truyền thống (46 phong cách)
 
@@ -1641,6 +1661,126 @@ Nguồn: style-trailer-dai-bang.md, 13/12/2026
 Mô tả: Phim đen trắng hạt dày, chỉ mặt trời và chùm lông mũ màu đỏ; chuyển sang cảnh thật có màu rất "đã", rủi ro màu đỏ lan chỗ khác.
 Prompt/từ khóa: Black-and-white cinematic film still, high contrast, heavy grain; only the sun disc and the helmet plume in deep red, everything else monochrome. Subject: a lone 13th-century Mongol general seen from behind, face not visible, standing on a jagged mountain summit above a sea of clouds at dawn, fur-trimmed round iron helmet, lamellar leather armour over a deep-blue robe, fur cloak blowing, a huge golden eagle perched on his raised leather-gloved forearm, wings half open, looking south over endless ridges. Vertical 9:16 composition. No flags, no other soldiers, no text, no watermark.
 Kênh hợp: Đại Việt
+
+### PC205 — Thủy mặc giấy dó sống dậy | ink-wash painting come to life on dó paper
+Nguồn: bóc video @op7418 16/12/2026, mẫu đầy đủ tại mau-prompt-thuy-mac-16-12.md; Anh duyệt thêm vào thư viện 16/12/2026.
+Mô tả: Giấy dó ngà thấy sợi, khoảng trống lớn, mực năm sắc độ, cạnh khô xước sợi cọ, cạnh loang tủa rễ cây, nhân vật nửa đặc mực nửa tan vào giấy, mỗi cảnh một màu nhấn, chuyển cảnh mực tan rồi kết hình. Việt hóa Anh Tư rám nắng, búi tóc, khăn nâu, sẹo lông mày trái; không mặt trắng áo trắng võ hiệp, không chữ thư pháp đọc được.
+Prompt/từ khóa: STYLE LOCK — INK WASH trong mau-prompt-thuy-mac-16-12.md, dán nguyên văn vào mọi prompt.
+Kênh hợp: Đại Việt ngoại truyện, trailer
+
+### PC206 — Phố mưa neon dựng mã thời gian thực | real-time code-built rain-soaked neon alley at magic hour
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Hẻm phố mưa phản chiếu biển hiệu neon, dựng bằng mã 3D thời gian thực, máy quay trượt chậm qua vũng nước và hơi sương.
+Prompt/từ khóa: rain-soaked neon alley, real-time 3D code scene, wet reflections, magic-hour haze, slow tracking shot, no readable signage text.
+Kênh hợp: X / Ancient Armies ngoại truyện
+
+### PC207 — Đường sắt ven biển lát cắt đời thường 3D | coastal railway crossing slice-of-life 3D scene
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Đường ngang tàu ven biển yên bình, tàu qua, sóng và gió làm chuyển động chính, cảm giác đời thường chữa lành.
+Prompt/từ khóa: coastal train crossing, sea breeze, gentle waves, slice-of-life 3D, warm daylight, static wide shot with passing train.
+Kênh hợp: làng quê / Linh
+
+### PC208 — Cùng địa điểm hai thời đại đối chiếu | same location in two eras time-split scene
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Một địa điểm hiện tại và tương lai/quá khứ đặt cạnh nhau hoặc chuyển đổi tại chỗ, kiến trúc giữ nguyên khung, chi tiết thời đại thay đổi.
+Prompt/từ khóa: same street two eras, matched composition, present versus future, seamless time transition, identical camera angle.
+Kênh hợp: Đại Việt ngoại truyện
+
+### PC209 — Phế tích bị thiên nhiên nuốt | abandoned structure reclaimed by nature
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Ga, nhà máy hay thành trì bỏ hoang phủ dây leo, cây mọc xuyên mái, ánh sáng lọt qua khe vỡ, đẹp buồn không kinh dị.
+Prompt/từ khóa: abandoned terminal reclaimed by nature, vines through broken roof, god rays, puddle reflections, melancholic beauty.
+Kênh hợp: Đại Việt ngoại truyện
+
+### PC210 — Chiếu sáng toàn cục tùy biến trong cảnh mã | custom global illumination look-dev scene
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Ánh sáng nảy màu giữa bề mặt, bóng mềm và phản xạ môi trường là nhân vật chính, cảnh đơn giản để khoe chất sáng.
+Prompt/từ khóa: custom global illumination, colour bleeding, soft bounce light, material study, slow orbit camera.
+Kênh hợp: Tiny Engineer
+
+### PC211 — Đua xe thế giới mở neon | neon open-world racing game scene
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Xe lao qua thành phố neon thế giới mở, tốc độ cao, phản chiếu đường ướt, góc máy thấp bám đuôi.
+Prompt/từ khóa: neon open-world racer, wet streets, low chase camera, speed streaks, cyberpunk city.
+Kênh hợp: X
+
+### PC212 — Thế giới 3D trọn trong một file HTML | complete 3D world in a single HTML file
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Cả thế giới 3D tương tác gói trong một file, nhẹ, mở là chạy, phong cách tối giản do giới hạn kỹ thuật tạo bản sắc.
+Prompt/từ khóa: single-file 3D world, lightweight stylised geometry, browser scene, playful exploration camera.
+Kênh hợp: Tiny Engineer / X
+
+### PC213 — Thành phố đu dây hội họa 2.5D | painterly 2.5D rope-swinging city
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Nhân vật đu dây qua thành phố vẽ tay nhiều lớp thị sai, nét cọ rõ, chuyển động lắc nhịp nhàng.
+Prompt/từ khóa: painterly 2.5D city, rope swinging, layered parallax, visible brushstrokes, rhythmic pendulum motion.
+Kênh hợp: X / làng quê
+
+### PC214 — Vòng lặp điện ảnh liền mạch | seamless cinematic loop scene
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Cảnh 3D lặp vô hạn không thấy điểm nối, một chuyển động tròn hoặc chu kỳ máy móc khép kín, xem lại tự nhiên.
+Prompt/từ khóa: seamless cinematic loop, perfect cycle, no visible cut, hypnotic repeating motion, locked composition.
+Kênh hợp: Tiny Engineer / Giỏ Cam
+
+### PC215 — Anime bước vào thế giới game tương tác | anime character inside interactive game world
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Nhân vật anime cel đặt trong thế giới game 3D khám phá được, tương phản nét vẽ tay và không gian thật.
+Prompt/từ khóa: anime character in 3D game world, cel shading against realistic space, exploration camera.
+Kênh hợp: X
+
+### PC216 — Thành phố chật chội retro 1987 | dense retro walled-city 1987 scene
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Khu nhà chật chội nhiều tầng, dây điện, biển hiệu cũ, tông phim thập niên 1980, mật độ chi tiết cao.
+Prompt/từ khóa: dense retro walled city 1987, stacked housing, tangled wires, faded signs, film grain.
+Kênh hợp: X / Đại Việt ngoại truyện đô thị
+
+### PC217 — Công viên chủ đề dark fantasy game | dark-fantasy theme-park game world
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Lâu đài, tượng khổng lồ và sương mù kiểu game dark fantasy nhưng bố cục như công viên tham quan, hoành tráng u tối.
+Prompt/từ khóa: dark fantasy castle park, colossal statues, fog, gothic arches, slow reveal camera.
+Kênh hợp: Ancient Armies
+
+### PC218 — Chạy vô tận nhịp tăng dần | endless runner escalating rhythm scene
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Nhân vật chạy không dừng, chướng ngại và tốc độ tăng dần, nhịp cắt và nhạc đẩy căng thẳng.
+Prompt/từ khóa: endless runner, escalating speed, obstacle rhythm, forward tracking camera, near-miss beats.
+Kênh hợp: X / Giỏ Cam hook
+
+### PC219 — Bay cưỡi sinh vật góc nhìn điện ảnh | creature-riding flight cinematic POV
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Cưỡi rồng hoặc sinh vật bay qua thung lũng, cánh vỗ che khung, gió và độ cao tạo cảm giác tự do.
+Prompt/từ khóa: dragon-riding flight, wing beats crossing frame, valley below, wind rush, cinematic aerial POV.
+Kênh hợp: Ancient Armies / Đại Việt trailer
+
+### PC220 — Phân cảnh tĩnh đặt trên nhịp thật | storyboard stills cut to real music beat
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Ảnh khung tĩnh ghép đúng thời lượng trên nhạc hoặc trống thật để duyệt nhịp trước khi tốn chi phí dựng video.
+Prompt/từ khóa: animatic storyboard, still frames on drum beat, timing test before render.
+Kênh hợp: Lam Sơn / mọi kênh
+
+### PC221 — Thế giới chia lớp dựng song song | layered world built in parallel layers
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Tiền cảnh, trung cảnh, hậu cảnh, bầu trời dựng tách lớp độc lập rồi ghép, sửa một lớp không hỏng cả cảnh.
+Prompt/từ khóa: layered scene construction, foreground midground background sky, parallax depth, modular set.
+Kênh hợp: Đại Việt / Tiny Engineer
+
+### PC222 — Chữ chuyển động là lớp sửa được | editable motion-typography layer
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Chữ không nướng vào hình mà là lớp đồ họa chuyển động riêng, sửa nội dung và nhịp mà không dựng lại cảnh.
+Prompt/từ khóa: editable motion typography layer, kinetic type over scene, clean sans, beat-synced words.
+Kênh hợp: Giỏ Cam / Tiny Engineer
+
+### PC223 — Âm thanh tổng hợp bằng mã đồng bộ hình | code-synthesized sound design synced to picture
+Nguồn: Movez Astra playbook, 16/12/2026 (phong-cach-movez-astra-16-12.md), viết lại bằng lời mình, không sao chép prompt gốc.
+Mô tả: Tiếng va chạm, trống, gió tổng hợp bằng mã hoặc thư viện CC0, đặt đúng điểm đồng bộ trên hình, ghi nhật ký nguồn.
+Prompt/từ khóa: synthesized sound design, CC0 samples, sync-point placement, logged sources, minus fourteen LUFS.
+Kênh hợp: Lam Sơn / Tiny Engineer
+
+### PC224 — Thủy mặc bước vào đời thật năm chất liệu | ink figure escapes paper into real world
+Nguồn: bóc video @ProofOfVibe_HQ 16/12/2026, mẫu đầy đủ tại mau-prompt-thuy-mac-vao-doi-that-16-12.md; Anh chọn style này 16/12/2026.
+Mô tả: Một nhân vật mực 2D, một cú máy liền, năm chất liệu: giấy dó, bàn gỗ thật, sứ men lam, cảnh sông núi thật, quay về giấy. Chuyển bằng máy đẩy xuyên bề mặt, một màu nhấn đỏ son, kết bằng dấu chân ướt thật. Việt hóa Anh Tư bước ra khỏi giấy dó lên bờ sông thật; không áo trắng võ hiệp, không chữ thư pháp.
+Prompt/từ khóa: STYLE LOCK — INK FIGURE ESCAPES INTO REALITY trong mau-prompt-thuy-mac-vao-doi-that-16-12.md, dán nguyên văn.
+Kênh hợp: Đại Việt ngoại truyện, trailer
 
 ## Kho phong cách bên ngoài để đào sâu thêm (chưa tính vào tổng trên)
 

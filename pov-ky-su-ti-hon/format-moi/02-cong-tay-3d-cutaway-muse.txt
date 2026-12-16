@@ -1,0 +1,79 @@
+POV KỸ SƯ TÍ HON – TẬP 2: CÒNG TAY – BẢN 3D CẮT ĐÔI (PROMPT MUSE)
+9:16 dọc · 4 clip × 8 giây = 32 giây · lời dẫn kỹ sư tí hon (83 từ) · HUD + nhạc ghép sau
+Dựa trên file mổ xẻ video mẫu @tivollem (pixel-art còng tay), chuyển sang 3D cắt đôi cho kênh Kỹ sư tí hon. Không chép khung hình hay chữ của video mẫu.
+Cách dùng: đính kèm character sheet ở MỌI clip. Nếu Muse cho chọn khung đầu/cuối: dùng khung cuối clip trước làm khung đầu clip sau.
+
+==================================================
+CLIP 1 – HOOK: KÉO MẠNH CỠ NÀO CŨNG KHÔNG RA (0:00–0:08)
+==================================================
+9:16 vertical, 8 seconds. Close-up to extreme close-up, fast push-in into a cutaway, slight high angle, cool white key light from above-left with an amber rim.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render of a steel ratchet handcuff, the cuff body sliced open along its side so the lock mechanism is visible like a technical cutaway model; polished blue-steel shell, a silver swing arm with a row of saw-tooth ratchet teeth, a bright yellow locking pawl, a small red coil spring pressing on the pawl, a small cyan key; the cuff closed around the wrist of a smooth light-wood artist's mannequin hand resting on a dark slate tabletop; dark navy studio background with a faint blueprint grid; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale metal parts around a tiny character.
+A close-up of the cuff snapping shut, then a fast push-in that turns the steel shell into a cutaway.
+[Shot 1] Camera timeline: single continuous push-in, real-time 1x speed. At 0.0 s, close-up: the open cuff beside the wooden mannequin wrist on the slate table; the tiny engineer stands on top of the cuff shell, arms crossed, deadpan. From 0.3 s to 1.2 s the silver swing arm swings around the wrist and clicks into the cuff body. From 1.5 s to 3.0 s the engineer grabs the arm with both hands and leans back pulling hard; nothing moves. From 3.0 s to 6.0 s the camera pushes in fast toward the side of the cuff body while the blue-steel shell fades to a transparent cutaway, revealing the yellow pawl, the red spring above it and the silver teeth beneath. From 6.0 s to 8.0 s the camera settles on the cutaway, the pawl glowing amber, engaged in the teeth. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere. No real people, only the wooden mannequin hand.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Pull as hard as you want. It won't open. POV: inside a handcuff. One tiny part does all the work."
+Audio: mechanical sound effects under the voice, no music. a sharp metal click at 1.2 s, a strained creak, a low hum swelling as the cutaway opens.
+
+==================================================
+CLIP 2 – RĂNG NHƯ CON DỐC, LÒ XO SẬP XUỐNG – tua chậm (0:08–0:16)
+==================================================
+9:16 vertical, 8 seconds. Extreme close-up, slow lateral track parallel to the teeth, eye level, hard white light from above with amber glow on the pawl, speed ramp into slow motion.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render of a steel ratchet handcuff, the cuff body sliced open along its side so the lock mechanism is visible like a technical cutaway model; polished blue-steel shell, a silver swing arm with a row of saw-tooth ratchet teeth, a bright yellow locking pawl, a small red coil spring pressing on the pawl, a small cyan key; the cuff closed around the wrist of a smooth light-wood artist's mannequin hand resting on a dark slate tabletop; dark navy studio background with a faint blueprint grid; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale metal parts around a tiny character.
+A slow sideways track along the ratchet teeth as the arm slides in, one tooth at a time.
+[Shot 1] Camera timeline: continuous slow track from right to left, following the teeth, optical speed ramp (1x -> 0.1x). At 0.0 s, extreme close-up: the row of silver saw-tooth teeth seen from the side, each tooth a gentle slope on one side and a vertical wall on the other; the yellow pawl rests in a valley between two teeth, the red coil spring above it; the tiny engineer stands on the pawl's pivot at screen left. At 1.0 s the engineer presses his remote and motion drops to slow motion. From 1.0 s to 8.0 s the arm slides leftward under the pawl: the pawl rides up the slope of each tooth, the red spring compresses, then at the crest the spring snaps the pawl down into the next valley with a small bounce; this repeats for exactly three teeth, at about 2.5 s, 4.8 s and 7.0 s. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere. No real people, only the wooden mannequin hand.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "The arm has teeth. Each tooth is a ramp. The pawl rides up, the spring slams it down. Click. Click. Click."
+Audio: mechanical sound effects under the voice, no music. three slowed metal clicks synced to each snap, a stretched spring twang.
+
+==================================================
+CLIP 3 – KÉO NGƯỢC: BỊ CHẶN CỨNG (0:16–0:24)
+==================================================
+9:16 vertical, 8 seconds. Close-up to medium close-up, slow pull-back, low angle, cool white light with the pawl flashing red, real-time then slow motion.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render of a steel ratchet handcuff, the cuff body sliced open along its side so the lock mechanism is visible like a technical cutaway model; polished blue-steel shell, a silver swing arm with a row of saw-tooth ratchet teeth, a bright yellow locking pawl, a small red coil spring pressing on the pawl, a small cyan key; the cuff closed around the wrist of a smooth light-wood artist's mannequin hand resting on a dark slate tabletop; dark navy studio background with a faint blueprint grid; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale metal parts around a tiny character.
+A slow pull-back while the arm is yanked backward and stops dead against the pawl.
+[Shot 1] Camera timeline: single smooth pull-back. At 0.0 s, close-up of the pawl tip sitting in a valley against the vertical wall of a tooth. From 0.5 s to 2.0 s the tiny engineer, standing on the arm, braces his boots and pulls the arm hard to the right. At 2.0 s the vertical wall of the tooth slams into the pawl tip: the arm stops dead, a tiny vibration ripples through the steel, the pawl glows red for a moment. From 2.0 s to 5.0 s the engineer pulls again twice, nothing moves. From 5.0 s to 8.0 s the camera pulls back to show the whole cutaway cuff around the wooden wrist, the engineer sitting down on the arm with a deadpan shrug. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere. No real people, only the wooden mannequin hand.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Now pull it back. The flat side hits the pawl. Nothing moves. One-way only. Same trick as a zip tie."
+Audio: mechanical sound effects under the voice, no music. a heavy metal clank at 2.0 s, two dull thuds, then a quiet hum.
+
+==================================================
+CLIP 4 – CHÌA NHẤC CẦN GÀI → MỞ + LOOP (0:24–0:32)
+==================================================
+9:16 vertical, 8 seconds. Close-up to medium shot, slow push-in then pull-back, slight high angle, cool white key light from above-left with amber glow on the key.
+CHARACTER: the tiny engineer from the attached character sheet, rebuilt as a 3D stylized collectible figure (smooth soft-vinyl toy look), about 2 centimeters tall: messy spiky black hair, big round goggles with blue lenses, rosy cheeks, yellow hooded raincoat, red scarf, blue mechanical backpack with small gauges and a tiny antenna propeller, green rubber boots, holding a gray remote control. Same character, same outfit, same proportions in every shot.
+STYLE: clean 3D product-cutaway render of a steel ratchet handcuff, the cuff body sliced open along its side so the lock mechanism is visible like a technical cutaway model; polished blue-steel shell, a silver swing arm with a row of saw-tooth ratchet teeth, a bright yellow locking pawl, a small red coil spring pressing on the pawl, a small cyan key; the cuff closed around the wrist of a smooth light-wood artist's mannequin hand resting on a dark slate tabletop; dark navy studio background with a faint blueprint grid; one amber glow marks the part that is working right now. Macro-lens feel, giant-scale metal parts around a tiny character.
+The key enters, turns and lifts the pawl clear, then real speed: the arm swings open, ending on the opening frame.
+[Shot 1] Camera timeline: slow motion until 4.0 s, real-time after. At 0.0 s, close-up of the cutaway: the small cyan key slides into the keyhole from the left. From 1.0 s to 3.5 s the key turns a quarter turn; its bit presses under the yellow pawl and lifts it up and out of the teeth, the red spring compressing; the pawl glows amber; the tiny engineer gives a small thumbs-up. At 4.0 s motion returns to real speed: the silver arm swings out of the cuff body and the cuff opens around the wooden wrist. From 4.0 s to 6.5 s the camera pulls back while the shell fades back to solid blue steel. From 6.5 s to 8.0 s hold still: the open cuff beside the wooden wrist, the engineer standing on top with arms crossed, identical to the first frame of the video. Single continuous uncut take.
+Composition: keep the top 15% and the bottom 22% of the frame calm and free of important detail, a HUD overlay is added there in editing.
+All left/right directions are from the viewer's perspective. Zero text, no numbers, no logos, no signs, no lettering anywhere. No real people, only the wooden mannequin hand.
+Voice (the tiny engineer, a young boy's voice, dead-serious deadpan, American English, fast clipped report-style delivery, voiceover): "Only the key can lift the pawl. Turn it, and the arm swings free. Every cuff. Every time. So go on. Pull."
+Audio: mechanical sound effects under the voice, no music. a soft key slide, a slow metal scrape as the pawl lifts, a bright snap-open at 4.0 s, then silence.
+
+==================================================
+ẢNH KHÓA CƠ CẤU (tạo 1 lần, đính kèm cả 4 clip cùng character sheet)
+==================================================
+9:16 vertical still image. Clean 3D technical cutaway of a steel ratchet handcuff closed around the wrist of a smooth light-wood artist's mannequin hand on a dark slate tabletop, dark navy background with a faint blueprint grid. The side of the cuff body is cut away showing: a silver swing arm with a row of saw-tooth ratchet teeth (slope on one side, vertical wall on the other), a bright yellow locking pawl resting between two teeth, a small red coil spring pressing the pawl down, a keyhole with a small cyan key beside it. Soft key light from above-left, amber glow on the pawl. Zero text, no logos.
+
+==================================================
+HUD + CHỮ (chèn ở CapCut, không nhờ Muse vẽ)
+==================================================
+Góc trên trái: SLOW 10x (0:09–0:28) → REAL SPEED (0:28–0:32).
+Nhãn vàng nền đen + đường chỉ mảnh: 0:05 RATCHET ARM · 0:06 PAWL · 0:06 SPRING · 0:10 TEETH = RAMPS · 0:13 SPRING SNAPS · 0:18 PULL BACK → BLOCKED · 0:21 ONE-WAY ONLY · 0:25 KEY LIFTS PAWL.
+SFX (sfx-kit CC0): 1 click kim loại mỗi răng (0:10.5, 0:12.8, 0:15.0), clank khóa 0:18, snap mở 0:28, whoosh khi vỏ trong suốt 0:03. Nhạc điện tử ~120 BPM, hạ -8 dB dưới giọng.
+
+==================================================
+LỜI DẪN ĐẦY ĐỦ (83 từ)
+==================================================
+Pull as hard as you want. It won't open. POV: inside a handcuff. One tiny part does all the work. The arm has teeth. Each tooth is a ramp. The pawl rides up, the spring slams it down. Click. Click. Click. Now pull it back. The flat side hits the pawl. Nothing moves. One-way only. Same trick as a zip tie. Only the key can lift the pawl. Turn it, and the arm swings free. Every cuff. Every time. So go on. Pull.
+Câu cuối "So go on. Pull." nối thẳng vào câu mở "Pull as hard as you want." → loop cả tiếng lẫn hình.
+
+==================================================
+LƯU Ý NỘI DUNG
+==================================================
+Chỉ giải thích cơ cấu bánh cóc và việc mở bằng chìa chính thống. Không có cảnh phá khóa, cạy khóa hay thoát còng. Dùng tay ma-nơ-canh gỗ thay người thật để tránh hình ảnh giam giữ. Bật nhãn AI khi đăng; caption ghi "minh họa giáo dục".

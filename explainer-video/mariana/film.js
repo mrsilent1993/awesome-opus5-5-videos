@@ -99,7 +99,7 @@ const tr=new T.Mesh(trench(),rock("trench")),sk=new T.Mesh(skirt(),rock("skirt")
 const sea=new T.Mesh(new T.PlaneGeometry(270,178,1,1).rotateX(-Math.PI/2),new T.ShaderMaterial({uniforms:U,transparent:true,side:T.DoubleSide,depthWrite:false,
  vertexShader:`varying vec3 vW;void main(){vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`,
  fragmentShader:COMMON+`varying vec3 vW;void main(){float r=length(vW.xz);float a=texture2D(uN,vW.xz*.03+uT*.01).g,b=texture2D(uN,vW.xz*.07-uT*.013).r;
- float w=uT-uSplash;float ring=w>0.?sin(r*.55-w*9.)*exp(-pow((r-20.-w*32.)/20.,2.))*exp(-w*.9):0.;
+ float w=uT-uSplash;float ring=w>0.?sin(r*.55-w*9.)*exp(-pow((r-20.-w*32.)/20.,2.))*exp(-w*.9)*(uT<0.?1.-smoothstep(-.45,-.04,uT):1.):0.;
  vec3 c=mix(vec3(.10,.46,.62),vec3(.98,.78,.56),smoothstep(.45,.8,a+ring*.35)*.65);c+=ring*.35;c=mix(c,vec3(1.),smoothstep(.75,1.,b)*.35);
  gl_FragColor=vec4(c,.80*uDiag);}`}));sea.position.set(0,0,-31);sea.renderOrder=3;scene.add(sea);
 // front edge line of the water block
@@ -216,8 +216,9 @@ function frame(t){
  const aim=at(AX,AY,t<a("summit")?.3:0),dir=aim.clone().sub(lp).normalize();
  const bl=V*.62;beam.position.copy(lp);beam.quaternion.setFromUnitVectors(v3(0,-1,0),dir);beam.scale.set(bl*.34,bl,bl*.34);beam.material.uniforms.o.value=.42*LI*(1-ss(OUT,OUT+.4,t));
  glow.position.copy(lp).addScaledVector(F,sc*.2);glow.scale.setScalar(V*.075*(.96+.04*Math.sin(t*9)));glowM.opacity=.9*LI;
- U.uDiag.value=diag;U.uCam.value.copy(cam.position);U.uLamp.value.copy(lp);U.uDir.value.copy(dir);U.uRange.value=V*.62;U.uLampI.value=LI*(1.5-.45*ss(b('summit'),a('slope')+.8,t)*(1-ss(a('d8336'),a('floor')+1,t)));U.uDepth.value=D/100;U.uT.value=t;U.uV.value=V;
- U.uFill.value=1+1.6*ss(a("summit")+1,a("summit")+2,t);U.uHide.value=t<8?ss(1.95,2.65,t):0;U.uSplash.value=t<8?.62:RISE[0]+.55;
+ U.uDiag.value=diag;U.uCam.value.copy(cam.position);U.uLamp.value.copy(lp);U.uDir.value.copy(dir);U.uRange.value=V*.62;U.uLampI.value=LI*(1.5-.45*ss(b('summit'),a('slope')+.8,t)*(1-ss(a('d8336'),a('floor')+1,t)));U.uDepth.value=D/100;U.uT.value=t>OUT?t-DUR:t; // clouds and waves land exactly on frame 0
+ U.uV.value=V;
+ U.uFill.value=1+1.6*ss(a("summit")+1,a("summit")+2,t);U.uHide.value=t<8?ss(1.95,2.65,t):0;U.uSplash.value=t<8?.62:RISE[0]+.55-DUR;
  bg.material.uniforms.uInv.value.copy(cam.projectionMatrixInverse).premultiply(cam.matrixWorld);
  sea.visible=lip.visible=diag>.01;lip.material.opacity=.75*diag;tr.visible=sk.visible=t<8?diag>0||false:t>b("summit");if(t<8)tr.visible=sk.visible=diag>0;sk.visible=sk.visible&&diag>.02;
  everest.material.transparent=t<8;everest.visible=t<8?U.uHide.value<1:t>a("d1000")+1;

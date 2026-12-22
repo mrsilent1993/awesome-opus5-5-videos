@@ -26,10 +26,10 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 6 | 16 | Olympus Mons cạnh Everest (ĐÃ XONG) | Put Everest next to the tallest volcano on Mars. | Cao khoảng 22 km | Vũ trụ |
 | 6 | 17 | ⭐ Dưới chân một thành phố (ĐÃ XONG) | What is under your street? | Cống, cáp, ga tàu sâu hơn 100 m | Lòng đất |
 | 6 | 18 | Cốc xốp thả xuống biển sâu (ĐÃ XONG) | Drop a foam cup 5 kilometres down. | Co nhỏ còn cỡ ly bé xíu | Biển sâu |
-| 7 | 19 | ⭐ Rơi vào Sao Mộc | Jump into Jupiter. Where do you land? | Không có mặt đất để chạm | Vũ trụ |
+| 7 | 19 | ⭐ Rơi vào Sao Mộc (ĐÃ XONG) | Jump into Jupiter. Where do you land? | Không có mặt đất để chạm | Vũ trụ |
 | 7 | 20 | Hang động sâu nhất (ĐÃ XONG) | How deep can you climb down a cave? | Hơn 2.200 m | Lòng đất |
 | 7 | 21 | Toàn bộ vàng từng khai thác (ĐÃ XONG) | Melt all the gold ever mined into one cube. | Cạnh chỉ khoảng 22 m | Thu nhỏ |
-| 8 | 22 | ⭐ Hồ nước dưới băng Nam Cực | There is a lake under four kilometres of ice. | Hồ Vostok, bị cô lập hàng triệu năm | Lòng đất |
+| 8 | 22 | ⭐ Hồ nước dưới băng Nam Cực (ĐÃ XONG) | There is a lake under four kilometres of ice. | Hồ Vostok, bị cô lập hàng triệu năm | Lòng đất |
 | 8 | 23 | Nguyên tử to bằng sân vận động | Blow an atom up to the size of a stadium. | Hạt nhân chỉ cỡ viên bi | Thu nhỏ |
 | 8 | 24 | Hồ Baikal | One lake holds a fifth of Earth's unfrozen fresh water. | Sâu hơn 1.600 m | Biển sâu |
 | 9 | 25 | ⭐ Vách đá cao nhất hệ Mặt Trời | Fall off the tallest cliff in the solar system. | Rơi hơn 10 phút (Verona Rupes) | Vũ trụ |

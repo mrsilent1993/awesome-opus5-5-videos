@@ -17,7 +17,6 @@
  15.42s  impact-heavy-soft  -4 dB
  15.49s  cinematic-slam-big  -12 dB
  18.70s  riser-1s-soft  -3 dB
- 19.20s  bass-808-medium  -10 dB
  22.84s  whoosh-slow-hard  -3 dB
  25.76s  whoosh-medium-hard  -2 dB
  25.86s  appear-poof  -3 dB

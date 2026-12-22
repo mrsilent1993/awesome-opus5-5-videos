@@ -20,7 +20,7 @@ fragmentShader:`precision highp float;uniform float V,C,dn,sg,ph,cy,t,rad,fl,sp;
 vec3 zn(vec2 q){float l=log2(V)*.5,f=fract(l),k=pow(4.,-floor(l));vec2 a=texture2D(uN,q*k*.9).rg,b=texture2D(uN,q*k*.225+.37).rg,e=texture2D(uN,q*k*3.6+.71).rg;return vec3(mix(a.r*.55+e.r*.16+b.r*.9,b.r*.55+a.r*.16+b.g*.9,f),mix(a.g,b.g,f),mix(e.g,a.g,f));}
 float h1(vec2 q){return fract(sin(dot(q,vec2(12.98,78.23)))*43758.5);}
 void main(){vec2 s=vec2(p.x*.28125,p.y*.5-cy)*V;float co=cos(ph),si=sin(ph);float lx=co*s.x-si*s.y,ls=-(co*s.y+si*s.x);
- float e=6371.-C-ls;float r=length(vec2(lx,e));float d=V<200.?dn+sg*ls-lx*lx/12742.:6371.-r;
+ float my=V<200.?sg:1.;lx*=my;float e=6371.-C-ls;float r=length(vec2(lx,e));float d=V<200.?dn+sg*ls-lx*lx/12742.:6371.-r;
  // noise coordinates: along the layers and down
  vec2 q=V<900.?vec2(lx,dn+sg*ls):vec2(lx,C+ls);vec3 n=zn(q);float ep=V*.0018;vec3 nx=zn(q+vec2(ep,0.)),ny=zn(q+vec2(0.,ep));vec3 nor=normalize(vec3((n.x-nx.x)*3.,(n.x-ny.x)*3.,.17));
  float gl=(texture2D(uN,vec2(lx/.09,.3)).g-.5)*min(V*.03,.0012);
@@ -39,7 +39,7 @@ void main(){vec2 s=vec2(p.x*.28125,p.y*.5-cy)*V;float co=cos(ph),si=sin(ph);floa
  if(V<60.){float so=min(.004,V*.10);al=mix(vec3(.33,.22,.13)*(.6+.8*n.y),al,smoothstep(so*.7,so*1.2,d-gl));float gr=min(.0007,V*.03);al=mix(vec3(.30,.56,.16)*(.65+.7*n.z),al,smoothstep(gr*.6,gr,d-gl));}
  // ---- tunnel: half pipe with rings that stream past
  float Rr=rad*V,ax=abs(lx)/Rr,inH=step(ax,1.);float ao=1.;vec3 Lw=vec3(0.);
- if(inH>.5){float z=sqrt(max(0.,1.-ax*ax));nor=normalize(vec3(-lx/Rr*.9,nor.y*.4,.35+z*.8));al=mix(al,vec3(.20,.19,.20),.35*(1.-k3))*(.50+.18*n.y);ao=mix(.30,.92,pow(1.-z,.7));float rg=fract(ls/(V*.17)-fl-(1.-z)*.0);al*=1.-.45*smoothstep(.46,.5,rg)*(1.-smoothstep(.54,.58,rg));
+ if(inH>.5){float z=sqrt(max(0.,1.-ax*ax));nor=normalize(vec3(-lx/Rr*.9,nor.y*.4,.35+z*.8));al=mix(al,vec3(.20,.19,.20),.35*(1.-k3))*(.50+.18*n.y);ao=mix(.30,.92,pow(1.-z,.7));float rg=fract(my*ls/(V*.17)-fl);al*=1.-.45*smoothstep(.46,.5,rg)*(1.-smoothstep(.54,.58,rg));
   float lane=floor(ax*7.*sign(lx)+20.);float sk=fract(ls/(V*.6)-fl*1.7+h1(vec2(lane,2.))*7.);Lw+=vec3(1.,.93,.8)*sp*smoothstep(.0,.25,sk)*(1.-smoothstep(.25,.3,sk))*.55*step(.45,h1(vec2(lane,9.)));}
  else ao=mix(1.,.70,exp(-(ax-1.)*1.7));
  vec2 L=-vec2(lx,ls)/V;float ld=length(L);float dif=max(0.,dot(nor,normalize(vec3(L,.17))));float dayl=exp(-max(d,0.)/max(.012,V*.35))*(1.-smoothstep(5.,80.,V));
@@ -72,7 +72,7 @@ function frame(t){t=clamp(t,0,DUR);const s=S(t),V=Math.exp(pc(VK,t)),wide=ss(lv(
  // when wide, the camera sits on the centre of the Earth, else on the jumper (surface scenes: on a point just above the ground)
  const near=V<1?1-ss(lv(.05),lv(.9),lv(V)):0,ends=s<R?0:2*R,k=wide*wide*(3-2*wide),surf=lerp(s,ends+(s<R?-1:1)*V*.10*0,near);const follow=lerp(s,R,k),C=near>0?lerp(follow,clamp(s,s<R?-.0005:2*R-.012,s<R?.012:2*R+.0005),near):follow,cy=pc(CYK,t);
  u.V.value=V;u.C.value=C;u.dn.value=C<R?C:2*R-C;u.sg.value=C<R?1:-1;u.ph.value=phi;u.cy.value=cy;u.t.value=t;u.rad.value=lerp(.075,.011,ss(lv(3500),lv(15000),lv(V)));
- const sp=ss(IN,A.ask+.5,t)*(1-ss(OUT-.25,OUT,t));u.sp.value=sp*(1-wide)*(1+.8*ss(A.speed-.1,A.speed+.5,t)*(1-ss(A.slow,A.slow+.5,t)));u.fl.value=pc([[IN-.2,0],[A.crust,6],[B.centre,34],[B.speed,46],[OUT,58],[OUT+.3,58.4]],t);
+ const sp=ss(IN,A.ask+.5,t)*(1-ss(OUT-.25,OUT,t));u.sp.value=sp*(1-wide)*(1+.8*ss(A.speed-.1,A.speed+.5,t)*(1-ss(A.slow,A.slow+.5,t)));u.fl.value=pc([[IN-.2,0],[A.crust,6],[B.centre,34],[B.speed,46],[OUT,57.6],[OUT+.3,58]],t);
  ren.toneMapping=T.NoToneMapping;ren.clear();ren.render(bg,bc);ren.toneMapping=T.ACESFilmicToneMapping;
  // jumper
  roll.rotation.z=-phi;roll.position.set(0,cy,0);const yy=-(s-C)/V,big=V<.2?1.75/1000/V/.98:0;let sc=lerp(.20,big,V<.2?ss(lv(.12),lv(.03),lv(V)):0);sc=lerp(sc,.075,wide);if(V<.2)sc=Math.max(sc,Math.min(.2,big));

@@ -6,5 +6,5 @@ m.pulse([(0,1.6),(IN,1.8),(A("centre"),1.8),(A("speed"),2.2),(A("slow"),1.8),(O,
 m.noise(900,[(0,.004),(IN,.02),(A("crust"),.045),(A("speed"),.075),(B("slow"),.04),(O,.004),(D,.004)],seed=9);m.noise(95,[(0,0),(A("crust"),.3),(A("core"),.7),(A("centre"),1),(A("slow"),.6),(O,0)],3)
 c(J,"whoosh-medium-hard",2);c(IN,"whoosh-slow-hard",1);c(A("ask")+.6,"bass-sub-drop-medium",0);c(A("ask")+1.0,"digital-scan-subtle",-1)
 for k,d in(("crust",1.0),("mantle",1.2),("core",1.0),("centre",1.2)):c(A(k)+d-.35,"whoosh-medium-medium",0);c(A(k)+d,"data-number-land",0);c(A(k)+d+.03,"impact-heavy-soft",0)
-c(A("core")+1.05,"cinematic-drum-big",-3);c(A("centre")+1.3,"cinematic-slam-big",-4);c(A("speed")+.05,"riser-1s-soft",0);c(A("speed")+.55,"bass-808-medium",-2);c(A("slow")+.3,"whoosh-slow-hard",1);c(O-.05,"whoosh-medium-hard",2);c(O+.05,"appear-poof",0);c(O+.95,"notification-success-soft",-3);c(D-.5,"foley-fabric-slide",3)
+c(A("core")+1.05,"cinematic-drum-big",-3);c(A("centre")+1.3,"cinematic-slam-big",-4);c(A("speed")+.05,"riser-1s-soft",0);c(A("slow")+.3,"whoosh-slow-hard",1);c(O-.05,"whoosh-medium-hard",2);c(O+.05,"appear-poof",0);c(O+.95,"notification-success-soft",-3);c(D-.5,"foley-fabric-slide",3)
 m.finish()

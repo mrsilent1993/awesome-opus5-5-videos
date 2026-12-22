@@ -5,4 +5,5 @@
 2. `<tập>/film.js`: cảnh 3D, dùng `lib.js` (phụ đề, HUD, nhiễu, đường cong thời gian). `page.sh` tạo `index.html`
 3. `node render.mjs <tập> stills 0,1.2,3` rồi `node render.mjs <tập> video <tập>/out/silent.mp4 3`
 4. `<tập>/mix.py` (dùng `mixlib.py`): nhạc, hiệu ứng, giọng, -14 LUFS
+4b. `patch.sh <tập> <từ> <đến>`: chỉ render lại một đoạn khung hình rồi ghép vào
 5. `finish.sh <tập> <tên file>`: ghép và kiểm tra

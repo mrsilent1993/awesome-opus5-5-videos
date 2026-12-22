@@ -1,0 +1,59 @@
+{
+ "duration": 27.016,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A man knocks down a wall in his basement.",
+   "start": 0.15,
+   "end": 2.321
+  },
+  {
+   "id": "find",
+   "text": "Behind it, there's a tunnel. And it goes down.",
+   "start": 2.441,
+   "end": 4.928
+  },
+  {
+   "id": "l1",
+   "text": "First, stables, for the animals.",
+   "start": 5.328,
+   "end": 7.021
+  },
+  {
+   "id": "live",
+   "text": "Then kitchens, wine presses, even a school.",
+   "start": 7.421,
+   "end": 9.966
+  },
+  {
+   "id": "door",
+   "text": "Stone doors, half a ton each, rolled shut from the inside.",
+   "start": 10.306,
+   "end": 13.651
+  },
+  {
+   "id": "shaft",
+   "text": "A shaft, fifty-five metres deep, brought down fresh air.",
+   "start": 14.011,
+   "end": 17.256
+  },
+  {
+   "id": "deep",
+   "text": "Eighteen levels. Eighty-five metres down.",
+   "start": 17.616,
+   "end": 20.199
+  },
+  {
+   "id": "people",
+   "text": "A whole city, with room for twenty thousand people.",
+   "start": 20.599,
+   "end": 23.411
+  },
+  {
+   "id": "loop",
+   "text": "Then it was abandoned, and forgotten. Until one day.",
+   "start": 23.771,
+   "end": 26.656
+  }
+ ]
+}

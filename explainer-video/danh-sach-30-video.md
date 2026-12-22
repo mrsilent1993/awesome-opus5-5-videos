@@ -14,9 +14,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 2 | 4 | Rơi xuyên Trái Đất (ĐÃ XONG) | Jump into a hole through the Earth. When do you come out? | Khoảng 38–42 phút | Lòng đất |
 | 2 | 5 | Loài vật nào lặn sâu nhất (ĐÃ XONG) | Which animal dives the deepest? | Cá voi mõm khoằm, gần 3.000 m | Biển sâu |
 | 2 | 6 | Lái xe thẳng lên vũ trụ (ĐÃ XONG) | Drive your car straight up. How long to reach space? | Khoảng 1 giờ | Bầu trời |
-| 3 | 7 | ⭐ Mọi hành tinh nằm giữa Trái Đất và Mặt Trăng | Can every planet fit between Earth and the Moon? | Vừa khít ở khoảng cách trung bình | Vũ trụ |
-| 3 | 8 | Thành phố ngầm Derinkuyu | A man broke his basement wall and found a city. | Khoảng 18 tầng, chứa tới 20.000 người | Lòng đất |
-| 3 | 9 | ⭐ Rút cạn đại dương | Pull the plug on the ocean. What shows up first? | Các lục địa nối liền nhau | Biển sâu |
+| 3 | 7 | Mọi hành tinh nằm giữa Trái Đất và Mặt Trăng (ĐÃ XONG) | Can every planet fit between Earth and the Moon? | Vừa khi xếp cực chạm cực, dư 11.510 km; lúc Mặt Trăng ở gần thì không vừa | Vũ trụ |
+| 3 | 8 | Thành phố ngầm Derinkuyu (ĐÃ XONG) | A man broke his basement wall and found a city. | Khoảng 18 tầng, chứa tới 20.000 người | Lòng đất |
+| 3 | 9 | Rút cạn đại dương (ĐÃ XONG) | Pull the plug on the ocean. What shows up first? | Các lục địa nối liền nhau | Biển sâu |
 | 4 | 10 | Chồng Burj Khalifa xuống đáy biển | How many Burj Khalifas reach the ocean floor? | Khoảng 13 tòa | Biển sâu |
 | 4 | 11 | ⭐ Toàn bộ nước trên Trái Đất gom thành một giọt | Roll all of Earth's water into one ball. | Đường kính chỉ khoảng 1.385 km | Vũ trụ |
 | 4 | 12 | Nơi nước sôi ở nhiệt độ cơ thể | How high before water boils at body temperature? | Khoảng 19 km | Bầu trời |

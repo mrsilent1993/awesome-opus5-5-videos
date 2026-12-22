@@ -1,0 +1,59 @@
+{
+ "duration": 24.403,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Can every planet fit between the Earth and the Moon?",
+   "start": 0.15,
+   "end": 2.693
+  },
+  {
+   "id": "gap",
+   "text": "Here's the real gap. Three hundred and seventy-six thousand kilometres.",
+   "start": 2.813,
+   "end": 7.015
+  },
+  {
+   "id": "small",
+   "text": "Mercury. Venus. Mars. That's barely a dent.",
+   "start": 7.415,
+   "end": 9.929
+  },
+  {
+   "id": "jup",
+   "text": "Jupiter takes more than a third.",
+   "start": 10.329,
+   "end": 12.031
+  },
+  {
+   "id": "sat",
+   "text": "Saturn, another hundred and nine thousand.",
+   "start": 12.431,
+   "end": 14.671
+  },
+  {
+   "id": "left",
+   "text": "Uranus. Neptune. And...",
+   "start": 15.031,
+   "end": 16.586
+  },
+  {
+   "id": "fit",
+   "text": "They fit! With eleven thousand kilometres to spare.",
+   "start": 16.946,
+   "end": 19.767
+  },
+  {
+   "id": "but",
+   "text": "But once a month, the Moon swings closer.",
+   "start": 20.127,
+   "end": 22.168
+  },
+  {
+   "id": "loop",
+   "text": "And suddenly, they don't. So.",
+   "start": 22.588,
+   "end": 24.103
+  }
+ ]
+}

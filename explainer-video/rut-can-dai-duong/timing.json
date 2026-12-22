@@ -1,0 +1,59 @@
+{
+ "duration": 29.264,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Pull the plug on the ocean.",
+   "start": 0.15,
+   "end": 1.552
+  },
+  {
+   "id": "ask",
+   "text": "What comes up first?",
+   "start": 1.672,
+   "end": 2.777
+  },
+  {
+   "id": "bering",
+   "text": "Just fifty metres down, you could walk from Russia to Alaska.",
+   "start": 3.137,
+   "end": 6.599
+  },
+  {
+   "id": "ice",
+   "text": "That's happened before, in the last ice age.",
+   "start": 6.999,
+   "end": 9.43
+  },
+  {
+   "id": "ridge",
+   "text": "Two and a half thousand metres. A mountain chain rises, and it runs right around the planet.",
+   "start": 9.73,
+   "end": 15.125
+  },
+  {
+   "id": "join",
+   "text": "Three and a half thousand. You can walk to every continent.",
+   "start": 15.525,
+   "end": 18.587
+  },
+  {
+   "id": "gone",
+   "text": "Six thousand. The ocean is basically gone.",
+   "start": 18.987,
+   "end": 21.763
+  },
+  {
+   "id": "last",
+   "text": "The last puddle is in the Mariana Trench, almost eleven kilometres down.",
+   "start": 22.163,
+   "end": 26.496
+  },
+  {
+   "id": "loop",
+   "text": "Okay. Put the plug back, and fill it up.",
+   "start": 26.856,
+   "end": 28.904
+  }
+ ]
+}

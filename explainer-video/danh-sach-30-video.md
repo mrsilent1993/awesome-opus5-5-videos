@@ -21,11 +21,11 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 4 | 11 | ⭐ Toàn bộ nước trên Trái Đất gom thành một giọt (ĐÃ XONG) | Roll all of Earth's water into one ball. | Đường kính chỉ khoảng 1.385 km | Vũ trụ |
 | 4 | 12 | Nơi nước sôi ở nhiệt độ cơ thể (ĐÃ XONG) | How high before water boils at body temperature? | Khoảng 19 km | Bầu trời |
 | 5 | 13 | ⭐ Cả loài người trong một khối lập phương (ĐÃ XONG) | Pack every human into one cube. How big is it? | Cạnh chưa tới 1 km | Thu nhỏ |
-| 5 | 14 | Mỏ vàng sâu nhất | How deep do people go for gold? | Gần 4 km, đá nóng khoảng 60 °C | Lòng đất |
-| 5 | 15 | ⭐ Point Nemo | The nearest humans to this spot are in space. | Cách đất liền gần 2.700 km, trạm ISS chỉ cao khoảng 400 km | Biển sâu |
+| 5 | 14 | Mỏ vàng sâu nhất (ĐÃ XONG) | How deep do people go for gold? | Gần 4 km, đá nóng khoảng 60 °C | Lòng đất |
+| 5 | 15 | ⭐ Point Nemo (ĐÃ XONG) | The nearest humans to this spot are in space. | Cách đất liền gần 2.700 km, trạm ISS chỉ cao khoảng 400 km | Biển sâu |
 | 6 | 16 | Olympus Mons cạnh Everest | Put Everest next to the tallest volcano on Mars. | Cao khoảng 22 km | Vũ trụ |
 | 6 | 17 | ⭐ Dưới chân một thành phố | What is under your street? | Cống, cáp, ga tàu sâu hơn 100 m | Lòng đất |
-| 6 | 18 | Cốc xốp thả xuống biển sâu | Drop a foam cup 3 kilometres down. | Co nhỏ còn cỡ ly bé xíu | Biển sâu |
+| 6 | 18 | Cốc xốp thả xuống biển sâu | Drop a foam cup 5 kilometres down. | Co nhỏ còn cỡ ly bé xíu | Biển sâu |
 | 7 | 19 | ⭐ Rơi vào Sao Mộc | Jump into Jupiter. Where do you land? | Không có mặt đất để chạm | Vũ trụ |
 | 7 | 20 | Hang động sâu nhất | How deep can you climb down a cave? | Hơn 2.200 m | Lòng đất |
 | 7 | 21 | Toàn bộ vàng từng khai thác | Melt all the gold ever mined into one cube. | Cạnh chỉ khoảng 22 m | Thu nhỏ |

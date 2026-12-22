@@ -1,5 +1,5 @@
 {
- "duration": 26.478,
+ "duration": 26.337,
  "lines": [
   {
    "id": "hook",
@@ -21,33 +21,33 @@
   },
   {
    "id": "two",
-   "text": "At a thousand, a hundred times. The bubbles start to give up.",
+   "text": "At a thousand, a hundred times. The bubbles are giving out.",
    "start": 11.081,
-   "end": 14.484
+   "end": 14.343
   },
   {
    "id": "five",
    "text": "At five thousand, the cup is less than half as tall.",
-   "start": 14.884,
-   "end": 17.693
+   "start": 14.743,
+   "end": 17.552
   },
   {
    "id": "shape",
    "text": "But it isn't crushed flat. The water squeezes evenly, from every side.",
-   "start": 18.093,
-   "end": 21.928
+   "start": 17.952,
+   "end": 21.787
   },
   {
    "id": "back",
    "text": "And back on deck, it doesn't grow back.",
-   "start": 22.328,
-   "end": 24.293
+   "start": 22.187,
+   "end": 24.152
   },
   {
    "id": "loop",
    "text": "Scientists do this for fun.",
-   "start": 24.653,
-   "end": 26.128
+   "start": 24.512,
+   "end": 25.987
   }
  ]
 }

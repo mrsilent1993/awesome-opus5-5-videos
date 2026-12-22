@@ -1,0 +1,53 @@
+{
+ "duration": 26.798,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This is all the gold humans have ever mined.",
+   "start": 0.15,
+   "end": 2.644
+  },
+  {
+   "id": "all",
+   "text": "Every ring. Every coin. Every bar in every vault.",
+   "start": 2.984,
+   "end": 5.958
+  },
+  {
+   "id": "cube",
+   "text": "Melt it all together, and you get one cube.",
+   "start": 6.338,
+   "end": 8.878
+  },
+  {
+   "id": "size",
+   "text": "Twenty-two and a half metres. About seven floors.",
+   "start": 9.238,
+   "end": 12.292
+  },
+  {
+   "id": "mass",
+   "text": "But it weighs two hundred and twenty thousand tonnes. That's twenty-two Eiffel Towers.",
+   "start": 12.692,
+   "end": 17.289
+  },
+  {
+   "id": "jew",
+   "text": "Almost half of it is jewellery.",
+   "start": 17.709,
+   "end": 19.331
+  },
+  {
+   "id": "you",
+   "text": "Share it equally, and everyone alive gets about twenty-seven grams.",
+   "start": 19.711,
+   "end": 23.649
+  },
+  {
+   "id": "loop",
+   "text": "A few rings each. And that's all there is.",
+   "start": 24.049,
+   "end": 26.448
+  }
+ ]
+}

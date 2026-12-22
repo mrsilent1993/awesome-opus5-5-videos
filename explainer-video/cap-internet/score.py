@@ -1,0 +1,10 @@
+# A major, 136: the piano taps the message out in repeated notes, like a telegraph; the tune only appears once it reaches the globe. The anchor stops the tapping.
+import sys;sys.path.insert(0,"_chung");from soan import Score
+s=Score("Already arrived","A",136,[("hook",15),("dive",8),("deep",24),("glass",23),("fast",20),("many",12),("cut",23),("fix",19),("loop",10)])
+s.v("PNO","piano",1.0,["!mf! aa z a ee z e cc z c e3","!mf! a'2 e'2 a2 z2","!mp! AAzA AAzA FFzF FFzF DDzD EEzE","!mp! a'az a'az a'a f'fz f'fz f'f d'd e'e z2 e'","!f! ab c'd' e'2 c'2 f'e' d'c' b2 e'2 a4","!f! c''2 b'2 a'2 e'2 f'2 g'2","!mf! AAzA AAzA AAzA AAz z4 z4","!mp! F2 A2 c2 f2 G2 B2 d2 g2 a3","!mf! aa z a ee z e a2"],"melody")
+s.v("PZ","pizz",1.4,["!mf! A,2E2 A,2E2 F,2C2 E,3","!mf! D,2A,2 E,2z2","!mf! A,4 A,4 F,4 F,4 D,4 E,4","!mp! A,2E2A,2E2 F,2C2F,2C2 D,2A,2 E,3","!mf! A,2E2 C2E2 D,2A,2 E,2B,2 A,2E2","!mf! F,2C2 D,2A,2 E,2B,2",None,"!mf! F,2C2 F,2C2 E,2B,2 E,2B,2 E,3","!mf! A,2E2 A,2E2 A,2"])
+s.v("GLK","glock",.5,[None,"!mf! e''2 c''2 a'2 z2",None,"!mf! z a''z z a''z z2 z f''z z f''z z2 z d''z e''z3","!mp! e'''4 c'''4 d'''4 b''4 a''4","!mf! e'''2 e'''2 c'''2 c'''2 d'''2 b''2",None,"!mp! z16 !mf! a''3","!mf! e'''2 z2 a'''6"])
+s.v("STR","strings",.8,["!mp! [A,C,E,]8 [F,,A,,C,]4 [E,,G,,B,,]3","!mp! [D,,F,,A,,]4 [E,,G,,B,,]4","!mp! [A,,C,E,]8 [F,,A,,C,]8 [D,,F,,A,,]4 [E,,G,,B,,]4","!mp! [A,,C,E,]8 [F,,A,,C,]8 [D,F,A,]4 [E,G,B,]3","!mf! [A,C,E,]8 [D,F,A,]4 [E,G,B,]4 [A,C,E,]4","!mf! [F,A,C]4 [D,F,A,]4 [E,G,B,]4","!mp! !crescendo(! [A,,C,E,]8 [F,,A,,C,]7 !crescendo)! !p! [E,,G,,B,,]8","!mf! !crescendo(! [F,A,C]8 [E,G,B,]8 !crescendo)! [A,C,E,]3","!mp! [A,C,E,]10"])
+s.v("BAS","basses",1.1,["!mp! A,,,8 F,,4 E,,3",None,"!mp! A,,,8 F,,8 D,,4 E,,4",None,"!mf! A,,,8 D,,4 E,,4 A,,,4","!mf! F,,4 D,,4 E,,4","!f! A,,,8 F,,7 z8","!mf! F,,8 E,,8 A,,,3","!mp! A,,,10"])
+s.v("TK","drums kit=cinematic",.12,["!mp! C,,4z8z3",None,"!mp! z20 C,,4",None,"!mf! C,,4z4C,,4z4C,,4","!f! C,,4z4C,,2C,,2","z14 !f! C,,4z5","!mp! C,,4z4C,,4z4C,,3","!mp! C,,4z6"])
+s.save("cap-internet")

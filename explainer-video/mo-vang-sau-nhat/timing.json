@@ -1,0 +1,59 @@
+{
+ "duration": 27.974,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How far down would you go for gold?",
+   "start": 0.15,
+   "end": 2.083
+  },
+  {
+   "id": "burj",
+   "text": "Eight hundred metres. You've already passed a Burj Khalifa, upside down.",
+   "start": 2.383,
+   "end": 6.561
+  },
+  {
+   "id": "canyon",
+   "text": "Eighteen hundred. Deeper than the Grand Canyon.",
+   "start": 6.921,
+   "end": 9.536
+  },
+  {
+   "id": "deep",
+   "text": "And at nearly four kilometres, this is the deepest mine on Earth.",
+   "start": 9.896,
+   "end": 13.689
+  },
+  {
+   "id": "heat",
+   "text": "The rock down here is sixty-six degrees.",
+   "start": 14.089,
+   "end": 16.413
+  },
+  {
+   "id": "ice",
+   "text": "So every day, they send down six thousand tonnes of ice.",
+   "start": 16.773,
+   "end": 20.163
+  },
+  {
+   "id": "ride",
+   "text": "Just getting to work takes about an hour.",
+   "start": 20.563,
+   "end": 22.534
+  },
+  {
+   "id": "gold",
+   "text": "And one tonne of this rock? About ten grams of gold.",
+   "start": 22.894,
+   "end": 26.03
+  },
+  {
+   "id": "loop",
+   "text": "So, still going down?",
+   "start": 26.43,
+   "end": 27.674
+  }
+ ]
+}

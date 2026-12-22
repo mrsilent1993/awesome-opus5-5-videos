@@ -1,0 +1,53 @@
+{
+ "duration": 26.478,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Drop a foam cup five kilometres into the ocean.",
+   "start": 0.15,
+   "end": 2.97
+  },
+  {
+   "id": "air",
+   "text": "Foam is mostly air. Tiny trapped bubbles.",
+   "start": 3.31,
+   "end": 6.009
+  },
+  {
+   "id": "one",
+   "text": "At a hundred metres, the pressure is eleven times what you feel right now.",
+   "start": 6.389,
+   "end": 10.701
+  },
+  {
+   "id": "two",
+   "text": "At a thousand, a hundred times. The bubbles start to give up.",
+   "start": 11.081,
+   "end": 14.484
+  },
+  {
+   "id": "five",
+   "text": "At five thousand, the cup is less than half as tall.",
+   "start": 14.884,
+   "end": 17.693
+  },
+  {
+   "id": "shape",
+   "text": "But it isn't crushed flat. The water squeezes evenly, from every side.",
+   "start": 18.093,
+   "end": 21.928
+  },
+  {
+   "id": "back",
+   "text": "And back on deck, it doesn't grow back.",
+   "start": 22.328,
+   "end": 24.293
+  },
+  {
+   "id": "loop",
+   "text": "Scientists do this for fun.",
+   "start": 24.653,
+   "end": 26.128
+  }
+ ]
+}

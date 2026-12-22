@@ -1,0 +1,53 @@
+{
+ "duration": 22.706,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Roll all of Earth's water into one ball.",
+   "start": 0.15,
+   "end": 2.337
+  },
+  {
+   "id": "all",
+   "text": "Every ocean. Every glacier. Every cloud.",
+   "start": 2.637,
+   "end": 5.036
+  },
+  {
+   "id": "size",
+   "text": "That's it. Less than fourteen hundred kilometres wide.",
+   "start": 5.396,
+   "end": 8.376
+  },
+  {
+   "id": "salt",
+   "text": "And almost all of that is salt water, or ice.",
+   "start": 8.776,
+   "end": 11.335
+  },
+  {
+   "id": "fresh",
+   "text": "The liquid fresh water? Just this.",
+   "start": 11.695,
+   "end": 13.563
+  },
+  {
+   "id": "lakes",
+   "text": "And every river and lake on Earth? This tiny drop.",
+   "start": 13.963,
+   "end": 16.97
+  },
+  {
+   "id": "why",
+   "text": "So why does our planet look so blue?",
+   "start": 17.47,
+   "end": 19.44
+  },
+  {
+   "id": "loop",
+   "text": "Because all that water is spread incredibly thin.",
+   "start": 19.78,
+   "end": 22.356
+  }
+ ]
+}

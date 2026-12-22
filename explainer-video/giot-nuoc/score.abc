@@ -1,0 +1,86 @@
+X:1
+T:One drop
+M:4/4
+L:1/8
+Q:1/4=145
+K:Ab
+V:HRP inst=harp gain=1.4
+[M:13/8] !mark:hook! !mf! A,EA ceA Ecd ecAE |
+[M:13/8] !mark:all! !mf! D,A,D FAd AFd fdAF |
+[M:16/8] !mark:size! !f! A,,E,A, CEA cea c'aec AEC |
+[M:14/8] !mark:salt! !mp! F,CF Acf cAF CFAc z |
+[M:11/8] !mark:fresh! !mp! B,,F,B, DFB z5 |
+[M:17/8] !mark:lakes! !p! A,EA z14 |
+[M:11/8] !mark:why! !mp! D,A,D FAd fdAFD |
+[M:14/8] !mark:loop! !f! E,B,E GBe gbg eBGE z |
+[M:8/8] !mark:end! z8 |
+V:GLK inst=glock role=melody gain=0.6
+[M:13/8] z6 !mp! e'2 f'2 c'2 z |
+[M:13/8] !mp! e'3 z3 f'3 z4 |
+[M:16/8] !f! e'2 f'2 c''2 a'2 e'4 z4 |
+[M:14/8] z6 !mp! c'2 a2 f2 z2 |
+[M:11/8] !mp! e'2 f'2 c'2 a2 z3 |
+[M:17/8] !p! e'3 f'3 c'3 a4 z4 |
+[M:11/8] z11 |
+[M:14/8] !mf! e'2 f'2 c''3 a'3 z4 |
+[M:8/8] z8 |
+V:PNO inst=piano gain=0.8
+[M:13/8] !p! [A,,E,]13 |
+[M:13/8] !p! [D,,A,,]13 |
+[M:16/8] !mf! [A,,,A,,]16 |
+[M:14/8] !p! [F,,C,]14 |
+[M:11/8] !p! [B,,,F,,]11 |
+[M:17/8] z17 |
+[M:11/8] !p! [D,,A,,]11 |
+[M:14/8] !mf! [E,,,E,,]14 |
+[M:8/8] z8 |
+V:STR inst=strings gain=0.75
+[M:13/8] !pp! [CEA]13 |
+[M:13/8] !p! !crescendo(! [DFA]13 !crescendo)! |
+[M:16/8] !f! [CEA]8 [CEAc]8 |
+[M:14/8] !mp! [CFA]14 |
+[M:11/8] !p! [B,DF]11 |
+[M:17/8] !pp! [CE]17 |
+[M:11/8] !p! !crescendo(! [DFA]11 !crescendo)! |
+[M:14/8] !mf! [EGB]8 [DEGB]6 |
+[M:8/8] z8 |
+V:VLN inst=violins role=melody gain=0.7
+[M:13/8] z13 |
+[M:13/8] !p! !crescendo(! a7 d'6 !crescendo)! |
+[M:16/8] !f! [ee']8 [cc']8 |
+[M:14/8] !mp! c'8 a6 |
+[M:11/8] !p! f11 |
+[M:17/8] z17 |
+[M:11/8] !p! !crescendo(! f6 a5 !crescendo)! |
+[M:14/8] !mf! [gb]7 [eg]7 |
+[M:8/8] z8 |
+V:VLA inst=celli gain=0.8
+[M:13/8] !p! A,13 |
+[M:13/8] !p! D,6 F,7 |
+[M:16/8] !mf! E,8 A,8 |
+[M:14/8] !mp! F,14 |
+[M:11/8] !p! D,11 |
+[M:17/8] !p! E,4 F,4 C,4 A,,5 |
+[M:11/8] !mp! D,11 |
+[M:14/8] !mf! E,14 |
+[M:8/8] z8 |
+V:BAS inst=basses gain=0.8
+[M:13/8] !p! A,,13 |
+[M:13/8] !mp! D,,13 |
+[M:16/8] !f! A,,,16 |
+[M:14/8] !mp! F,,14 |
+[M:11/8] !p! B,,,11 |
+[M:17/8] z17 |
+[M:11/8] !mp! D,,11 |
+[M:14/8] !mf! E,,14 |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.2
+[M:13/8] z13 |
+[M:13/8] !p! D,3D,3D,3D,3 z |
+[M:16/8] !mf! A,,4A,4E,4A,4 |
+[M:14/8] !mp! F,3F,3F,3F,3 z2 |
+[M:11/8] !p! B,,3B,,3 z5 |
+[M:17/8] !p! z13 E,2 z2 |
+[M:11/8] !mp! D,3D,3 D,2D,2 z |
+[M:14/8] !mf! E,3E,3E,3 z5 |
+[M:8/8] z8 |

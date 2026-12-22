@@ -1,0 +1,59 @@
+{
+ "duration": 29.205,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How high do you have to go before your body heat can boil water?",
+   "start": 0.15,
+   "end": 3.584
+  },
+  {
+   "id": "sea",
+   "text": "At sea level, water boils at a hundred degrees.",
+   "start": 3.884,
+   "end": 6.613
+  },
+  {
+   "id": "everest",
+   "text": "At the height of Everest, about seventy.",
+   "start": 6.973,
+   "end": 9.02
+  },
+  {
+   "id": "conc",
+   "text": "Where Concorde used to fly, forty.",
+   "start": 9.38,
+   "end": 11.239
+  },
+  {
+   "id": "line",
+   "text": "And at nineteen kilometres, thirty-seven. That's your body temperature.",
+   "start": 11.639,
+   "end": 15.416
+  },
+  {
+   "id": "body",
+   "text": "The water on your tongue would start to boil. No heat needed.",
+   "start": 15.816,
+   "end": 19.145
+  },
+  {
+   "id": "blood",
+   "text": "Your blood wouldn't. Your vessels keep it under pressure.",
+   "start": 19.505,
+   "end": 22.338
+  },
+  {
+   "id": "name",
+   "text": "It's called the Armstrong limit. No, not that Armstrong.",
+   "start": 22.698,
+   "end": 25.78
+  },
+  {
+   "id": "loop",
+   "text": "Bring the glass back down, and the boiling just stops.",
+   "start": 26.14,
+   "end": 28.905
+  }
+ ]
+}

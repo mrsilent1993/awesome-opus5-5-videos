@@ -1,0 +1,59 @@
+{
+ "duration": 26.879,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This is the loneliest place on Earth.",
+   "start": 0.15,
+   "end": 1.989
+  },
+  {
+   "id": "land",
+   "text": "The nearest land is almost twenty-seven hundred kilometres away.",
+   "start": 2.329,
+   "end": 5.902
+  },
+  {
+   "id": "who",
+   "text": "So who's the closest human?",
+   "start": 6.302,
+   "end": 7.925
+  },
+  {
+   "id": "up",
+   "text": "Look up. The space station passes four hundred kilometres overhead.",
+   "start": 8.285,
+   "end": 12.054
+  },
+  {
+   "id": "down",
+   "text": "And look down. This is where spacecraft go to die.",
+   "start": 12.494,
+   "end": 15.281
+  },
+  {
+   "id": "mir",
+   "text": "More than two hundred and sixty of them, including Mir.",
+   "start": 15.681,
+   "end": 18.516
+  },
+  {
+   "id": "iss",
+   "text": "One day, the space station will join them.",
+   "start": 18.916,
+   "end": 21.073
+  },
+  {
+   "id": "name",
+   "text": "It's called Point Nemo. In Latin, nemo means no one.",
+   "start": 21.473,
+   "end": 24.921
+  },
+  {
+   "id": "loop",
+   "text": "And that's who you'll find here.",
+   "start": 25.261,
+   "end": 26.579
+  }
+ ]
+}

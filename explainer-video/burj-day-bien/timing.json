@@ -1,0 +1,59 @@
+{
+ "duration": 23.624,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How many Burj Khalifas would it take to reach the bottom of the ocean?",
+   "start": 0.15,
+   "end": 3.684
+  },
+  {
+   "id": "one",
+   "text": "One. The tallest building on Earth, fully underwater.",
+   "start": 3.984,
+   "end": 6.823
+  },
+  {
+   "id": "two",
+   "text": "Two. The sunlight is gone.",
+   "start": 7.183,
+   "end": 8.579
+  },
+  {
+   "id": "five",
+   "text": "Five. You're deeper than the Titanic.",
+   "start": 8.939,
+   "end": 10.845
+  },
+  {
+   "id": "eight",
+   "text": "Eight. This is the hadal zone, named after Hades.",
+   "start": 11.205,
+   "end": 14.124
+  },
+  {
+   "id": "eleven",
+   "text": "Eleven. That's taller than Mount Everest.",
+   "start": 14.484,
+   "end": 16.508
+  },
+  {
+   "id": "thirteen",
+   "text": "Thirteen! And you're still not there.",
+   "start": 16.908,
+   "end": 18.622
+  },
+  {
+   "id": "gap",
+   "text": "The gap that's left could fit the Great Pyramid.",
+   "start": 18.982,
+   "end": 21.337
+  },
+  {
+   "id": "loop",
+   "text": "And from up here, you'd never know.",
+   "start": 21.737,
+   "end": 23.374
+  }
+ ]
+}

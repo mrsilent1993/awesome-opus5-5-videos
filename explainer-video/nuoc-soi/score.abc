@@ -1,0 +1,83 @@
+X:1
+T:Thirty-seven degrees
+M:4/4
+L:1/8
+Q:1/4=148
+K:G
+V:PZ inst=pizz gain=1.5
+[M:19/8] !mark:hook! !mf! G,2 z D BD G,2 z D BD G,2 z D BD G, |
+[M:15/8] !mark:sea! !mf! G,2 [B,D]2 D,2 [B,D]2 G,2 [B,D]2 D,2 z |
+[M:12/8] !mark:everest! A,2 [CE]2 E,2 [CE]2 A,2 [CE]2 |
+[M:11/8] !mark:conc! B,2 [D^F]2 ^F,2 [D^F]2 B,2 z |
+[M:21/8] !mark:line! !f! C2 [EG]2 G,2 [EG]2 C2 [EG]2 G,2 [EG]2 C2 [EG]2 C |
+[M:18/8] !mark:body! !mp! E,2 B,2 E2 B,2 E,2 B,2 E2 B,2 E,2 |
+[M:16/8] !mark:blood! A,2 E2 C2 E2 A,2 E2 C2 E2 |
+[M:17/8] !mark:name! !mf! D,2 [A,C]2 A,,2 [A,C]2 D,2 [A,C]2 A,,2 [A,C]2 z |
+[M:15/8] !mark:loop! !f! G,2 z6 !p! D2 z2 !mf! D^FA |
+[M:8/8] !mark:end! z8 |
+V:MAR inst=marimba gain=0.9
+[M:19/8] !mp! z6 B2dB2d e2d BAG z |
+[M:15/8] !p! z4 gfg z4 dcd z |
+[M:12/8] !p! z4 aga z2 e2 z |
+[M:11/8] z4 b^ab z4 |
+[M:21/8] !mf! c'gec' gec'g ec'ge c'gec' gec'ge |
+[M:18/8] !p! z8 e^def z6 |
+[M:16/8] !p! z2 a2 z2 c'2 z2 a2 z2 e2 |
+[M:17/8] !mf! z4 ^fgf z4 c'bc' z3 |
+[M:15/8] !mp! z8 z7 |
+[M:8/8] z8 |
+V:SOL inst=violin role=melody gain=1.3
+[M:19/8] !mp! z6 z6 z7 |
+[M:15/8] z15 |
+[M:12/8] z12 |
+[M:11/8] z11 |
+[M:21/8] !mf! e'6 d'3 c'6 g6 |
+[M:18/8] !mp! b6 g4 e8 |
+[M:16/8] !p! c'8 a8 |
+[M:17/8] !mp! z5 !mf! ^f3 a3 c'3 b3 |
+[M:15/8] z15 |
+[M:8/8] z8 |
+V:HRP inst=harp gain=1.4
+[M:19/8] !mf! z12 GBdgbd' z |
+[M:15/8] !mp! z15 |
+[M:12/8] z12 |
+[M:11/8] z11 |
+[M:21/8] !f! CEGceg c'2 z13 |
+[M:18/8] !mp! E,B,EG z14 |
+[M:16/8] !mp! z8 A,CEA ce a2 |
+[M:17/8] z17 |
+[M:15/8] !f! g'd'bgdBGD z7 |
+[M:8/8] z8 |
+V:STR inst=strings gain=0.6
+[M:19/8] !p! [G,B,D]12 [G,B,D]7 |
+[M:15/8] !pp! [G,B,D]15 |
+[M:12/8] !p! [A,CE]12 |
+[M:11/8] [B,D^F]11 |
+[M:21/8] !mf! !crescendo(! [CEG]12 [CEGc]9 !crescendo)! |
+[M:18/8] !p! [E,G,B,]18 |
+[M:16/8] [A,CE]16 |
+[M:17/8] !mp! [D^FA]8 [CD^FA]9 |
+[M:15/8] !p! [G,B,D]4 z7 !crescendo(! [CD^F]4 !crescendo)! |
+[M:8/8] z8 |
+V:BAS inst=basses gain=0.8
+[M:19/8] !mp! G,,12 G,,7 |
+[M:15/8] z15 |
+[M:12/8] !p! A,,12 |
+[M:11/8] B,,11 |
+[M:21/8] !mf! C,12 C,9 |
+[M:18/8] !p! E,,18 |
+[M:16/8] A,,16 |
+[M:17/8] !mp! D,,17 |
+[M:15/8] !mf! G,,4 z7 D,,4 |
+[M:8/8] z8 |
+V:GLK inst=glock gain=0.5
+[M:19/8] z19 |
+[M:15/8] !mp! z13 d''2 |
+[M:12/8] z10 e''2 |
+[M:11/8] z9 ^f''2 |
+[M:21/8] !mf! z4 g''4 z13 |
+[M:18/8] z18 |
+[M:16/8] z16 |
+[M:17/8] z15 !mp! d''2 |
+[M:15/8] !mf! z3 d''2 z10 |
+[M:8/8] z8 |

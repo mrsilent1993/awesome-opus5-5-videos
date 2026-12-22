@@ -17,10 +17,10 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 3 | 7 | Mọi hành tinh nằm giữa Trái Đất và Mặt Trăng (ĐÃ XONG) | Can every planet fit between Earth and the Moon? | Vừa khi xếp cực chạm cực, dư 11.510 km; lúc Mặt Trăng ở gần thì không vừa | Vũ trụ |
 | 3 | 8 | Thành phố ngầm Derinkuyu (ĐÃ XONG) | A man broke his basement wall and found a city. | Khoảng 18 tầng, chứa tới 20.000 người | Lòng đất |
 | 3 | 9 | Rút cạn đại dương (ĐÃ XONG) | Pull the plug on the ocean. What shows up first? | Các lục địa nối liền nhau | Biển sâu |
-| 4 | 10 | Chồng Burj Khalifa xuống đáy biển | How many Burj Khalifas reach the ocean floor? | Khoảng 13 tòa | Biển sâu |
-| 4 | 11 | ⭐ Toàn bộ nước trên Trái Đất gom thành một giọt | Roll all of Earth's water into one ball. | Đường kính chỉ khoảng 1.385 km | Vũ trụ |
-| 4 | 12 | Nơi nước sôi ở nhiệt độ cơ thể | How high before water boils at body temperature? | Khoảng 19 km | Bầu trời |
-| 5 | 13 | ⭐ Cả loài người trong một khối lập phương | Pack every human into one cube. How big is it? | Cạnh chưa tới 1 km | Thu nhỏ |
+| 4 | 10 | Chồng Burj Khalifa xuống đáy biển (ĐÃ XONG) | How many Burj Khalifas reach the ocean floor? | Khoảng 13 tòa | Biển sâu |
+| 4 | 11 | ⭐ Toàn bộ nước trên Trái Đất gom thành một giọt (ĐÃ XONG) | Roll all of Earth's water into one ball. | Đường kính chỉ khoảng 1.385 km | Vũ trụ |
+| 4 | 12 | Nơi nước sôi ở nhiệt độ cơ thể (ĐÃ XONG) | How high before water boils at body temperature? | Khoảng 19 km | Bầu trời |
+| 5 | 13 | ⭐ Cả loài người trong một khối lập phương (ĐÃ XONG) | Pack every human into one cube. How big is it? | Cạnh chưa tới 1 km | Thu nhỏ |
 | 5 | 14 | Mỏ vàng sâu nhất | How deep do people go for gold? | Gần 4 km, đá nóng khoảng 60 °C | Lòng đất |
 | 5 | 15 | ⭐ Point Nemo | The nearest humans to this spot are in space. | Cách đất liền gần 2.700 km, trạm ISS chỉ cao khoảng 400 km | Biển sâu |
 | 6 | 16 | Olympus Mons cạnh Everest | Put Everest next to the tallest volcano on Mars. | Cao khoảng 22 km | Vũ trụ |

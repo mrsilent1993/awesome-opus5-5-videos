@@ -1,0 +1,77 @@
+{
+ "duration": 45.629,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Drop Mount Everest into the Mariana Trench.",
+   "start": 0.15,
+   "end": 2.647
+  },
+  {
+   "id": "ask",
+   "text": "How deep does its peak end up?",
+   "start": 2.767,
+   "end": 4.337
+  },
+  {
+   "id": "d40",
+   "text": "Forty metres. Most divers turn back here.",
+   "start": 4.717,
+   "end": 7.289
+  },
+  {
+   "id": "d200",
+   "text": "Two hundred. Almost all the sunlight is gone.",
+   "start": 7.589,
+   "end": 10.212
+  },
+  {
+   "id": "d1000",
+   "text": "One thousand. Total darkness. Still no mountain.",
+   "start": 10.512,
+   "end": 13.617
+  },
+  {
+   "id": "summit",
+   "text": "Just past two thousand... there it is. The summit. Two kilometres underwater.",
+   "start": 14.017,
+   "end": 18.896
+  },
+  {
+   "id": "slope",
+   "text": "Now follow the slope down.",
+   "start": 19.296,
+   "end": 20.804
+  },
+  {
+   "id": "d3800",
+   "text": "Thirty-eight hundred. As deep as the Titanic lies.",
+   "start": 21.054,
+   "end": 24.179
+  },
+  {
+   "id": "d6000",
+   "text": "Six thousand. The hadal zone. The water is barely above freezing.",
+   "start": 24.499,
+   "end": 28.795
+  },
+  {
+   "id": "d8336",
+   "text": "Eighty-three hundred. The deepest fish ever filmed. No fish has been found below this.",
+   "start": 29.115,
+   "end": 34.356
+  },
+  {
+   "id": "floor",
+   "text": "Ten thousand nine hundred. Challenger Deep, the foot of Everest. The water presses down a thousand times harder than the air.",
+   "start": 34.736,
+   "end": 42.281
+  },
+  {
+   "id": "loop",
+   "text": "Room enough to hide a mountain. So go ahead.",
+   "start": 42.731,
+   "end": 45.329
+  }
+ ]
+}

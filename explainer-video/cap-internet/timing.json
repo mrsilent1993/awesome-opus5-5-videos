@@ -1,0 +1,59 @@
+{
+ "duration": 33.934,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You text a friend across the ocean. Where does it go?",
+   "start": 0.15,
+   "end": 2.963
+  },
+  {
+   "id": "dive",
+   "text": "Not to space. It dives.",
+   "start": 3.303,
+   "end": 4.782
+  },
+  {
+   "id": "deep",
+   "text": "Kilometres down, across the sea floor, in a cable as thick as a garden hose.",
+   "start": 5.142,
+   "end": 10.007
+  },
+  {
+   "id": "glass",
+   "text": "Inside are glass threads, thinner than string. Your message is a flash of light.",
+   "start": 10.387,
+   "end": 14.988
+  },
+  {
+   "id": "fast",
+   "text": "New York to London takes about thirty milliseconds. A blink is slower.",
+   "start": 15.368,
+   "end": 19.488
+  },
+  {
+   "id": "many",
+   "text": "There are more than six hundred of these cables.",
+   "start": 19.888,
+   "end": 22.218
+  },
+  {
+   "id": "cut",
+   "text": "And one breaks almost every other day. Usually it's a fishing boat, or an anchor.",
+   "start": 22.598,
+   "end": 27.165
+  },
+  {
+   "id": "fix",
+   "text": "So a ship hooks it, pulls it up, and joins the glass back together.",
+   "start": 27.545,
+   "end": 31.243
+  },
+  {
+   "id": "loop",
+   "text": "And your text? It already arrived.",
+   "start": 31.643,
+   "end": 33.584
+  }
+ ]
+}

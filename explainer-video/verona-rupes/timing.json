@@ -1,0 +1,53 @@
+{
+ "duration": 27.079,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Step off the tallest cliff in the solar system.",
+   "start": 0.15,
+   "end": 2.625
+  },
+  {
+   "id": "mir",
+   "text": "It's on Miranda, a small moon of Uranus.",
+   "start": 2.965,
+   "end": 5.609
+  },
+  {
+   "id": "high",
+   "text": "The cliff is about twenty kilometres high. That's more than two Everests.",
+   "start": 5.969,
+   "end": 9.992
+  },
+  {
+   "id": "grav",
+   "text": "But gravity here is a hundred times weaker than on Earth.",
+   "start": 10.392,
+   "end": 13.689
+  },
+  {
+   "id": "ten",
+   "text": "After ten seconds, you've fallen four metres.",
+   "start": 14.069,
+   "end": 16.742
+  },
+  {
+   "id": "min",
+   "text": "It takes twelve minutes to reach the bottom.",
+   "start": 17.162,
+   "end": 19.284
+  },
+  {
+   "id": "fast",
+   "text": "And there's no air to slow you down. So you still hit the ground at two hundred kilometres an hour.",
+   "start": 19.684,
+   "end": 24.888
+  },
+  {
+   "id": "loop",
+   "text": "Maybe bring a big pillow.",
+   "start": 25.308,
+   "end": 26.729
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# A minor, 138: a Siberian-sounding fiddle tune on violins over plucked fifths; each tower is a downward run that ends on nothing.
+import sys;sys.path.insert(0,"_chung");from soan import Score
+s=Score("Deeper than a lake should be","Am",138,[("hook",8),("eif",11),("burj",11),("two",19),("name",18),("water",17),("mud",22),("rift",26),("loop",8)])
+s.v("VN","violins",.95,["!mf! e2 a2 c'b a2","!mf! e'd'c'b a2 e2 z3","!mf! g'f'e'd' c'b a2 z3","!mf! !crescendo(! E2A2 c2e2 A2c2 e2a2 !crescendo)! c'3","!f! e'3 d' c'2 b2 a4 b2 g4","!mf! f'2 e'2 d'2 c'2 b2 c'2 d'2 b3",None,"!mp! !crescendo(! A4 c4 B4 d4 c4 e4 !crescendo)! ^g2","!mf! a2 e2 c'b a2"],"melody")
+s.v("PZ","pizz",1.45,["!mf! A,2E2 A,2E2","!mf! A,2E2 F,2C2 E,3","!mf! C2G2 F,2C2 E,3","!mf! A,2E2 A,2E2 F,2C2 F,2C2 E,3","!mf! A,2E2 G,2D2 F,2C2 G,2D2 E,2","!mf! F,2C2 F,2C2 G,2D2 G,2D2 G,","!mf! E,2z2 D,2z2 C,2z2 B,,2z2 A,,2z2 G,,2","!mf! A,,2A,,2 A,,2A,,2 F,,2F,,2 F,,2F,,2 E,,2E,,2 E,,2E,,2 E,,2","!mf! A,2E2 A,2E2"])
+s.v("HRP","harp",.95,[None,"z6 !mf! ECA,E,A,,","z6 !mf! ECB,^G,E,","!mp! A,CEA cAEC F,A,CF AFCA, E,^G,B,","!mf! A,CEA G,B,DG F,A,CF G,B,DG E,2","!mp! F,A,CF AcAF G,B,DG BdBG D","!mp! E2B,2 D2A,2 C2G,2 B,2F,2 A,2E,2 G,2",None,"!mp! A,2E2 A2c2"])
+s.v("STR","strings",.75,["!mp! [A,,E,C]8","!mp! [A,,C,E,]4 [F,,A,,C,]4 [E,,^G,,B,,]3","!mp! [C,E,G,]4 [F,,A,,C,]4 [E,,^G,,B,,]3","!mp! [A,,C,E,]8 [F,,A,,C,]8 [E,,^G,,B,,]3","!mf! [A,,C,E,]4 [G,,B,,D,]4 [F,,A,,C,]4 [G,,B,,D,]4 [E,,^G,,B,,]2","!mp! [F,,A,,C,]8 [G,,B,,D,]9","!mf! [E,,G,,B,,]4 [D,,F,,A,,]4 [C,,E,,G,,]4 [B,,,D,,F,,]4 [A,,C,E,]6","!mf! !crescendo(! [A,,C,E,]8 [F,,A,,C,]8 [E,,^G,,B,,]8 !crescendo)! [E,,^G,,B,,]2","!mp! [A,,C,E,]8"])
+s.v("BAS","basses",1.05,["!mp! A,,,8",None,None,"!mp! A,,,8 F,,8 E,,3","!mf! A,,,4 G,,,4 F,,4 G,,,4 E,,2","!mp! F,,8 G,,,9","!f! E,,8 C,,8 A,,,6","!f! A,,,8 F,,8 E,,10","!mp! A,,,8"])
+s.v("TK","drums kit=cinematic",.13,["!mp! C,,4z4","z7 !f! C,,4","z7 !f! C,,4","!mf! z12 C,,2 z2 C,,3","!mf! C,,4z4C,,4z4C,,2",None,"!mf! z16 !f! C,,4z2","!mf! C,,4z4C,,4z4C,,2C,,2C,,2C,,2C,,2","!mp! C,,4z4"])
+s.save("ho-baikal")

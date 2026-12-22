@@ -33,7 +33,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 8 | 23 | Nguyên tử to bằng sân vận động (ĐÃ XONG) | Blow an atom up to the size of a stadium. | Hạt nhân chỉ cỡ viên bi | Thu nhỏ |
 | 8 | 24 | Hồ Baikal (ĐÃ XONG) | One lake holds a fifth of Earth's unfrozen fresh water. | Sâu hơn 1.600 m | Biển sâu |
 | 9 | 25 | ⭐ Vách đá cao nhất hệ Mặt Trời (ĐÃ XONG) | Fall off the tallest cliff in the solar system. | Rơi hơn 10 phút (Verona Rupes) | Vũ trụ |
-| 9 | 26 | Cáp Internet dưới đáy biển | This message crossed the ocean floor. | Cáp chỉ to cỡ vòi tưới cây | Biển sâu |
+| 9 | 26 | Cáp Internet dưới đáy biển (ĐÃ XONG) | This message crossed the ocean floor. | Cáp chỉ to cỡ vòi tưới cây | Biển sâu |
 | 9 | 27 | ⭐ ADN trong một tế bào | Unroll the DNA from one cell. | Dài khoảng 2 m | Thu nhỏ |
 | 10 | 28 | Nhảy từ rìa không gian | Jump from 39 kilometres up. How fast do you fall? | Nhanh hơn tiếng động | Bầu trời |
 | 10 | 29 | ⭐ Một thìa sao neutron | How heavy is one teaspoon of a neutron star? | Hàng tỷ tấn | Vũ trụ |

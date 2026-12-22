@@ -1,0 +1,53 @@
+{
+ "duration": 26.64,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How heavy is one teaspoon of a neutron star?",
+   "start": 0.15,
+   "end": 2.827
+  },
+  {
+   "id": "bil",
+   "text": "About a billion tonnes.",
+   "start": 3.167,
+   "end": 4.524
+  },
+  {
+   "id": "ev",
+   "text": "That's like fitting Mount Everest in a spoon.",
+   "start": 4.904,
+   "end": 6.973
+  },
+  {
+   "id": "die",
+   "text": "It starts when a giant star dies, and its core falls in on itself.",
+   "start": 7.373,
+   "end": 11.539
+  },
+  {
+   "id": "city",
+   "text": "More mass than the Sun, squeezed into a ball the size of a city.",
+   "start": 11.919,
+   "end": 15.677
+  },
+  {
+   "id": "atom",
+   "text": "Atoms are mostly empty space. Here, that space is gone.",
+   "start": 16.077,
+   "end": 19.694
+  },
+  {
+   "id": "boom",
+   "text": "But you could never keep a spoonful. Away from the star, it would explode.",
+   "start": 20.094,
+   "end": 24.033
+  },
+  {
+   "id": "loop",
+   "text": "So please, don't stir your tea with it.",
+   "start": 24.453,
+   "end": 26.29
+  }
+ ]
+}

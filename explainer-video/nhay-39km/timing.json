@@ -1,0 +1,53 @@
+{
+ "duration": 28.13,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Step out of a balloon, thirty-nine kilometres up.",
+   "start": 0.15,
+   "end": 2.777
+  },
+  {
+   "id": "quiet",
+   "text": "At first, you feel nothing. There's almost no air to feel.",
+   "start": 3.117,
+   "end": 6.242
+  },
+  {
+   "id": "thirty",
+   "text": "Thirty-four seconds in, you're falling faster than sound.",
+   "start": 6.622,
+   "end": 9.721
+  },
+  {
+   "id": "max",
+   "text": "Fifty seconds. Thirteen hundred and fifty kilometres an hour.",
+   "start": 10.121,
+   "end": 13.816
+  },
+  {
+   "id": "thick",
+   "text": "Then the air gets thicker. And it slows you down.",
+   "start": 14.215,
+   "end": 16.845
+  },
+  {
+   "id": "who",
+   "text": "Someone really did this. Felix Baumgartner, in twenty twelve.",
+   "start": 17.245,
+   "end": 21.005
+  },
+  {
+   "id": "chute",
+   "text": "He fell for four minutes and twenty seconds before opening his parachute.",
+   "start": 21.405,
+   "end": 25.278
+  },
+  {
+   "id": "loop",
+   "text": "And he landed on his feet. Your turn?",
+   "start": 25.678,
+   "end": 27.78
+  }
+ ]
+}

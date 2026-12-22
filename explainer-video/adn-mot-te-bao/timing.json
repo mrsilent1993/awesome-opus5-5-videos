@@ -1,0 +1,53 @@
+{
+ "duration": 27.042,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Pull the DNA out of one single cell.",
+   "start": 0.15,
+   "end": 2.337
+  },
+  {
+   "id": "cell",
+   "text": "The cell is too small to see.",
+   "start": 2.677,
+   "end": 4.217
+  },
+  {
+   "id": "two",
+   "text": "But its DNA is two metres long. Taller than you.",
+   "start": 4.577,
+   "end": 7.519
+  },
+  {
+   "id": "nuc",
+   "text": "And it all fits in here. Six thousandths of a millimetre.",
+   "start": 7.919,
+   "end": 11.129
+  },
+  {
+   "id": "ball",
+   "text": "That's like stuffing forty kilometres of thread into a tennis ball.",
+   "start": 11.509,
+   "end": 15.032
+  },
+  {
+   "id": "how",
+   "text": "The trick? It's wound on tiny spools. Millions of them.",
+   "start": 15.432,
+   "end": 18.802
+  },
+  {
+   "id": "sun",
+   "text": "Now unroll every cell in your body. It would reach the Sun and back. Many times.",
+   "start": 19.202,
+   "end": 24.254
+  },
+  {
+   "id": "loop",
+   "text": "And all of it is folded up inside you.",
+   "start": 24.674,
+   "end": 26.692
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "duration": 26.562,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Blow up one atom until it's as big as a stadium.",
+   "start": 0.15,
+   "end": 2.959
+  },
+  {
+   "id": "nuc",
+   "text": "Where's the nucleus? Down there. On the centre spot.",
+   "start": 3.299,
+   "end": 5.908
+  },
+  {
+   "id": "pep",
+   "text": "It's the size of a peppercorn.",
+   "start": 6.268,
+   "end": 7.912
+  },
+  {
+   "id": "mass",
+   "text": "And that's more than ninety-nine percent of the mass.",
+   "start": 8.272,
+   "end": 10.779
+  },
+  {
+   "id": "rest",
+   "text": "The rest of the stadium? One electron. Not a ball, more like a haze.",
+   "start": 11.159,
+   "end": 15.228
+  },
+  {
+   "id": "all",
+   "text": "Squeeze the empty space out of every human alive, and we'd all fit in a sugar cube.",
+   "start": 15.628,
+   "end": 20.527
+  },
+  {
+   "id": "why",
+   "text": "So why don't you fall through the floor? The hazes push back.",
+   "start": 20.947,
+   "end": 24.163
+  },
+  {
+   "id": "loop",
+   "text": "You've never really touched anything.",
+   "start": 24.543,
+   "end": 26.212
+  }
+ ]
+}

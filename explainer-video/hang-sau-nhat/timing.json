@@ -1,0 +1,53 @@
+{
+ "duration": 26.03,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How deep can a human climb down into the Earth?",
+   "start": 0.15,
+   "end": 2.602
+  },
+  {
+   "id": "ent",
+   "text": "It starts with a hole in a mountain in Georgia.",
+   "start": 2.942,
+   "end": 5.462
+  },
+  {
+   "id": "eif",
+   "text": "Three hundred metres down. That's an Eiffel Tower.",
+   "start": 5.822,
+   "end": 8.65
+  },
+  {
+   "id": "burj",
+   "text": "Eight hundred. A Burj Khalifa.",
+   "start": 9.03,
+   "end": 10.909
+  },
+  {
+   "id": "camp",
+   "text": "People sleep down here. Getting to the bottom takes days.",
+   "start": 11.289,
+   "end": 14.472
+  },
+  {
+   "id": "bot",
+   "text": "Two thousand two hundred metres. One of the two deepest caves on Earth.",
+   "start": 14.872,
+   "end": 19.034
+  },
+  {
+   "id": "flood",
+   "text": "And in twenty eighteen, it flooded. The team had to climb for their lives.",
+   "start": 19.434,
+   "end": 23.536
+  },
+  {
+   "id": "loop",
+   "text": "They made it out. Would you go in?",
+   "start": 23.956,
+   "end": 25.68
+  }
+ ]
+}

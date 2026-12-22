@@ -1,0 +1,53 @@
+{
+ "duration": 30.386,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This lake hasn't seen daylight in fifteen million years.",
+   "start": 0.15,
+   "end": 3.321
+  },
+  {
+   "id": "ant",
+   "text": "It's in Antarctica. But you can't see it from here.",
+   "start": 3.661,
+   "end": 6.265
+  },
+  {
+   "id": "ice",
+   "text": "Drill down. A Burj Khalifa of ice. Then another. Then two more.",
+   "start": 6.625,
+   "end": 10.593
+  },
+  {
+   "id": "lake",
+   "text": "Three thousand seven hundred metres down, there's liquid water.",
+   "start": 10.993,
+   "end": 14.541
+  },
+  {
+   "id": "size",
+   "text": "It's two hundred and fifty kilometres long.",
+   "start": 14.921,
+   "end": 17.197
+  },
+  {
+   "id": "why",
+   "text": "It's below zero, but it can't freeze. The ice on top presses too hard.",
+   "start": 17.577,
+   "end": 21.894
+  },
+  {
+   "id": "hole",
+   "text": "In twenty twelve, a drill finally touched it. The water shot up the hole, and froze.",
+   "start": 22.294,
+   "end": 27.171
+  },
+  {
+   "id": "loop",
+   "text": "What's living in there? Nobody knows for sure.",
+   "start": 27.571,
+   "end": 30.036
+  }
+ ]
+}

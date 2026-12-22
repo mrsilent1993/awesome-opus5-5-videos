@@ -1,5 +1,5 @@
 {
- "duration": 26.798,
+ "duration": 27.621,
  "lines": [
   {
    "id": "hook",
@@ -45,9 +45,9 @@
   },
   {
    "id": "loop",
-   "text": "A few rings each. And that's all there is.",
+   "text": "A few rings each. And that's everything we've ever dug up.",
    "start": 24.049,
-   "end": 26.448
+   "end": 27.271
   }
  ]
 }

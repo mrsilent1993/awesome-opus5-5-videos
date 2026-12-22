@@ -1,0 +1,59 @@
+{
+ "duration": 30.247,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How deep can a lake get?",
+   "start": 0.15,
+   "end": 1.386
+  },
+  {
+   "id": "eif",
+   "text": "Drop in the Eiffel Tower. Gone.",
+   "start": 1.726,
+   "end": 3.713
+  },
+  {
+   "id": "burj",
+   "text": "Drop in the Burj Khalifa. Gone.",
+   "start": 4.073,
+   "end": 6.085
+  },
+  {
+   "id": "two",
+   "text": "Stack a second one on top. Now the tip just breaks the surface.",
+   "start": 6.445,
+   "end": 10.116
+  },
+  {
+   "id": "name",
+   "text": "This is Lake Baikal, in Siberia. The deepest lake on Earth.",
+   "start": 10.516,
+   "end": 14.093
+  },
+  {
+   "id": "water",
+   "text": "It holds a fifth of all the unfrozen fresh water in the world.",
+   "start": 14.473,
+   "end": 17.744
+  },
+  {
+   "id": "mud",
+   "text": "And that's not even the bottom. Under it, there's seven more kilometres of mud.",
+   "start": 18.124,
+   "end": 22.426
+  },
+  {
+   "id": "rift",
+   "text": "Because the ground here is tearing apart. It's been doing it for twenty-five million years.",
+   "start": 22.846,
+   "end": 28.05
+  },
+  {
+   "id": "loop",
+   "text": "So the lake isn't finished yet.",
+   "start": 28.47,
+   "end": 29.897
+  }
+ ]
+}

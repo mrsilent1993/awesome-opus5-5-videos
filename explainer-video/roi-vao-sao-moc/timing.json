@@ -1,0 +1,47 @@
+{
+ "duration": 26.186,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Jump into Jupiter. Where do you land?",
+   "start": 0.15,
+   "end": 2.216
+  },
+  {
+   "id": "cloud",
+   "text": "First, clouds. They're made of ammonia ice.",
+   "start": 2.556,
+   "end": 5.152
+  },
+  {
+   "id": "probe",
+   "text": "In nineteen ninety-five, a probe fell in. It lasted about an hour.",
+   "start": 5.532,
+   "end": 9.487
+  },
+  {
+   "id": "heat",
+   "text": "By then it was a hundred and fifty degrees, and twenty-two times the pressure you feel now.",
+   "start": 9.867,
+   "end": 14.867
+  },
+  {
+   "id": "deep",
+   "text": "Keep falling. The gas gets thicker, until it's a liquid. There's no surface. It just changes.",
+   "start": 15.287,
+   "end": 20.735
+  },
+  {
+   "id": "metal",
+   "text": "Deeper still, hydrogen turns into metal.",
+   "start": 21.155,
+   "end": 23.717
+  },
+  {
+   "id": "loop",
+   "text": "So where do you land? You don't.",
+   "start": 24.117,
+   "end": 25.836
+  }
+ ]
+}

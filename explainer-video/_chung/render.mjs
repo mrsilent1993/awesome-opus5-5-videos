@@ -1,4 +1,4 @@
-// node render.mjs <film> stills 0,1.2,3 [scale]  |  node render.mjs <film> video <film>/out/silent.mp4 [workers] [fromFrame]
+// node render.mjs <film> stills 0,1.2,3 [scale]  |  node render.mjs <film> video <film>/out/silent.mp4 [workers] [fromFrame]   (TO=<frame> stops early, for patching a section)
 import http from "node:http";import fs from "node:fs";import path from "node:path";import{spawn,execFileSync}from"node:child_process";import{createRequire}from"node:module";
 const EX=process.env.EXPLAINER_ROOT||"/home/user/doorlessai/explainer-video",require=createRequire(EX+"/package.json"),{chromium}=require("playwright-core");
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),".."),FILM=process.argv[2],HERE=path.join(ROOT,FILM),MT={".html":"text/html",".js":"text/javascript",".json":"application/json",".jpg":"image/jpeg"};
@@ -8,7 +8,7 @@ const open=async()=>{const b=await chromium.launch({executablePath:process.env.C
  p.on("console",m=>{if((m.type()==="error"||m.type()==="warning")&&!/GL Driver|favicon|404/.test(m.text()))console.log("[page]",m.text().slice(0,900))});p.on("pageerror",e=>{console.log("[err]",e.stack);process.exit(1)});await p.goto(URL_);await p.waitForFunction(()=>window.READY===true,null,{timeout:120000});return{b,p}};
 const[mode,arg,wk,from]=process.argv.slice(3);const out=HERE+"/out";fs.mkdirSync(out,{recursive:true});const T0=Date.now();
 if(mode==="stills"){const L=arg.split(",").map(Number),q=[...L];await Promise.all([...Array(Math.min(3,L.length))].map(async()=>{const{b,p}=await open();while(q.length){const t=q.shift(),s=Date.now();await p.evaluate(x=>window.seekTo(x),t);await p.screenshot({path:`${out}/s_${t.toFixed(2).padStart(5,"0")}.jpg`,type:"jpeg",quality:88});console.log(t,Date.now()-s,"ms")}await b.close()}))}
-else{const N=Number(wk||3),fps=30,probe=JSON.parse(fs.readFileSync(HERE+"/timing.json")).duration,total=Math.round(probe*fps),F0=Number(from||0),parts=[];
+else{const N=Number(wk||3),fps=30,probe=JSON.parse(fs.readFileSync(HERE+"/timing.json")).duration,total=Number(process.env.TO||Math.round(probe*fps)),F0=Number(from||0),parts=[];
  await Promise.all([...Array(N)].map(async(_,k)=>{const{b,p}=await open(),a=F0+Math.floor((total-F0)*k/N),z=F0+Math.floor((total-F0)*(k+1)/N),f=`${out}/part${from?"b":""}${k}.mp4`;parts[k]=f;
   const ff=spawn("ffmpeg",["-y","-loglevel","error","-f","image2pipe","-vcodec","mjpeg","-framerate",String(fps),"-i","-","-c:v","libx264","-preset","medium","-crf","17","-pix_fmt","yuv420p","-threads","2",f],{stdio:["pipe","inherit","inherit"]});
   for(let i=a;i<z;i++){await p.evaluate(x=>window.seekTo(x),i/fps);const j=await p.screenshot({type:"jpeg",quality:94});if(!ff.stdin.write(j))await new Promise(r=>ff.stdin.once("drain",r));if((i-a)%100===0)console.log(`w${k} ${i-a}/${z-a} ${((Date.now()-T0)/1000).toFixed(0)}s`)}

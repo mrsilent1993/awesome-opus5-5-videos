@@ -35,8 +35,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 9 | 25 | ⭐ Vách đá cao nhất hệ Mặt Trời (ĐÃ XONG) | Fall off the tallest cliff in the solar system. | Rơi hơn 10 phút (Verona Rupes) | Vũ trụ |
 | 9 | 26 | Cáp Internet dưới đáy biển (ĐÃ XONG) | This message crossed the ocean floor. | Cáp chỉ to cỡ vòi tưới cây | Biển sâu |
 | 9 | 27 | ⭐ ADN trong một tế bào (ĐÃ XONG) | Unroll the DNA from one cell. | Dài khoảng 2 m | Thu nhỏ |
-| 10 | 28 | Nhảy từ rìa không gian | Jump from 39 kilometres up. How fast do you fall? | Nhanh hơn tiếng động | Bầu trời |
-| 10 | 29 | ⭐ Một thìa sao neutron | How heavy is one teaspoon of a neutron star? | Hàng tỷ tấn | Vũ trụ |
+| 10 | 28 | Nhảy từ rìa không gian (ĐÃ XONG) | Jump from 39 kilometres up. How fast do you fall? | Nhanh hơn tiếng động | Bầu trời |
+| 10 | 29 | ⭐ Một thìa sao neutron (ĐÃ XONG) | How heavy is one teaspoon of a neutron star? | Hàng tỷ tấn | Vũ trụ |
 | 10 | 30 | Thang máy lên vũ trụ | How long must a cable be to reach orbit? | Khoảng 36.000 km | Bầu trời |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

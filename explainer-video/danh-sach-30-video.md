@@ -30,8 +30,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 7 | 20 | Hang động sâu nhất (ĐÃ XONG) | How deep can you climb down a cave? | Hơn 2.200 m | Lòng đất |
 | 7 | 21 | Toàn bộ vàng từng khai thác (ĐÃ XONG) | Melt all the gold ever mined into one cube. | Cạnh chỉ khoảng 22 m | Thu nhỏ |
 | 8 | 22 | ⭐ Hồ nước dưới băng Nam Cực (ĐÃ XONG) | There is a lake under four kilometres of ice. | Hồ Vostok, bị cô lập hàng triệu năm | Lòng đất |
-| 8 | 23 | Nguyên tử to bằng sân vận động | Blow an atom up to the size of a stadium. | Hạt nhân chỉ cỡ viên bi | Thu nhỏ |
-| 8 | 24 | Hồ Baikal | One lake holds a fifth of Earth's unfrozen fresh water. | Sâu hơn 1.600 m | Biển sâu |
+| 8 | 23 | Nguyên tử to bằng sân vận động (ĐÃ XONG) | Blow an atom up to the size of a stadium. | Hạt nhân chỉ cỡ viên bi | Thu nhỏ |
+| 8 | 24 | Hồ Baikal (ĐÃ XONG) | One lake holds a fifth of Earth's unfrozen fresh water. | Sâu hơn 1.600 m | Biển sâu |
 | 9 | 25 | ⭐ Vách đá cao nhất hệ Mặt Trời | Fall off the tallest cliff in the solar system. | Rơi hơn 10 phút (Verona Rupes) | Vũ trụ |
 | 9 | 26 | Cáp Internet dưới đáy biển | This message crossed the ocean floor. | Cáp chỉ to cỡ vòi tưới cây | Biển sâu |
 | 9 | 27 | ⭐ ADN trong một tế bào | Unroll the DNA from one cell. | Dài khoảng 2 m | Thu nhỏ |

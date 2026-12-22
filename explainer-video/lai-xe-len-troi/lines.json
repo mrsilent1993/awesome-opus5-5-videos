@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook","Point your car straight up, and drive.",0.12],
+["ask","How long until you reach space?",0.40],
+["speed","Hold it at a hundred kilometres an hour.",0.34],
+["everest","Five and a half minutes. You're higher than Mount Everest.",0.34],
+["jet","Seven minutes. You're up with the airliners.",0.36],
+["felix","Twenty-three minutes. Felix Baumgartner jumped from about here.",0.36],
+["space","One hour. That's it. You're in space.",0.42],
+["iss","Four hours, and you pass the space station.",0.36],
+["why","But to stay up there, you'd have to go sideways, at twenty-eight thousand kilometres an hour.",0.36],
+["loop","Your car can't do that. So, back down you go.",0.25]]}

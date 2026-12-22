@@ -1,0 +1,65 @@
+{
+ "duration": 35.84,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Which animal dives the deepest?",
+   "start": 0.15,
+   "end": 1.899
+  },
+  {
+   "id": "ask",
+   "text": "It's probably not the one you're thinking of.",
+   "start": 2.019,
+   "end": 4.088
+  },
+  {
+   "id": "human",
+   "text": "The scuba record is three hundred and thirty-two metres. Coming back up took almost fifteen hours.",
+   "start": 4.488,
+   "end": 10.302
+  },
+  {
+   "id": "penguin",
+   "text": "An emperor penguin beats that. Five hundred and sixty-four.",
+   "start": 10.642,
+   "end": 14.106
+  },
+  {
+   "id": "turtle",
+   "text": "Leatherback turtle. More than thirteen hundred.",
+   "start": 14.446,
+   "end": 16.95
+  },
+  {
+   "id": "sperm",
+   "text": "Sperm whale? Around two thousand. Still not the winner.",
+   "start": 17.31,
+   "end": 20.164
+  },
+  {
+   "id": "seal",
+   "text": "An elephant seal has gone deeper than that.",
+   "start": 20.524,
+   "end": 22.738
+  },
+  {
+   "id": "cuvier",
+   "text": "But this is the champion. Cuvier's beaked whale. Two thousand, nine hundred and ninety-two metres.",
+   "start": 23.158,
+   "end": 28.981
+  },
+  {
+   "id": "why",
+   "text": "The pressure is three hundred times higher. So its lungs just fold flat.",
+   "start": 29.341,
+   "end": 33.408
+  },
+  {
+   "id": "loop",
+   "text": "And it does all of that on one breath.",
+   "start": 33.748,
+   "end": 35.59
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "duration": 30.114,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Point your car straight up, and drive.",
+   "start": 0.15,
+   "end": 1.847
+  },
+  {
+   "id": "ask",
+   "text": "How long until you reach space?",
+   "start": 1.967,
+   "end": 3.621
+  },
+  {
+   "id": "speed",
+   "text": "Hold it at a hundred kilometres an hour.",
+   "start": 4.021,
+   "end": 6.282
+  },
+  {
+   "id": "everest",
+   "text": "Five and a half minutes. You're higher than Mount Everest.",
+   "start": 6.622,
+   "end": 9.689
+  },
+  {
+   "id": "jet",
+   "text": "Seven minutes. You're up with the airliners.",
+   "start": 10.029,
+   "end": 12.337
+  },
+  {
+   "id": "felix",
+   "text": "Twenty-three minutes. Felix Baumgartner jumped from about here.",
+   "start": 12.697,
+   "end": 16.168
+  },
+  {
+   "id": "space",
+   "text": "One hour. That's it. You're in space.",
+   "start": 16.528,
+   "end": 18.566
+  },
+  {
+   "id": "iss",
+   "text": "Four hours, and you pass the space station.",
+   "start": 18.986,
+   "end": 21.239
+  },
+  {
+   "id": "why",
+   "text": "But to stay up there, you'd have to go sideways, at twenty-eight thousand kilometres an hour.",
+   "start": 21.599,
+   "end": 26.876
+  },
+  {
+   "id": "loop",
+   "text": "Your car can't do that. So, back down you go.",
+   "start": 27.236,
+   "end": 29.864
+  }
+ ]
+}

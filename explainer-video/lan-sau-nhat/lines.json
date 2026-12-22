@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook","Which animal dives the deepest?",0.12],
+["ask","It's probably not the one you're thinking of.",0.40],
+["human","The scuba record is three hundred and thirty-two metres. Coming back up took almost fifteen hours.",0.34],
+["penguin","An emperor penguin beats that. Five hundred and sixty-four.",0.34],
+["turtle","Leatherback turtle. More than thirteen hundred.",0.36],
+["sperm","Sperm whale? Around two thousand. Still not the winner.",0.36],
+["seal","An elephant seal has gone deeper than that.",0.42],
+["cuvier","But this is the champion. Cuvier's beaked whale. Two thousand, nine hundred and ninety-two metres.",0.36],
+["why","The pressure is three hundred times higher. So its lungs just fold flat.",0.34],
+["loop","And it does all of that on one breath.",0.25]]}

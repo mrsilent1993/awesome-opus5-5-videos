@@ -11,9 +11,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 1 | 1 | Everest trong rãnh Mariana (ĐÃ XONG) | Drop Mount Everest into the Mariana Trench. | Đỉnh núi vẫn chìm 2.086 m | Biển sâu |
 | 1 | 2 | Hố khoan Kola (ĐÃ XONG) | The deepest hole on Earth is as wide as a dinner plate. | Sâu hơn 12 km, hơn cả rãnh Mariana | Lòng đất |
 | 1 | 3 | Gấp giấy tới Mặt Trăng (ĐÃ XONG) | Fold a sheet of paper 42 times. Where does it end? | Dày hơn khoảng cách tới Mặt Trăng | Vũ trụ |
-| 2 | 4 | ⭐ Rơi xuyên Trái Đất | Jump into a hole through the Earth. When do you come out? | Khoảng 38–42 phút | Lòng đất |
-| 2 | 5 | Loài vật nào lặn sâu nhất | Which animal dives the deepest? | Cá voi mõm khoằm, gần 3.000 m | Biển sâu |
-| 2 | 6 | ⭐ Lái xe thẳng lên vũ trụ | Drive your car straight up. How long to reach space? | Khoảng 1 giờ | Bầu trời |
+| 2 | 4 | Rơi xuyên Trái Đất (ĐÃ XONG) | Jump into a hole through the Earth. When do you come out? | Khoảng 38–42 phút | Lòng đất |
+| 2 | 5 | Loài vật nào lặn sâu nhất (ĐÃ XONG) | Which animal dives the deepest? | Cá voi mõm khoằm, gần 3.000 m | Biển sâu |
+| 2 | 6 | Lái xe thẳng lên vũ trụ (ĐÃ XONG) | Drive your car straight up. How long to reach space? | Khoảng 1 giờ | Bầu trời |
 | 3 | 7 | ⭐ Mọi hành tinh nằm giữa Trái Đất và Mặt Trăng | Can every planet fit between Earth and the Moon? | Vừa khít ở khoảng cách trung bình | Vũ trụ |
 | 3 | 8 | Thành phố ngầm Derinkuyu | A man broke his basement wall and found a city. | Khoảng 18 tầng, chứa tới 20.000 người | Lòng đất |
 | 3 | 9 | ⭐ Rút cạn đại dương | Pull the plug on the ocean. What shows up first? | Các lục địa nối liền nhau | Biển sâu |

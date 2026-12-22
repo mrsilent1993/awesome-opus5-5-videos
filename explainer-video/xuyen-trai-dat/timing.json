@@ -1,0 +1,65 @@
+{
+ "duration": 31.246,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Jump into a hole that goes straight through the Earth.",
+   "start": 0.15,
+   "end": 2.571
+  },
+  {
+   "id": "ask",
+   "text": "When do you come out the other side?",
+   "start": 2.691,
+   "end": 4.301
+  },
+  {
+   "id": "crust",
+   "text": "Eighty-five seconds, and you're through the crust.",
+   "start": 4.751,
+   "end": 7.044
+  },
+  {
+   "id": "mantle",
+   "text": "Seven and a half minutes. You're a thousand kilometres down.",
+   "start": 7.384,
+   "end": 10.629
+  },
+  {
+   "id": "core",
+   "text": "Thirteen minutes. You reach the core. It's liquid iron.",
+   "start": 10.969,
+   "end": 13.831
+  },
+  {
+   "id": "centre",
+   "text": "Nineteen minutes. The centre. It's about as hot as the surface of the Sun.",
+   "start": 14.191,
+   "end": 18.353
+  },
+  {
+   "id": "speed",
+   "text": "This is your top speed. Almost ten kilometres every second.",
+   "start": 18.653,
+   "end": 22.199
+  },
+  {
+   "id": "slow",
+   "text": "From here, gravity pulls you back.",
+   "start": 22.539,
+   "end": 24.363
+  },
+  {
+   "id": "out",
+   "text": "Thirty-eight minutes. You float out the other side, and stop.",
+   "start": 24.763,
+   "end": 27.904
+  },
+  {
+   "id": "loop",
+   "text": "Better grab something. Or you'll fall right back in.",
+   "start": 28.264,
+   "end": 30.996
+  }
+ ]
+}

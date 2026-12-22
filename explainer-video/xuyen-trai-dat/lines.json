@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook","Jump into a hole that goes straight through the Earth.",0.12],
+["ask","When do you come out the other side?",0.45],
+["crust","Eighty-five seconds, and you're through the crust.",0.34],
+["mantle","Seven and a half minutes. You're a thousand kilometres down.",0.34],
+["core","Thirteen minutes. You reach the core. It's liquid iron.",0.36],
+["centre","Nineteen minutes. The centre. It's about as hot as the surface of the Sun.",0.30],
+["speed","This is your top speed. Almost ten kilometres every second.",0.34],
+["slow","From here, gravity pulls you back.",0.40],
+["out","Thirty-eight minutes. You float out the other side, and stop.",0.36],
+["loop","Better grab something. Or you'll fall right back in.",0.25]]}

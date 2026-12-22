@@ -1,0 +1,51 @@
+% Derinkuyu: D hijaz (D Eb F# G A Bb C). Motif A-B-A-^F, first on harp, sung by strings when the city opens, alone on violin at the end.
+% hit = hammer on the wall, stairs = first level, slam = stone door shut, city = pull back, end = the next loop's hammer
+X:1
+T:Derinkuyu
+M:4/4
+L:1/8
+Q:1/4=102
+K:Dm
+V:PNO inst=piano gain=0.8
+!mark:hit! !f! [D,,D,A,]4 z4 | !mp! z4 [G,,G,]2 [A,,A,]2 |
+!mark:stairs! !p! [D,A,]4 z4 | [G,,G,D]4 z4 | [_E,,_E,B,]4 z4 |
+!mark:slam! !ff! [D,,D,]6 z2 | !p! z2 f2 d2 B2 | [G,,D,G,]4 z4 | [M:2/4] !mf! [A,,A,]4 |
+[M:4/4] !mark:city! !f! D,A,D^F AFDA, | G,DGB !mp! [G,D]4 | !p! [D,A,]4 z4 | !mark:end! z8 |
+V:HRP inst=harp gain=1.5
+!mp! z4 A2 B2 | A2 ^F2 z4 |
+z2 D^F A2 z2 | z2 GB d2 BG | z2 _EG B2 z2 |
+z8 | !mf! b/f/d/B/ f/d/B/F/ d/B/F/D/ B,2 | z2 GB dBGD | [M:2/4] z4 |
+[M:4/4] !f! D/^F/A/d/ ^f/a/d'/a/ ^f2 z2 | z4 !p! B2 G2 | z8 | z8 |
+V:VLN inst=violins role=melody gain=0.8
+z8 | z8 | z8 | z8 | !p! !crescendo(! g4 _e2 ^c2 !crescendo)! |
+z8 | !p! f8 | g8 | [M:2/4] !crescendo(! a4 !crescendo)! |
+[M:4/4] !f! [Aa]3 [Bb] [Aa]2 [^F^f]2 | [Gg]3 [Aa] !p! g4 | z8 | z8 |
+V:SOL inst=violin role=melody gain=1.3
+z8 | z8 | z4 !mp! A2 B2 | A2 G2 z4 | z8 |
+z8 | z8 | z8 | [M:2/4] z4 |
+[M:4/4] z8 | z8 | !mp! A2 B A ^F2 _E2 | z8 |
+V:STR inst=strings gain=0.7
+!mp! [A,D]8 | !p! [G,B,D]4 [G,_E]4 |
+[A,D^F]8 | [G,B,D]8 | !crescendo(! [G,B,_E]4 [A,^C_E]4 !crescendo)! |
+!p! [D,A,D]8 | [B,DF]8 | !crescendo(! [B,DG]8 | [M:2/4] [A,^CE]4 !crescendo)! |
+[M:4/4] !f! [A,D^FA]8 | !mf! [B,DG]4 !p! [B,D]4 | [A,D]4 [G,^C]4 | z8 |
+V:PZ inst=pizz gain=1.5
+z8 | !mp! d2 c2 B2 A2 |
+D,2 A,2 D,2 A,2 | G,2 D2 G,2 D2 | _E,2 B,2 _E,B, _E,B, |
+z8 | z8 | G,2 D2 G,D G,D | [M:2/4] A,A, A,A, |
+[M:4/4] z8 | z8 | z8 | z8 |
+V:SPC inst=stacc gain=0.7
+z8 | z8 | z8 | z8 | z4 !mp! !crescendo(! _E,/_E,/_E,/_E,/ _E,/_E,/_E,/_E,/ !crescendo)! |
+z8 | z8 | !mp! !crescendo(! G,,/G,,/B,,/G,,/ D,/G,,/B,,/G,,/ G,,/G,,/B,,/G,,/ D,/G,,/B,,/G,,/ | [M:2/4] A,,/A,,/^C,/A,,/ E,/A,,/^C,/A,,/ !crescendo)! |
+[M:4/4] !f! D,/D,/^F,/D,/ A,/D,/^F,/D,/ D,/D,/^F,/D,/ A,/D,/^F,/D,/ | G,/G,/B,/G,/ D/G,/B,/G,/ z4 | z8 | z8 |
+V:BAS inst=basses gain=0.9
+!f! D,,8 | !p! G,,4 A,,4 | D,,8 | G,,8 | !crescendo(! _E,,8 !crescendo)! |
+!f! D,,8 | !p! B,,,8 | !crescendo(! G,,8 | [M:2/4] A,,4 !crescendo)! |
+[M:4/4] !f! D,,8 | G,,4 !p! G,,4 | D,,4 A,,4 | z8 |
+V:HRN inst=horn gain=0.6
+z8 | z8 | z8 | z8 | z8 | z8 | z8 | z8 | [M:2/4] z4 |
+[M:4/4] !mf! [D,A,]4 [^F,A,]4 | [G,D]4 z4 | z8 | z8 |
+V:TK inst=drums kit=cinematic gain=0.16
+!f! C,,4 z4 | z8 | !p! C,,2 z2 C,,2 z2 | C,,2 z2 C,,2 z2 | C,,2 z C,, !crescendo(! C,,C,,C,,C,, !crescendo)! |
+!f! C,,4 z4 | z8 | !p! !crescendo(! C,,2 z2 C,,2 C,,2 | [M:2/4] C,,C,, C,,C,, !crescendo)! |
+[M:4/4] !f! C,,3 C,, C,,2 z2 | !mf! C,,2 z2 z4 | z8 | z8 |

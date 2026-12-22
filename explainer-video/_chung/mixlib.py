@@ -23,6 +23,11 @@ class Mix:
     def pulse(s,rate,g=.105):
         ph=np.cumsum(s.env(rate))/SR;sec=(ph%1)/np.gradient(ph,1/SR);s.mus+=g*(np.sin(2*np.pi*(46*sec+3*(1-np.exp(-sec*28))))*np.exp(-sec*7.5))[:,None]
     def noise(s,f,envl,o=2,seed=4):s.mus+=s.lp(np.random.default_rng(seed).standard_normal((s.N,2)),f,o)*s.env(envl)[:,None]
+    def score(s,marks,level=.075):  # <film>/score.abc on recorded instruments (nhac.mjs); marks: {mark name: seconds}
+        o=s.d+"/out/music.f32";print(subprocess.run(["node",os.path.dirname(os.path.abspath(__file__))+"/nhac.mjs",s.d+"/score.abc",o,str(s.N/SR),json.dumps(marks)],check=True,capture_output=True,text=True).stdout.strip())
+        x=np.fromfile(o,"<f4").reshape(-1,2).astype(float)[:s.N]
+        k=np.fft.rfftfreq(s.N,1/SR);e=np.sqrt(np.maximum(np.fft.irfft(np.fft.rfft(np.mean(x**2,1))*np.exp(-(k*2.2)**2),s.N),1e-9));e=np.maximum(e,e.max()*.02);x=x*(e**-.5)[:,None]  # halve the dynamic range (circular, so the loop stays seamless): quiet bars must survive a phone speaker
+        x*=level/np.sqrt(np.mean(x**2));x.astype('<f4').tofile(o);s.mus+=x
     def cue(s,tm,i,gain=0.,rate=1.):
         x,sr=sf.read(KIT+s.S[i]["file"],always_2d=True);x=np.repeat(x,2,1) if x.shape[1]==1 else x[:,:2]
         if rate!=1:x=resample_poly(x,1000,int(1000*rate))

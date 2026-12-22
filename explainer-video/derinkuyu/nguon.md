@@ -11,3 +11,6 @@
 | Bỏ hoang từ 1923 rồi bị lãng quên | [Wikipedia](https://en.wikipedia.org/wiki/Derinkuyu_underground_city) |
 
 Minh hoạ, không phải bản đồ khảo sát (có ghi trên màn hình): vị trí từng phòng, việc bếp hay trường nằm ở tầng nào, nhà thờ ở tầng cuối, trang phục, ngôi nhà phía trên.
+
+## Nhạc
+Bản "nhac-that": tự soạn (`score.abc`), chơi bằng huashu-motion. Mô tả video phải ghi: "Piano: Salamander Grand Piano by Alexander Holm (CC BY 3.0)". Dàn dây, harp, kèn: Versilian VSCO 2 CE (CC0).

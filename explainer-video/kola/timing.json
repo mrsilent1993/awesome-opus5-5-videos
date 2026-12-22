@@ -1,0 +1,71 @@
+{
+ "duration": 38.54,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This rusty lid covers the deepest hole on Earth.",
+   "start": 0.15,
+   "end": 2.808
+  },
+  {
+   "id": "plate",
+   "text": "It's only as wide as a dinner plate.",
+   "start": 2.928,
+   "end": 4.703
+  },
+  {
+   "id": "ask",
+   "text": "So how far down does it go?",
+   "start": 4.823,
+   "end": 6.414
+  },
+  {
+   "id": "d828",
+   "text": "Eight hundred metres. As deep as the Burj Khalifa is tall.",
+   "start": 6.814,
+   "end": 10.413
+  },
+  {
+   "id": "d4000",
+   "text": "About four kilometres. The deepest mine stops here.",
+   "start": 10.733,
+   "end": 13.858
+  },
+  {
+   "id": "d6700",
+   "text": "Past six kilometres. Microscopic fossils, two billion years old.",
+   "start": 14.178,
+   "end": 18.487
+  },
+  {
+   "id": "d8849",
+   "text": "Nearly nine. That's Mount Everest, upside down.",
+   "start": 18.827,
+   "end": 21.699
+  },
+  {
+   "id": "d10935",
+   "text": "Eleven. Deeper than the Mariana Trench.",
+   "start": 22.019,
+   "end": 24.173
+  },
+  {
+   "id": "d12262",
+   "text": "Twelve thousand, two hundred and sixty-two metres. It's a hundred and eighty degrees, and the rock acts like plastic. The drill can't go any further.",
+   "start": 24.533,
+   "end": 33.204
+  },
+  {
+   "id": "crust",
+   "text": "And that's only a third of the way through the crust.",
+   "start": 33.604,
+   "end": 35.87
+  },
+  {
+   "id": "loop",
+   "text": "All that work, and what's left on top?",
+   "start": 36.22,
+   "end": 38.29
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook","This rusty lid covers the deepest hole on Earth.",0.12],
+["plate","It's only as wide as a dinner plate.",0.12],
+["ask","So how far down does it go?",0.40],
+["d828","Eight hundred metres. As deep as the Burj Khalifa is tall.",0.32],
+["d4000","About four kilometres. The deepest mine stops here.",0.32],
+["d6700","Past six kilometres. Microscopic fossils, two billion years old.",0.34],
+["d8849","Nearly nine. That's Mount Everest, upside down.",0.32],
+["d10935","Eleven. Deeper than the Mariana Trench.",0.36],
+["d12262","Twelve thousand, two hundred and sixty-two metres. It's a hundred and eighty degrees, and the rock acts like plastic. The drill can't go any further.",0.40],
+["crust","And that's only a third of the way through the crust.",0.35],
+["loop","All that work, and what's left on top?",0.25]]}

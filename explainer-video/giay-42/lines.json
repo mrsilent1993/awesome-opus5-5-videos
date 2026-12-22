@@ -1,0 +1,13 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook","Fold a sheet of paper in half, forty-two times.",0.12],
+["ask","How far does it reach?",0.40],
+["f7","Seven folds. That's a hundred and twenty-eight layers. Most paper gives up here.",0.34],
+["f10","Ten folds. As tall as a coffee mug.",0.32],
+["f12","Twelve is the real record. So from here, we imagine.",0.36],
+["f23","Twenty-three folds. Taller than the Burj Khalifa.",0.34],
+["f27","Twenty-seven. Higher than Mount Everest.",0.34],
+["f30","Thirty folds. You're in space.",0.38],
+["f41","Forty-one. Just past halfway to the Moon. One fold left.",0.45],
+["f42","Forty-two. You shoot straight past the Moon.",0.45],
+["why","Because every fold doubles everything before it.",0.35],
+["loop","Don't believe it? Go on.",0.25]]}

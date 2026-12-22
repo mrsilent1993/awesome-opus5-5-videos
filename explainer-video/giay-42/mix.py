@@ -1,0 +1,15 @@
+import sys,os;H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H+"/../_chung")
+from mixlib import Mix
+m=Mix(H);A,B,D,c=m.A,m.B,m.D,m.cue;F=[(.18,.55),(.82,.50),(1.42,.45),(1.98,.42),(2.50,.42),(3.40,.50),(A("f7")-.05,.60)];P=A("f42")+.55;L=A("loop")+.05
+m.pads([([48,55,60,64],0),([45,52,60,64],A("ask")),([41,53,57,60],A("f7")),([48,55,60,67],A("f10")),([43,55,59,62],A("f12")),([45,57,60,64],A("f23")),([41,53,60,65],A("f27")),([48,55,64,67],A("f30")),([40,52,59,64],A("f41")),([41,53,60,69],P),([43,55,59,67],A("why")),([48,55,60,64],L+.8)],[(0,.75),(A("f12"),.7),(A("f23"),1),(A("f30"),.8),(A("f41"),.45),(P-.1,.35),(P+.3,1),(D,.75)])
+m.pulse([(0,1.7),(A("f12"),1.7),(A("f23"),1.9),(A("f41"),1.2),(P,2.0),(D,1.7)])
+m.noise(650,[(0,.004),(A("f12"),.01),(A("f23")+.7,.05),(A("f27")+.7,.07),(A("f30")+.7,.004),(L+.7,.004),(L+1.0,.06),(D,.004)],seed=9)
+m.noise(95,[(0,0),(A("f27"),.1),(A("f30"),.45),(A("f41"),.8),(L,.5),(D,0)],3)
+for i,(a,d) in enumerate(F):c(a+.10,"foley-paper-slide",7,1+i*.05);c(a+d*.86,"foley-paper-touch",7,1+i*.03);c(a+d*.88,"data-tick",-2)
+c(A("f7")+1.1,"pop-small-in",-1);c(A("f10")+.35,"transform-grow",-2);c(A("f10")+.9,"foley-wood-touch",3);c(A("f12")+.4,"transform-grow",-2,1.1);c(A("f12")+.65,"notification-success-ding-ding",-7)
+c(B("f12")-.1,"riser-1s-soft",0)
+for k,d in(("f23",.75),("f27",.65),("f30",.75),("f41",.65)):c(A(k)+d*.45,"whoosh-medium-medium",-1);c(A(k)+d,"data-number-land",0);c(A(k)+d+.02,"impact-heavy-soft",-1)
+c(A("f12")+2.3,"data-countup-short",-3);c(A("f30")+.9,"bass-sub-drop-medium",0);c(A("f42")-.05,"riser-1s-strong",-2)
+c(P,"whoosh-slow-hard",1);c(P+.04,"cinematic-drum-big",0);c(P+.06,"bass-808-medium",-3);c(B("f42")+.1,"whoosh-slow-soft",0)
+c(A("why")+.2,"data-bar-grow",-1);c(A("why")+1.5,"data-number-land",0);c(L+.7,"whoosh-slow-hard",1,1.1);c(D-.25,"foley-paper-touch",8);c(D-.24,"impact-light-soft",1)
+m.finish()

@@ -1,0 +1,77 @@
+{
+ "duration": 34.901,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Fold a sheet of paper in half, forty-two times.",
+   "start": 0.15,
+   "end": 2.926
+  },
+  {
+   "id": "ask",
+   "text": "How far does it reach?",
+   "start": 3.046,
+   "end": 4.296
+  },
+  {
+   "id": "f7",
+   "text": "Seven folds. That's a hundred and twenty-eight layers. Most paper gives up here.",
+   "start": 4.696,
+   "end": 9.539
+  },
+  {
+   "id": "f10",
+   "text": "Ten folds. As tall as a coffee mug.",
+   "start": 9.879,
+   "end": 12.133
+  },
+  {
+   "id": "f12",
+   "text": "Twelve is the real record. So from here, we imagine.",
+   "start": 12.453,
+   "end": 15.604
+  },
+  {
+   "id": "f23",
+   "text": "Twenty-three folds. Taller than the Burj Khalifa.",
+   "start": 15.964,
+   "end": 18.778
+  },
+  {
+   "id": "f27",
+   "text": "Twenty-seven. Higher than Mount Everest.",
+   "start": 19.118,
+   "end": 21.374
+  },
+  {
+   "id": "f30",
+   "text": "Thirty folds. You're in space.",
+   "start": 21.714,
+   "end": 23.404
+  },
+  {
+   "id": "f41",
+   "text": "Forty-one. Just past halfway to the Moon. One fold left.",
+   "start": 23.784,
+   "end": 27.238
+  },
+  {
+   "id": "f42",
+   "text": "Forty-two. You shoot straight past the Moon.",
+   "start": 27.688,
+   "end": 29.926
+  },
+  {
+   "id": "why",
+   "text": "Because every fold doubles everything before it.",
+   "start": 30.376,
+   "end": 32.969
+  },
+  {
+   "id": "loop",
+   "text": "Don't believe it? Go on.",
+   "start": 33.319,
+   "end": 34.651
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('mat-troi-giam-can',"The Sun's diet",'Eb',118,{'hook': ('move', [1, 4]), 'sec': ('big', [6, 4, 1, 5]), 'light': ('big', [4, 5]), 'face': ('warm', [6, 3, 4, 1]), 'life': ('move', [2, 5, 6]), 'drift': ('quiet', [4, 1, 5]), 'loop': ('move', [4, 1])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(2, 2), (1, 1), (1, 2), (2, 4), (1, 3), (1, 1)]})

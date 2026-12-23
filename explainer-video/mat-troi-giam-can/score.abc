@@ -1,0 +1,87 @@
+X:1
+T:The Sun's diet
+M:4/4
+L:1/8
+Q:1/4=118
+K:Eb
+V:LD inst=violins role=melody gain=0.95
+[M:7/8] !mark:hook! !mf! b2gb e'2c'  |
+[M:22/8] !mark:sec! !f! g'2e'g' e'2c'e' b2gb f'2d'f' g'2e'g' e'2  |
+[M:7/8] !mark:light! !f! e'2c'e' f'2d'  |
+[M:14/8] !mark:face! !mf! g'2e'g' d'2bd' e'2c'e' b2  |
+[M:21/8] !mark:life! !mf! c'2ac'a'2f'a f'2d'f'd''2b'd' g'2e'g'e''  |
+[M:20/8] !mark:drift! !mp! e'2c'e'c''2a'c' b2gbg'2e'g f'2d'f'  |
+[M:8/8] !mark:loop! !mf! e'2c'e' b2gb  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=marimba gain=0.75
+[M:7/8] !mf! EGBG Ace  |
+[M:22/8] !f! cege Acec EGBG Bdfd cege Ac  |
+[M:7/8] !f! Acec Bdf  |
+[M:14/8] !mf! cege GBdB Acec EG  |
+[M:21/8] !mf! FAcAfcAc Bdfdbfdf cegec'  |
+[M:20/8] z20 |
+[M:8/8] !mf! Acec EGBG  |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:7/8] !mf! E,2B,2 A,2z  |
+[M:22/8] z22 |
+[M:7/8] z7 |
+[M:14/8] z14 |
+[M:21/8] !mf! F,2C2F,2C2 B,2F2B,2F2 C2G2z  |
+[M:20/8] z20 |
+[M:8/8] !mf! A,2E2 E,2B,2  |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:7/8] !mf! [E,G,B,]4 [A,CE]3  |
+[M:22/8] !f! [CEG]4 [A,CE]4 [E,G,B,]4 [B,DF]4 [CEG]4 [A,CE]2  |
+[M:7/8] !f! [A,CE]4 [B,DF]3  |
+[M:14/8] !mf! [CEG]4 [G,B,D]4 [A,CE]4 [E,G,B,]2  |
+[M:21/8] !mf! [F,A,C]8 [B,DF]8 [CEG]5  |
+[M:20/8] !mp! [A,CE]8 [E,G,B,]8 [B,DF]4  |
+[M:8/8] !mf! [A,CE]4 [E,G,B,]4  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:7/8] z7 |
+[M:22/8] z22 |
+[M:7/8] z7 |
+[M:14/8] z14 |
+[M:21/8] z21 |
+[M:20/8] z20 |
+[M:8/8] z8 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:7/8] z7 |
+[M:22/8] !f! C4 A,4 E,4 B,4 C4 A,2  |
+[M:7/8] !f! A,4 B,3  |
+[M:14/8] !mf! C4 G,4 A,4 E,2  |
+[M:21/8] z21 |
+[M:20/8] z20 |
+[M:8/8] z8 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:7/8] z7 |
+[M:22/8] z22 |
+[M:7/8] z7 |
+[M:14/8] !mf! g'' z c''' z d'' z g'' z e'' z a'' z b' z  |
+[M:21/8] z21 |
+[M:20/8] !mp! e'' z a'' z c''' z a'' z b' z e'' z g'' z e'' z f'' z b'' z  |
+[M:8/8] z8 |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:7/8] !mf! E,,4 A,,3  |
+[M:22/8] !f! C,4 A,,4 E,,4 B,,4 C,4 A,,2  |
+[M:7/8] !f! A,,4 B,,3  |
+[M:14/8] !mf! C,4 G,,4 A,,4 E,,2  |
+[M:21/8] !mf! F,,8 B,,8 C,5  |
+[M:20/8] !mp! A,,8 E,,8 B,,4  |
+[M:8/8] !mf! A,,4 E,,4  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:7/8] !mf! C,,4 C,,3  |
+[M:22/8] !f! C,,4 C,,4 C,,4 C,,4 C,,4 C,,2  |
+[M:7/8] !f! C,,4 C,,3  |
+[M:14/8] z14 |
+[M:21/8] !mf! C,,8 C,,8 C,,5  |
+[M:20/8] z20 |
+[M:8/8] !mf! C,,4 C,,4  |
+[M:8/8] z8 |

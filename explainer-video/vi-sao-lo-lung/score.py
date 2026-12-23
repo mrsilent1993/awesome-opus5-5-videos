@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('vi-sao-lo-lung','Always falling','D',116,{'hook': ('quiet', [1, 4]), 'grav': ('move', [6, 4, 5]), 'lad': ('move', [2, 5]), 'fall': ('warm', [4, 1, 5]), 'side': ('big', [6, 4, 1, 5]), 'sun': ('warm', [4, 5, 6]), 'loop': ('quiet', [4, 1])},**{'lead': 'flute', 'ost': 'glock', 'motif': [(3, 0), (1, 2), (2, 4), (2, 3), (1, 2), (3, 0)]})

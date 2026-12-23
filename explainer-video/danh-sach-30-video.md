@@ -48,10 +48,10 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 13 | 38 | Ngồi yên vẫn bay (ĐÃ XONG) | Sit perfectly still. How fast are you moving? | Khoảng 800.000 km/h quanh thiên hà | Vũ trụ |
 | 13 | 39 | Trái Đất thành hố đen (ĐÃ XONG) | How small must you crush the Earth to make a black hole? | Bằng viên bi | Vũ trụ |
 | 14 | 40 | Trái Đất ngừng quay (ĐÃ XONG) | What if the Earth stopped spinning, right now? | Mọi thứ bay ngang 1.670 km/h | Vũ trụ, mặt đất |
-| 14 | 41 | Tháp gạch đồ chơi | How tall can a toy brick tower get? | 3,5 km thì viên dưới cùng bẹp | Bầu trời |
+| 14 | 41 | Tháp gạch đồ chơi (ĐÃ XONG) | How tall can a toy brick tower get? | 3,5 km thì viên dưới cùng bẹp | Bầu trời |
 | 14 | 42 | Ánh sáng trong một giây (ĐÃ XONG) | How far does light get in one second? | 7,5 vòng Trái Đất | Vũ trụ |
 | 15 | 43 | Nhảy cao trên các hành tinh (ĐÃ XONG) | Jump. How high do you get? | Trên sao chổi: bay luôn không xuống | Vũ trụ |
-| 15 | 44 | Sét | Lightning is only as wide as your thumb. | Nóng gấp 5 lần mặt Mặt Trời | Bầu trời |
+| 15 | 44 | Sét (ĐÃ XONG) | Lightning is only as wide as your thumb. | Nóng gấp 5 lần mặt Mặt Trời | Bầu trời |
 | 15 | 45 | Krakatoa | The loudest sound in recorded history. | Nghe được cách 4.800 km | Biển, đất liền |
 | 16 | 46 | Cát và sao | Which is more: sand or stars? | Khoảng 10 ngôi sao cho mỗi hạt cát | Bãi biển, vũ trụ |
 | 16 | 47 | Đi bộ lên Mặt Trăng | What if you walked to the Moon? | 8,8 năm không nghỉ | Vũ trụ |

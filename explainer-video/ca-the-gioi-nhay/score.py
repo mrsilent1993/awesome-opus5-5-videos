@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('ca-the-gioi-nhay','Everybody jump','F',132,{'hook': ('move', [1, 4]), 'fit': ('big', [6, 4, 1, 5]), 'jump': ('dark', [2, 5]), 'move': ('quiet', [4, 1, 5]), 'why': ('move', [6, 3, 4]), 'land': ('big', [4, 5]), 'loop': ('move', [4, 1])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(1, 0), (1, 2), (1, 2), (1, 4), (1, 3), (1, 2), (2, 1)]})

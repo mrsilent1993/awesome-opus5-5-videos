@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('dan-dai-bac','Around the world','Gm',126,{'hook': ('move', [1, 6]), 'slow': ('move', [4, 1, 5]), 'mid': ('move', [6, 4]), 'orb': ('big', [6, 3, 4, 1, 5]), 'back': ('move', [1, 2]), 'sat': ('warm', [6, 4, 1, 5]), 'loop': ('move', [5, 1])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(1, 0), (1, 2), (1, 4), (1, 3), (2, 2), (2, 1)]})

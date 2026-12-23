@@ -110,6 +110,7 @@ def slab(pts,h,axis="z"):
     """closed outline (x,y) pushed out by h; axis y: outline is (x,z)"""
     bm=bmesh.new();f=(lambda x,y,q:(x,y,q)) if axis=="z" else (lambda x,y,q:(x,q,y));a=[bm.verts.new(f(x,y,-h/2)) for x,y in pts];b=[bm.verts.new(f(x,y,h/2)) for x,y in pts];n=len(pts);bm.faces.new(a);bm.faces.new(b)
     for i in range(n):j=(i+1)%n;bm.faces.new((a[i],a[j],b[j],b[i]))
+    if n>12:bmesh.ops.triangulate(bm,faces=[f for f in bm.faces if len(f.verts)>4])
     return _m(bm)
 def lathe(prof,seg=96,a0=0,a1=TAU,closed=True):
     """turn a closed (r,z) outline round z; a part turn gives a cutaway with solid cut faces"""
@@ -143,6 +144,14 @@ def wire(pts,r,m,par=None,closed=False,res=6,smooth=False):
 def helix(r,h,turns,n=24):return [(r*cos(TAU*i/n),r*sin(TAU*i/n),h*i/(turns*n)) for i in range(int(turns*n)+1)]
 def text(s,size,m,par=None,loc=None,rot=None,h=.02,bold=True):
     cu=bpy.data.curves.new("t","FONT");cu.body=s;cu.size=size;cu.extrude=h;cu.align_x="CENTER";cu.align_y="CENTER";cu.bevel_depth=h*.15;cu.offset=size*.012 if bold else 0;cu.materials.append(M[m] if isinstance(m,str) else m);return put(bpy.data.objects.new("text",cu),par,loc,rot)
+def plate(loops,h,m,par=None,bev=.015,rot=(pi/2,0,0)):
+    """flat part from outlines (x,z), later loops are holes; clean faces and a real bevel"""
+    cu=bpy.data.curves.new("plate","CURVE");cu.dimensions="2D";cu.fill_mode="BOTH";cu.extrude=h/2-bev;cu.bevel_depth=bev;cu.bevel_resolution=1;cu.offset=-bev
+    for L in loops:
+        sp=cu.splines.new("POLY");sp.points.add(len(L)-1);sp.points.foreach_set("co",[q for x,y in L for q in(x,y,0,1)]);sp.use_cyclic_u=True;sp.use_smooth=False
+    cu.materials.append(M[m] if isinstance(m,str) else m);return put(bpy.data.objects.new("plate",cu),par,None,rot)
+def sunlight(rot,k,c=(1,1,1),ang=.05):
+    L=bpy.data.lights.new("s","SUN");L.energy=k;L.color=c;L.angle=ang;return put(bpy.data.objects.new("s",L),None,None,rot)
 def grid(nx,ny,sx,sy,fz,m):
     bm=bmesh.new();V=[[bm.verts.new((x:=(i/nx-.5)*sx,y:=(j/ny-.5)*sy,fz(x,y))) for i in range(nx+1)] for j in range(ny+1)]
     for j in range(ny):
@@ -178,7 +187,7 @@ def render():
     v=sc.view_settings;v.view_transform="AgX";v.look="AgX - Medium High Contrast";v.exposure=EXPO;sc.frame_start,sc.frame_end=0,NF
     r.engine="CYCLES";c=sc.cycles;c.samples=SPP;c.use_adaptive_sampling=True;c.adaptive_threshold=.02;c.use_denoising=True;c.denoiser="OPENIMAGEDENOISE";c.max_bounces=10;c.transmission_bounces=8;c.transparent_max_bounces=12;c.glossy_bounces=5;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=6
     info={"blender":bpy.app.version_string,"device":DEV}
-    if DEV=="CPU":r.threads_mode="FIXED";r.threads=2
+    if DEV=="CPU":n=int(os.environ.get("THREADS","2"));r.threads_mode="FIXED" if n else "AUTO";r.threads=n or 1
     else:
         p=bpy.context.preferences.addons["cycles"].preferences;p.compute_device_type=DEV;p.get_devices();on=[]
         for d in p.devices:

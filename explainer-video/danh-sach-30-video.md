@@ -61,7 +61,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 17 | 51 | Núi cao nhất không phải Everest (ĐÃ XONG) | Everest is not the tallest mountain on Earth. | Mauna Kea hơn 10.000 m tính từ đáy biển | Biển, mặt đất |
 | 18 | 52 | Vành đai Sao Thổ mỏng cỡ nào (ĐÃ XONG) | Saturn's rings look huge. | Dày khoảng 10 m | Vũ trụ |
 | 18 | 53 | Vì sao phi hành gia lơ lửng (ĐÃ XONG) | Why do astronauts float? | Trọng lực vẫn còn 90% | Vũ trụ |
-| 18 | 54 | Đồng xu rơi từ nhà chọc trời | Drop a penny off a skyscraper. | Không chết ai, chỉ khoảng 40 km/h | Thành phố |
+| 18 | 54 | Đồng xu rơi từ nhà chọc trời (ĐÃ XONG) | Drop a penny off a skyscraper. | Không chết ai, chỉ khoảng 40 km/h | Thành phố |
 | 19 | 55 | Mặt Trời giảm cân | The Sun is losing weight. | Hơn 4 triệu tấn mỗi giây | Vũ trụ |
 | 19 | 56 | Đạn đại bác bay vòng quanh Trái Đất | Fire a cannonball fast enough. | 28.000 km/h thì thành vệ tinh | Vũ trụ |
 | 19 | 57 | Cả thế giới cùng nhảy | What if everyone jumped at once? | Trái Đất gần như không nhúc nhích | So sánh |

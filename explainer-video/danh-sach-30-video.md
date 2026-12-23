@@ -77,8 +77,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 22 | 67 | Bạch tuộc (ĐÃ XONG) | Three hearts, and blue blood. | Phần lớn tế bào não nằm ở tay | Biển |
 | 23 | 68 | Cây cao nhất (ĐÃ XONG) | The tallest tree started as a seed this small. | 116 m, cao hơn tượng Nữ thần Tự do | Mặt đất |
 | 23 | 69 | Mặt Trời tắt (ĐÃ XONG) | What if the Sun went out, right now? | 8 phút đầu không ai biết | Vũ trụ |
-| 23 | 70 | Lạnh nhất là bao nhiêu | How cold can it get? | Tinh vân Boomerang: hơn đáy 1 độ | Vũ trụ |
-| 24 | 71 | Trong một cái chớp mắt | Blink. You just missed a lot. | Ánh sáng bay 2 vòng Trái Đất | So sánh |
+| 23 | 70 | Lạnh nhất là bao nhiêu (ĐÃ XONG) | How cold can it get? | Tinh vân Boomerang: hơn đáy 1 độ | Vũ trụ |
+| 24 | 71 | Trong một cái chớp mắt (ĐÃ XONG) | Blink. You just missed a lot. | Ánh sáng bay 2 vòng Trái Đất | So sánh |
 | 24 | 72 | Sóng cao nhất | This wave reached higher than the Empire State. | 524 m, vịnh Lituya 1958 | Biển |
 | 24 | 73 | Một thìa mật ong | The life's work of twelve bees. | Một hũ: bay 2 vòng Trái Đất | Mặt đất |
 | 25 | 74 | Dấu chân trên Mặt Trăng | How long will this footprint last? | Vài chục nghìn năm, không phải triệu | Vũ trụ |

@@ -52,7 +52,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 14 | 42 | Ánh sáng trong một giây (ĐÃ XONG) | How far does light get in one second? | 7,5 vòng Trái Đất | Vũ trụ |
 | 15 | 43 | Nhảy cao trên các hành tinh (ĐÃ XONG) | Jump. How high do you get? | Trên sao chổi: bay luôn không xuống | Vũ trụ |
 | 15 | 44 | Sét (ĐÃ XONG) | Lightning is only as wide as your thumb. | Nóng gấp 5 lần mặt Mặt Trời | Bầu trời |
-| 15 | 45 | Krakatoa | The loudest sound in recorded history. | Nghe được cách 4.800 km | Biển, đất liền |
+| 15 | 45 | Krakatoa (ĐÃ XONG) | The loudest sound in recorded history. | Nghe được cách 4.800 km | Biển, đất liền |
 | 16 | 46 | Cát và sao | Which is more: sand or stars? | Khoảng 10 ngôi sao cho mỗi hạt cát | Bãi biển, vũ trụ |
 | 16 | 47 | Đi bộ lên Mặt Trăng | What if you walked to the Moon? | 8,8 năm không nghỉ | Vũ trụ |
 | 16 | 48 | Lịch sử Trái Đất trong 24 giờ | Squeeze Earth's whole history into one day. | Loài người: 6 giây cuối | So sánh thời gian |

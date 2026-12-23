@@ -2,7 +2,7 @@
 import subprocess,os,time,glob,tarfile,json
 S=os.environ["S"];U=os.environ["KUSER"];P=S+"/jobs.json"
 J=json.load(open(P)) if os.path.exists(P) else dict(live=[["dong-co","gpu-dong-co",1],["bong-den","gpu-bong-den",1]],gq=["o-cung","o-khoa"],cq=[["dong-ho",i] for i in range(5)]+[["o-khoa",i] for i in range(5)],got={})
-G=dict(spp=48,pct=75);C=dict(spp=40,pct=67,step=5)
+G=dict(spp=96,pct=100);C=dict(spp=40,pct=67,step=5)
 def sh(c):
     r=subprocess.run(c,shell=True,capture_output=True,text=True);return r.stdout+r.stderr
 def say(*a):print(time.strftime("%H:%M:%S"),*a,flush=True)
@@ -21,9 +21,10 @@ while J["gq"] or J["cq"] or J["live"]:
                 sh(f"sh {S}/kst.sh output {U}/{k} -p {d}");T=glob.glob(d+"/*.tar")
                 if T:break
                 time.sleep(60)
+            if f in J.setdefault("fin",[]):J["live"].remove(e);continue
             for t in T:tarfile.open(t).extractall(f"{f}/out/f",filter="data")
             n=len(glob.glob(f"{f}/out/f/0*.jpg"));say("DONE",k,n,"frames",s.strip()[-40:]);J["live"].remove(e);J["got"][f]=J["got"].get(f,0)+1
-            if J["got"][f]>=parts:open(S+"/g.xong","a").write(f"{f} {n}\n")
+            if J["got"][f]>=parts:J["fin"].append(f);open(S+"/g.xong","a").write(f"{f} {n}\n")
         time.sleep(2)
     if J["gq"] and sum(e[2]==1 for e in J["live"])<2:
         f=J["gq"][0]

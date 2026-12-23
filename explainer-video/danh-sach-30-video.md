@@ -68,9 +68,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 20 | 58 | Mây nặng bao nhiêu (ĐÃ XONG) | How heavy is a cloud? | Khoảng 500 tấn, bằng 100 con voi | Bầu trời |
 | 20 | 59 | Mặt Trăng đang đi xa (ĐÃ XONG) | The Moon is leaving us. | 3,8 cm mỗi năm | Vũ trụ |
 | 20 | 60 | Hơi thở cuối của Caesar (ĐÃ XONG) | You just breathed in Caesar's last breath. | Mỗi hơi thở có khoảng 1 phân tử | Thu nhỏ |
-| 20 | 61 | Bao nhiêu bóng bay nhấc được bạn | How many balloons would it take to lift you? | Khoảng 7.000 quả; cả ngôi nhà 10 triệu | Bầu trời |
-| 21 | 62 | Xáo bộ bài | That order has never existed before. | Nhiều hơn số nguyên tử của Trái Đất | So sánh |
-| 21 | 63 | Đua các loài nhanh nhất | Race the fastest animals on Earth. | Con ve bé xíu: 300 thân mỗi giây | Mặt đất |
+| 20 | 61 | Bao nhiêu bóng bay nhấc được bạn (ĐÃ XONG) | How many balloons would it take to lift you? | Khoảng 7.000 quả; cả ngôi nhà 10 triệu | Bầu trời |
+| 21 | 62 | Xáo bộ bài (ĐÃ XONG) | That order has never existed before. | Nhiều hơn số nguyên tử của Trái Đất | So sánh |
+| 21 | 63 | Đua các loài nhanh nhất (ĐÃ XONG) | Race the fastest animals on Earth. | Con ve bé xíu: 300 thân mỗi giây | Mặt đất |
 | 21 | 64 | Triệu, tỷ, nghìn tỷ giây | A million seconds is eleven days. | Một nghìn tỷ giây: gần 32.000 năm | So sánh thời gian |
 | 22 | 65 | Hố đen M87 | This black hole is bigger than all our planets' orbits. | 38 tỷ km | Vũ trụ |
 | 22 | 66 | Sao Kim | On this planet, a day is longer than a year. | Mặt trời mọc ở hướng tây | Vũ trụ |

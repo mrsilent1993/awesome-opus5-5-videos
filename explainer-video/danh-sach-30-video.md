@@ -95,7 +95,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 28 | 85 | Rác vũ trụ (ĐÃ XONG) | A speck smaller than dust did this. | 1,2 triệu mảnh trên 1 cm | Vũ trụ |
 | 29 | 86 | Tháp Eiffel nặng bảy gam (ĐÃ XONG) | Shrink the Eiffel Tower to ruler size. | Không khí quanh tháp nặng gần bằng tháp | Thành phố |
 | 29 | 87 | Gấu nước (ĐÃ XONG) | This animal is half a millimetre long. | Đông lạnh 30 năm vẫn tỉnh lại | Thu nhỏ |
-| 29 | 88 | Hành tinh mưa thuỷ tinh | This beautiful blue planet would cut you to pieces. | Gió 7.000 km/giờ | Vũ trụ |
+| 29 | 88 | Hành tinh mưa thuỷ tinh (ĐÃ XONG) | This beautiful blue planet would cut you to pieces. | Gió 7.000 km/giờ | Vũ trụ |
 | 30 | 89 | Cá mập có trước cây | Sharks are older than trees. | 450 triệu năm so với 385 triệu năm | Biển |
 | 30 | 90 | Hạt ma neutrino | A hundred trillion ghosts just flew through you. | Cả đời chỉ khoảng một hạt chạm vào người | Cơ thể |
 | 30 | 91 | Trường Thành nhìn từ vũ trụ | Can you see the Great Wall from space? | Như tìm sợi tóc cách 5 m | So sánh |

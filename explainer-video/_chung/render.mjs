@@ -11,7 +11,7 @@ if(mode==="stills"){const L=arg.split(",").map(Number),q=[...L];await Promise.al
 else{const N=Number(wk||3),fps=30,probe=JSON.parse(fs.readFileSync(HERE+"/timing.json")).duration,total=Number(process.env.TO||Math.round(probe*fps)),F0=Number(from||0),parts=[];
  await Promise.all([...Array(N)].map(async(_,k)=>{const{b,p}=await open(),a=F0+Math.floor((total-F0)*k/N),z=F0+Math.floor((total-F0)*(k+1)/N),f=`${out}/part${from?"b":""}${k}.mp4`;parts[k]=f;
   const ff=spawn("ffmpeg",["-y","-loglevel","error","-f","image2pipe","-vcodec","mjpeg","-framerate",String(fps),"-i","-","-c:v","libx264","-preset","medium","-crf","17","-pix_fmt","yuv420p","-threads","2",f],{stdio:["pipe","inherit","inherit"]});
-  for(let i=a;i<z;i++){await p.evaluate(x=>window.seekTo(x),i/fps);const j=await p.screenshot({type:"jpeg",quality:94});if(!ff.stdin.write(j))await new Promise(r=>ff.stdin.once("drain",r));if((i-a)%100===0)console.log(`w${k} ${i-a}/${z-a} ${((Date.now()-T0)/1000).toFixed(0)}s`)}
+  for(let i=a;i<z;i++){await p.evaluate(x=>window.seekTo(x),i/fps);const j=await p.screenshot({type:"jpeg",quality:94,timeout:180000});if(!ff.stdin.write(j))await new Promise(r=>ff.stdin.once("drain",r));if((i-a)%100===0)console.log(`w${k} ${i-a}/${z-a} ${((Date.now()-T0)/1000).toFixed(0)}s`)}
   ff.stdin.end();await new Promise(r=>ff.on("close",r));await b.close()}));
  fs.writeFileSync(out+"/list.txt",(from?JSON.parse(process.env.KEEP||"[]"):[]).concat(parts).map(x=>`file '${x}'`).join("\n"));execFileSync("ffmpeg",["-y","-loglevel","error","-f","concat","-safe","0","-i",out+"/list.txt","-c","copy",arg]);console.log("done",((Date.now()-T0)/1000).toFixed(0)+"s")}
 srv.close();

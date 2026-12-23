@@ -32,6 +32,9 @@ def P(m):return m.node_tree.nodes["Principled BSDF"].inputs
 def glass(n,c=(.95,.98,1),rough=0,ior=1.45):return mat(n,c,0,rough,Transmission_Weight=1.0,IOR=ior)
 def glow(n,c,strength=5,alpha=1):
     m=mat(n,(0,0,0),0,1,c,strength);P(m)["Alpha"].default_value=alpha;P(m)["Specular IOR Level"].default_value=0;return m
+def hotwire(n,k=3,core=(1,.66,.26),edge=(1,.20,.02)):
+    """glowing metal with a darker rim, so a bright wire still looks round"""
+    m=glow(n,core,k);nt=m.node_tree;w=nt.nodes.new("ShaderNodeLayerWeight");w.inputs["Blend"].default_value=.45;r=nt.nodes.new("ShaderNodeValToRGB");r.color_ramp.elements[0].color=(*core,1);r.color_ramp.elements[1].color=(*edge,1);r.color_ramp.elements[1].position=.85;nt.links.new(w.outputs["Facing"],r.inputs[0]);nt.links.new(r.outputs[0],P(m)["Emission Color"]);return m
 def two(m,c2,scale=4,axis=None,lo=.4,hi=.6,detail=5,stretch=(1,1,1)):
     """second colour through a noise ramp"""
     nt=m.node_tree;b=nt.nodes["Principled BSDF"];c1=tuple(b.inputs["Base Color"].default_value)
@@ -161,7 +164,7 @@ def grid(nx,ny,sx,sy,fz,m):
 def area(loc,size,pw,c=(1,1,1),tgt=(0,0,0)):
     L=bpy.data.lights.new("a","AREA");L.shape="RECTANGLE";L.size,L.size_y=size;L.energy=pw;L.color=c;o=put(bpy.data.objects.new("a",L),None,loc);o.visible_camera=False;o.visible_transmission=False;o.rotation_euler=(Vector(tgt)-Vector(loc)).to_track_quat("-Z","Y").to_euler();return o
 def lamp(loc,pw,c=(1,1,1),r=.1,par=None):
-    L=bpy.data.lights.new("p","POINT");L.energy=pw;L.color=c;L.shadow_soft_size=r;o=put(bpy.data.objects.new("p",L),par,loc);o.visible_camera=False;return o
+    L=bpy.data.lights.new("p","POINT");L.energy=pw;L.color=c;L.shadow_soft_size=r;o=put(bpy.data.objects.new("p",L),par,loc);o.visible_camera=False;o.visible_transmission=False;o.visible_glossy=False;return o
 def studio(k=1,s=1,tgt=(0,0,.6),warm=(1,.93,.82),cool=(.6,.8,1)):
     """soft box set; s = size of the scene (1 = objects about 6 wide)"""
     e=k*s*s;f=lambda *v:tuple(q*s for q in v);t=f(*tgt)
@@ -171,6 +174,12 @@ def floor(z,c=(.012,.03,.075),rough=.22,m=None):
 def world(lo,hi,k=.7):
     w=bpy.data.worlds.new("w");sc.world=w;w.use_nodes=True;nt=w.node_tree;b=nt.nodes["Background"];o=nt.nodes.new("ShaderNodeTexCoord");x=nt.nodes.new("ShaderNodeSeparateXYZ");r=nt.nodes.new("ShaderNodeValToRGB");r.color_ramp.elements[0].color=(*lo,1);r.color_ramp.elements[1].color=(*hi,1);r.color_ramp.elements[1].position=.8
     L=nt.links.new;L(o.outputs["Generated"],x.inputs[0]);L(x.outputs["Z"],r.inputs[0]);L(r.outputs[0],b.inputs["Color"]);b.inputs["Strength"].default_value=k
+def bands(st,k=.9,tilt=(.28,.12)):
+    """striped studio sky for mirrors: colour stops over height, tilted a little"""
+    world((0,0,0),(1,1,1),k);nt=sc.world.node_tree;r=next(n for n in nt.nodes if n.type=="VALTORGB");x=next(n for n in nt.nodes if n.type=="SEPXYZ");e=r.color_ramp;L=nt.links.new
+    a=nt.nodes.new("ShaderNodeMath");a.operation="MULTIPLY_ADD";a.inputs[1].default_value=tilt[0];b=nt.nodes.new("ShaderNodeMath");b.operation="MULTIPLY_ADD";b.inputs[1].default_value=tilt[1];L(x.outputs["X"],a.inputs[0]);L(x.outputs["Z"],a.inputs[2]);L(x.outputs["Y"],b.inputs[0]);L(a.outputs[0],b.inputs[2]);L(b.outputs[0],r.inputs[0])
+    e.interpolation="EASE";e.elements[0].color=(*st[0][1],1);e.elements[0].position=st[0][0];e.elements[1].position=st[-1][0];e.elements[1].color=(*st[-1][1],1)
+    for p,c in st[1:-1]:q=e.elements.new(p);q.color=(*c,1)
 world((.02,.05,.14),(.05,.12,.30))
 # ---- run
 def render():

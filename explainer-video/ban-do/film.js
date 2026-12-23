@@ -7,7 +7,7 @@ const AF=[[-6,35.8],[3,36.9],[10.8,37.2],[11,33.6],[19.5,30.5],[22,32.8],[31.5,3
 // globe <-> flat sheet, grid regular in mercator y
 const NU=150,NV=120;const G=new T.PlaneGeometry(1,1,NU,NV),gp=G.attributes.position,gu=G.attributes.uv;{let k=0;for(let j=0;j<=NV;j++)for(let i=0;i<=NU;i++,k++){const la=iy(lerp(YM,-YM,j/NV)),lo=lerp(-180,180,i/NU);gu.setXY(k,(lo+180)/360,(la+90)/180)}}const GR0=1.55,lo0=-5;
 const sph=(lo,la,r)=>{const f=(lo-lo0)*D2;return[Math.sin(f)*Math.cos(la*D2)*r,Math.sin(la*D2)*r,Math.cos(f)*Math.cos(la*D2)*r]},flt=(lo,la)=>[(lo-lo0)*D2,my(la),0];
-const put=(f,rot=0)=>{let k=0;for(let j=0;j<=NV;j++){const la=iy(lerp(YM,-YM,j/NV));for(let i=0;i<=NU;i++,k++){const lo=lerp(-180,180,i/NU),b=flt(lo-0,la);if(f>=1){gp.setXYZ(k,b[0],b[1],0);continue}
+const put=(f,rot=0)=>{let k=0;for(let j=0;j<=NV;j++){const la=iy(lerp(YM,-YM,j/NV));for(let i=0;i<=NU;i++,k++){const lo=lerp(-180,180,i/NU),b=flt(lo-0,la);if(f>=.9995){gp.setXYZ(k,b[0],b[1],0);continue}
  // unroll: bend the sheet around a cylinder/sphere of growing radius
  const e=1-f,a=sph(lo+rot,la,GR0);const phi=(lo-lo0)*D2*e;const Rk=1/Math.max(e,.0001);const cx=Math.sin(phi)*Rk*1,cz=Math.cos(phi)*Rk-Rk;const h=ss(0,.35,f),q=lerp(1.6,1,ss(.3,1,f));gp.setXYZ(k,lerp(a[0],cx*q,h),lerp(a[1],b[1],ss(.15,1,f)),lerp(a[2]-0,cz*q,h))}}gp.needsUpdate=true;G.computeVertexNormals()};
 const S0=()=>{const s=F.scene(F.sky([0,"#0c2a50"],[.5,"#1f5a90"],[1,"#081c38"]),.75);F.sun(s,-3,5,9,{box:6,i:2.0,hemi:1.2});return s};

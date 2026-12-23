@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook", "Shrink the Sun down to a football. Where's the Earth?", 0.36],
+["earth", "It's a sesame seed, 24 metres away.", 0.38],
+["moon", "The Moon is six centimetres from the seed. That's as far as any human has ever been.", 0.4],
+["jup", "Jupiter is a grape, down the street.", 0.38],
+["nep", "Neptune is a pea, seven hundred metres away.", 0.4],
+["star", "And the next star? If the ball is in London, it's a walnut in Chicago.", 0.42],
+["void", "In between, almost nothing.", 0.4],
+["loop", "That's how empty space is. Kick off.", 0.35]]}

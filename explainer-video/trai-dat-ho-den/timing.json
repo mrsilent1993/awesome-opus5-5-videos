@@ -1,0 +1,53 @@
+{
+ "duration": 27.803,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How small must you crush the Earth, to make a black hole?",
+   "start": 0.15,
+   "end": 3.058
+  },
+  {
+   "id": "no",
+   "text": "City sized? Not enough. House sized? Still not enough.",
+   "start": 3.418,
+   "end": 6.475
+  },
+  {
+   "id": "marb",
+   "text": "You'd have to squeeze it down to a marble.",
+   "start": 6.855,
+   "end": 8.789
+  },
+  {
+   "id": "all",
+   "text": "Every ocean, every mountain, every person, in there.",
+   "start": 9.189,
+   "end": 12.097
+  },
+  {
+   "id": "light",
+   "text": "At that size, not even light can get out.",
+   "start": 12.477,
+   "end": 14.703
+  },
+  {
+   "id": "sun",
+   "text": "The Sun? Six kilometres wide. And you? Far, far smaller than an atom.",
+   "start": 15.103,
+   "end": 19.673
+  },
+  {
+   "id": "suck",
+   "text": "But a black hole Sun wouldn't suck us in. We'd just keep circling, in the dark.",
+   "start": 20.093,
+   "end": 24.232
+  },
+  {
+   "id": "loop",
+   "text": "And don't worry. Nothing we know of could crush the Earth.",
+   "start": 24.652,
+   "end": 27.453
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "duration": 32.513,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Say hello to this spaceship. It answers in two days.",
+   "start": 0.15,
+   "end": 3.386
+  },
+  {
+   "id": "left",
+   "text": "Voyager 1 left Earth in 1977.",
+   "start": 3.746,
+   "end": 6.927
+  },
+  {
+   "id": "fast",
+   "text": "It flies 17 kilometres every second. New York to London in under six minutes.",
+   "start": 7.307,
+   "end": 12.498
+  },
+  {
+   "id": "far",
+   "text": "Light gets to the Moon in one second. To the Sun, in eight minutes. To Voyager? One whole day.",
+   "start": 12.898,
+   "end": 18.359
+  },
+  {
+   "id": "rec",
+   "text": "No spacecraft had ever been that far. It got there this November.",
+   "start": 18.779,
+   "end": 22.687
+  },
+  {
+   "id": "bulb",
+   "text": "And its radio is about as strong as the light bulb in your fridge.",
+   "start": 23.087,
+   "end": 26.728
+  },
+  {
+   "id": "star",
+   "text": "The nearest star? At that speed, seventy thousand years.",
+   "start": 27.128,
+   "end": 30.353
+  },
+  {
+   "id": "loop",
+   "text": "So, say hello. And wait.",
+   "start": 30.773,
+   "end": 32.163
+  }
+ ]
+}

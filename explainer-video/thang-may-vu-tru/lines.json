@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook", "What if you could take an elevator to space?", 0.34],
+["edge", "Space starts at 100 kilometres. That's a thirty minute ride.", 0.38],
+["but", "But the station is 36,000 kilometres up.", 0.38],
+["why", "Up there, one orbit takes one day. So the station hangs over the same spot, forever.", 0.4],
+["ride", "At train speed, you'd ride for a week.", 0.38],
+["cable", "And the cable keeps going, a quarter of the way to the Moon.", 0.38],
+["snag", "The problem? Nothing we can make is strong enough. A steel cable would snap under its own weight.", 0.42],
+["loop", "So for now, take the stairs.", 0.35]]}

@@ -1,0 +1,53 @@
+{
+ "duration": 29.326,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This rock ended the dinosaurs.",
+   "start": 0.15,
+   "end": 1.944
+  },
+  {
+   "id": "size",
+   "text": "It was at least ten kilometres wide. Taller than Everest.",
+   "start": 2.284,
+   "end": 5.472
+  },
+  {
+   "id": "top",
+   "text": "So when it touched the sea, its top was still up where planes fly.",
+   "start": 5.852,
+   "end": 9.335
+  },
+  {
+   "id": "fast",
+   "text": "It came in at about 20 kilometres a second. From space to the ground, in five seconds.",
+   "start": 9.735,
+   "end": 15.118
+  },
+  {
+   "id": "hole",
+   "text": "It punched a hole about thirty kilometres deep. And solid rock splashed up like water.",
+   "start": 15.538,
+   "end": 20.591
+  },
+  {
+   "id": "dark",
+   "text": "Then the sky went dark. Three out of four species died.",
+   "start": 21.011,
+   "end": 24.264
+  },
+  {
+   "id": "small",
+   "text": "But some small animals survived.",
+   "start": 24.684,
+   "end": 26.498
+  },
+  {
+   "id": "loop",
+   "text": "And one of their children is watching this.",
+   "start": 26.878,
+   "end": 28.976
+  }
+ ]
+}

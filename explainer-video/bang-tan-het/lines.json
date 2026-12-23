@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook", "What if all the ice on Earth melted?", 0.34],
+["rise", "The sea would rise about 70 metres.", 0.38],
+["lib", "The Statue of Liberty would be in water up to her waist.", 0.38],
+["city", "A twenty storey building? Gone.", 0.38],
+["ant", "Most of that ice sits in one place. Antarctica. In parts, it's more than four kilometres thick.", 0.42],
+["sea", "But floating ice barely counts. Like an ice cube in a full glass, it doesn't spill.", 0.42],
+["time", "Melting it all would take thousands of years.", 0.4],
+["loop", "But it has already started.", 0.35]]}

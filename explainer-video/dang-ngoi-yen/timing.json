@@ -1,0 +1,53 @@
+{
+ "duration": 35.984,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Sit perfectly still. How fast are you moving?",
+   "start": 0.15,
+   "end": 2.738
+  },
+  {
+   "id": "spin",
+   "text": "Earth is spinning. At the equator, that's 1,670 kilometres an hour. Faster than a jet plane.",
+   "start": 3.098,
+   "end": 10.336
+  },
+  {
+   "id": "orb",
+   "text": "And Earth flies around the Sun, sixty times faster than that.",
+   "start": 10.736,
+   "end": 14.228
+  },
+  {
+   "id": "gal",
+   "text": "And the Sun flies around the galaxy. About 800,000 kilometres an hour.",
+   "start": 14.628,
+   "end": 19.569
+  },
+  {
+   "id": "lap",
+   "text": "One lap takes about 230 million years. Last time around, the first dinosaurs were just showing up.",
+   "start": 19.989,
+   "end": 26.643
+  },
+  {
+   "id": "feel",
+   "text": "You don't feel it, because the ride is so smooth.",
+   "start": 27.063,
+   "end": 29.5
+  },
+  {
+   "id": "dist",
+   "text": "Since this video started, you've gone about 7,000 kilometres.",
+   "start": 29.919,
+   "end": 33.897
+  },
+  {
+   "id": "loop",
+   "text": "And you never left your chair.",
+   "start": 34.297,
+   "end": 35.634
+  }
+ ]
+}

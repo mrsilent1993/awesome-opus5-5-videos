@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook", "Say hello to this spaceship. It answers in two days.", 0.36],
+["left", "Voyager 1 left Earth in 1977.", 0.38],
+["fast", "It flies 17 kilometres every second. New York to London in under six minutes.", 0.4],
+["far", "Light gets to the Moon in one second. To the Sun, in eight minutes. To Voyager? One whole day.", 0.42],
+["rec", "No spacecraft had ever been that far. It got there this November.", 0.4],
+["bulb", "And its radio is about as strong as the light bulb in your fridge.", 0.4],
+["star", "The nearest star? At that speed, seventy thousand years.", 0.42],
+["loop", "So, say hello. And wait.", 0.35]]}

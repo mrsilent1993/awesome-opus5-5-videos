@@ -1,0 +1,53 @@
+{
+ "duration": 28.993,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if you could take an elevator to space?",
+   "start": 0.15,
+   "end": 2.286
+  },
+  {
+   "id": "edge",
+   "text": "Space starts at 100 kilometres. That's a thirty minute ride.",
+   "start": 2.626,
+   "end": 6.337
+  },
+  {
+   "id": "but",
+   "text": "But the station is 36,000 kilometres up.",
+   "start": 6.717,
+   "end": 9.657
+  },
+  {
+   "id": "why",
+   "text": "Up there, one orbit takes one day. So the station hangs over the same spot, forever.",
+   "start": 10.037,
+   "end": 14.976
+  },
+  {
+   "id": "ride",
+   "text": "At train speed, you'd ride for a week.",
+   "start": 15.376,
+   "end": 17.417
+  },
+  {
+   "id": "cable",
+   "text": "And the cable keeps going, a quarter of the way to the Moon.",
+   "start": 17.797,
+   "end": 20.828
+  },
+  {
+   "id": "snag",
+   "text": "The problem? Nothing we can make is strong enough. A steel cable would snap under its own weight.",
+   "start": 21.208,
+   "end": 26.648
+  },
+  {
+   "id": "loop",
+   "text": "So for now, take the stairs.",
+   "start": 27.068,
+   "end": 28.643
+  }
+ ]
+}

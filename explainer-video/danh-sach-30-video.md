@@ -87,9 +87,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 26 | 77 | Kim tự tháp và Cleopatra (ĐÃ XONG) | Cleopatra lived closer to the Moon landing. | Lúc mới xây vẫn còn voi ma mút | Mặt đất |
 | 26 | 78 | Mặt Trăng hẹp hơn nước Úc (ĐÃ XONG) | The Moon is narrower than Australia. | Chen vừa 30 Trái Đất ở giữa | Vũ trụ |
 | 26 | 79 | Trái tim (ĐÃ XONG) | Your heart will beat two and a half billion times. | Đầy hơn 70 bể bơi Olympic | Cơ thể |
-| 27 | 80 | Quả chuối phóng xạ | This banana is radioactive. | Phải ăn 50 triệu quả mới nguy hiểm | Thu nhỏ |
-| 27 | 81 | Mặt Trăng gần như trạm ISS | What if the Moon was as close as the space station? | Trái Đất sẽ có vành đai | Vũ trụ |
-| 27 | 82 | Hai triệu rưỡi con kiến | For every person alive, there are 2.5 million ants. | Xếp hàng dài qua Sao Diêm Vương | Thu nhỏ |
+| 27 | 80 | Quả chuối phóng xạ (ĐÃ XONG) | This banana is radioactive. | Phải ăn 50 triệu quả mới nguy hiểm | Thu nhỏ |
+| 27 | 81 | Mặt Trăng gần như trạm ISS (ĐÃ XONG) | What if the Moon was as close as the space station? | Trái Đất sẽ có vành đai | Vũ trụ |
+| 27 | 82 | Hai triệu rưỡi con kiến (ĐÃ XONG) | For every person alive, there are 2.5 million ants. | Xếp hàng dài qua Sao Diêm Vương | Thu nhỏ |
 | 28 | 83 | Tấm bản đồ nói dối | This map is lying to you. | Châu Phi gấp 14 lần Greenland | So sánh |
 | 28 | 84 | Một phần mười tảng băng | You only see one tenth of this. | Tảng băng B-15 to bằng Jamaica | Biển |
 | 28 | 85 | Rác vũ trụ | A speck smaller than dust did this. | 1,2 triệu mảnh trên 1 cm | Vũ trụ |

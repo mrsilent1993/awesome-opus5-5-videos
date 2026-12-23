@@ -1,0 +1,78 @@
+X:1
+T:Twenty quadrillion
+M:4/4
+L:1/8
+Q:1/4=132
+K:Am
+V:LD inst=violins role=melody gain=0.95
+[M:19/8] !mark:hook! !mf! ac'e'c'a'e'a2 f'a'c''a'f''c''f'2 ac'e'  |
+[M:16/8] !mark:num! !mf! d'f'a'f' e'g'b'g' ac'e'c' d'f'a'f'  |
+[M:20/8] !mark:wei! !f! f'a'c''a' d'f'a'f' ac'e'c' e'g'b'g' f'a'c''a'  |
+[M:20/8] !mark:car! !f! d'f'a'f'd''a'd'2 ac'e'c'a'e'a2 e'g'b'g'  |
+[M:19/8] !mark:row! !mf! f'a'c''a'f''c''f'2 d'f'a'f'd''a'd'2 ac'e'  |
+[M:6/8] !mark:loop! !mp! ac'e'c'a'e'  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=marimba gain=0.75
+[M:19/8] !mf! Acecaece fac'af'c'ac' Ace  |
+[M:16/8] !mf! dfaf egbg Acec dfaf  |
+[M:20/8] !f! fac'a dfaf Acec egbg fac'a  |
+[M:20/8] !f! dfafd'afa Acecaece egbg  |
+[M:19/8] !mf! fac'af'c'ac' dfafd'afa Ace  |
+[M:6/8] z6 |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:19/8] !mf! A,2E2A,2E2 F2c2F2c2 A,2z  |
+[M:16/8] !mf! D2A2 E2B2 A,2E2 D2A2  |
+[M:20/8] z20 |
+[M:20/8] z20 |
+[M:19/8] z19 |
+[M:6/8] z6 |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:19/8] !mf! [A,CE]8 [FAc]8 [A,CE]3  |
+[M:16/8] !mf! [DFA]4 [EGB]4 [A,CE]4 [DFA]4  |
+[M:20/8] !f! [FAc]4 [DFA]4 [A,CE]4 [EGB]4 [FAc]4  |
+[M:20/8] !f! [DFA]8 [A,CE]8 [EGB]4  |
+[M:19/8] !mf! [FAc]8 [DFA]8 [A,CE]3  |
+[M:6/8] !mp! [A,CE]6  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:19/8] z19 |
+[M:16/8] z16 |
+[M:20/8] z20 |
+[M:20/8] z20 |
+[M:19/8] z19 |
+[M:6/8] z6 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:19/8] z19 |
+[M:16/8] z16 |
+[M:20/8] !f! F4 D4 A,4 E4 F4  |
+[M:20/8] !f! D8 A,8 E4  |
+[M:19/8] !mf! F8 D8 A,3  |
+[M:6/8] z6 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:19/8] z19 |
+[M:16/8] z16 |
+[M:20/8] z20 |
+[M:20/8] z20 |
+[M:19/8] !mf! c''' z f''' z a''' z f''' z a'' z d''' z f''' z d''' z e'' z z  |
+[M:6/8] !mp! e'' z a'' z c''' z  |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:19/8] !mf! A,,8 F,8 A,,3  |
+[M:16/8] !mf! D,4 E,4 A,,4 D,4  |
+[M:20/8] !f! F,4 D,4 A,,4 E,4 F,4  |
+[M:20/8] !f! D,8 A,,8 E,4  |
+[M:19/8] !mf! F,8 D,8 A,,3  |
+[M:6/8] !mp! A,,6  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:19/8] !mf! C,,8 C,,8 C,,3  |
+[M:16/8] !mf! C,,4 C,,4 C,,4 C,,4  |
+[M:20/8] !f! C,,4 C,,4 C,,4 C,,4 C,,4  |
+[M:20/8] !f! C,,4C,,4 C,,4C,,4 C,,4  |
+[M:19/8] z19 |
+[M:6/8] z6 |
+[M:8/8] z8 |

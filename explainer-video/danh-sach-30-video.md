@@ -105,7 +105,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 32 | 95 | Mặt Trời gào thét (ĐÃ XONG) | The Sun is screaming. You just can't hear it. | Tắt Mặt Trời, tiếng còn vang 14 năm | Vũ trụ |
 | 32 | 96 | Con chim bay cao nhất (ĐÃ XONG) | This bird hit a plane. At 11,300 metres. | Cao hơn Everest hơn 2 km | Bầu trời |
 | 32 | 97 | Ánh nắng 170.000 năm tuổi (ĐÃ XONG) | The sunlight on your face is about 170,000 years old. | Ra khỏi Mặt Trời rồi chỉ mất 8 phút | Vũ trụ |
-| 33 | 98 | Yellowstone | Under this pretty pool sleeps a giant volcano. | Lần phun lớn nhất gấp 2.000 lần St. Helens | Lòng đất |
+| 33 | 98 | Yellowstone (ĐÃ XONG) | Under this pretty pool sleeps a giant volcano. | Lần phun lớn nhất gấp 2.000 lần St. Helens | Lòng đất |
 | 33 | 99 | Ta nhìn được bao xa (ĐÃ XONG) | How far can we see? | 46 tỉ năm ánh sáng mọi hướng | Vũ trụ |
 | 34 | 100 | Âm thoa trong đồng hồ (Blender) | Inside this watch is a tiny tuning fork. | Rung 32.768 lần mỗi giây, lệch nửa giây một ngày | Máy móc |
 | 34 | 101 | Động cơ nổ 100 lần mỗi giây (Blender) | On the highway, your engine explodes a hundred times a second. | Lửa hơn 2.000 độ mà pít tông không chảy | Máy móc |

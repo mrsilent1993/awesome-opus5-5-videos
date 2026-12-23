@@ -43,8 +43,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 11 | 33 | Thay Mặt Trời bằng Betelgeuse (ĐÃ XONG) | What if we swapped our Sun for this star? | Rìa sao chạm vành đai tiểu hành tinh | Vũ trụ |
 | 12 | 34 | Mặt Trời bằng quả bóng đá (ĐÃ XONG) | Shrink the Sun down to a football. Where's the Earth? | Ngôi sao kế tiếp ở tận Chicago | Vũ trụ, thành phố |
 | 12 | 35 | Voyager cách một ngày ánh sáng (ĐÃ XONG) | Say hello to this spaceship. It answers in two days. | Máy phát mạnh bằng bóng đèn tủ lạnh | Vũ trụ |
-| 12 | 36 | Băng tan hết | What if all the ice on Earth melted? | Nước biển dâng khoảng 70 m | Biển, thành phố |
-| 13 | 37 | Thiên thạch diệt khủng long | This rock ended the dinosaurs. | Chạm biển mà đỉnh vẫn ngang tầm máy bay | Biển, vũ trụ |
+| 12 | 36 | Băng tan hết (ĐÃ XONG) | What if all the ice on Earth melted? | Nước biển dâng khoảng 70 m | Biển, thành phố |
+| 13 | 37 | Thiên thạch diệt khủng long (ĐÃ XONG) | This rock ended the dinosaurs. | Chạm biển mà đỉnh vẫn ngang tầm máy bay | Biển, vũ trụ |
 | 13 | 38 | Ngồi yên vẫn bay | Sit perfectly still. How fast are you moving? | Khoảng 800.000 km/h quanh thiên hà | Vũ trụ |
 | 13 | 39 | Trái Đất thành hố đen | How small must you crush the Earth to make a black hole? | Bằng viên bi | Vũ trụ |
 

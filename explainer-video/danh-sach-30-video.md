@@ -91,7 +91,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 27 | 81 | Mặt Trăng gần như trạm ISS (ĐÃ XONG) | What if the Moon was as close as the space station? | Trái Đất sẽ có vành đai | Vũ trụ |
 | 27 | 82 | Hai triệu rưỡi con kiến (ĐÃ XONG) | For every person alive, there are 2.5 million ants. | Xếp hàng dài qua Sao Diêm Vương | Thu nhỏ |
 | 28 | 83 | Tấm bản đồ nói dối (ĐÃ XONG) | This map is lying to you. | Châu Phi gấp 14 lần Greenland | So sánh |
-| 28 | 84 | Một phần mười tảng băng | You only see one tenth of this. | Tảng băng B-15 to bằng Jamaica | Biển |
+| 28 | 84 | Một phần mười tảng băng (ĐÃ XONG) | You only see one tenth of this. | Tảng băng B-15 to bằng Jamaica | Biển |
 | 28 | 85 | Rác vũ trụ (ĐÃ XONG) | A speck smaller than dust did this. | 1,2 triệu mảnh trên 1 cm | Vũ trụ |
 | 29 | 86 | Tháp Eiffel nặng bảy gam (ĐÃ XONG) | Shrink the Eiffel Tower to ruler size. | Không khí quanh tháp nặng gần bằng tháp | Thành phố |
 | 29 | 87 | Gấu nước (ĐÃ XONG) | This animal is half a millimetre long. | Đông lạnh 30 năm vẫn tỉnh lại | Thu nhỏ |

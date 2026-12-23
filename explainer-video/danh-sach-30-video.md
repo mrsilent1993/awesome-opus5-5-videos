@@ -74,9 +74,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 21 | 64 | Triệu, tỷ, nghìn tỷ giây (ĐÃ XONG) | A million seconds is eleven days. | Một nghìn tỷ giây: gần 32.000 năm | So sánh thời gian |
 | 22 | 65 | Hố đen M87 (ĐÃ XONG) | This black hole is bigger than all our planets' orbits. | 38 tỷ km | Vũ trụ |
 | 22 | 66 | Sao Kim (ĐÃ XONG) | On this planet, a day is longer than a year. | Mặt trời mọc ở hướng tây | Vũ trụ |
-| 22 | 67 | Bạch tuộc | Three hearts, and blue blood. | Phần lớn tế bào não nằm ở tay | Biển |
-| 23 | 68 | Cây cao nhất | The tallest tree started as a seed this small. | 116 m, cao hơn tượng Nữ thần Tự do | Mặt đất |
-| 23 | 69 | Mặt Trời tắt | What if the Sun went out, right now? | 8 phút đầu không ai biết | Vũ trụ |
+| 22 | 67 | Bạch tuộc (ĐÃ XONG) | Three hearts, and blue blood. | Phần lớn tế bào não nằm ở tay | Biển |
+| 23 | 68 | Cây cao nhất (ĐÃ XONG) | The tallest tree started as a seed this small. | 116 m, cao hơn tượng Nữ thần Tự do | Mặt đất |
+| 23 | 69 | Mặt Trời tắt (ĐÃ XONG) | What if the Sun went out, right now? | 8 phút đầu không ai biết | Vũ trụ |
 | 23 | 70 | Lạnh nhất là bao nhiêu | How cold can it get? | Tinh vân Boomerang: hơn đáy 1 độ | Vũ trụ |
 | 24 | 71 | Trong một cái chớp mắt | Blink. You just missed a lot. | Ánh sáng bay 2 vòng Trái Đất | So sánh |
 | 24 | 72 | Sóng cao nhất | This wave reached higher than the Empire State. | 524 m, vịnh Lituya 1958 | Biển |

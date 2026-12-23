@@ -1,0 +1,16 @@
+  1.52s  notification-success-warm  -4 dB
+  2.88s  whoosh-fast-soft  -1 dB
+  3.15s  whoosh-slow-hard  -4 dB
+  4.66s  impact-heavy-soft  -3 dB
+  7.30s  whoosh-medium-soft  -1 dB
+  8.56s  data-number-land  -5 dB
+ 11.03s  whoosh-fast-soft  -1 dB
+ 11.76s  whoosh-medium-soft  -3 dB
+ 13.52s  pop-small-bubble  -3 dB
+ 15.79s  whoosh-medium-soft  -1 dB
+ 16.32s  whoosh-medium-soft  -4 dB
+ 18.01s  whoosh-fast-soft  -1 dB
+ 18.96s  digital-power-up  -8 dB
+ 19.92s  notification-success-sparkle  -7 dB
+ 20.68s  whoosh-medium-soft  -1 dB
+ 21.44s  data-number-land  -7 dB

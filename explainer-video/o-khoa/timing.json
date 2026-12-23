@@ -1,0 +1,53 @@
+{
+ "duration": 28.462,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This tiny metal zigzag guards your whole house.",
+   "start": 0.15,
+   "end": 2.976
+  },
+  {
+   "id": "pins",
+   "text": "Inside the lock are five little pins. Each one is cut in two.",
+   "start": 3.376,
+   "end": 7.081
+  },
+  {
+   "id": "block",
+   "text": "With no key, the pins block it. It can't turn.",
+   "start": 7.481,
+   "end": 10.045
+  },
+  {
+   "id": "key",
+   "text": "The right key lifts every cut to exactly the same line. And now, it turns.",
+   "start": 10.445,
+   "end": 15.069
+  },
+  {
+   "id": "wrong",
+   "text": "One pin wrong, by less than half a millimetre? It stays shut.",
+   "start": 15.469,
+   "end": 18.791
+  },
+  {
+   "id": "num",
+   "text": "Five pins, ten heights each. That's 100,000 different keys.",
+   "start": 19.191,
+   "end": 23.343
+  },
+  {
+   "id": "old",
+   "text": "And the idea is about 4,000 years old.",
+   "start": 23.743,
+   "end": 26.424
+  },
+  {
+   "id": "loop",
+   "text": "So don't lose your zigzag.",
+   "start": 26.824,
+   "end": 28.112
+  }
+ ]
+}

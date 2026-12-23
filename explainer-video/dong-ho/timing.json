@@ -1,0 +1,47 @@
+{
+ "duration": 31.799,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Inside this watch is a tiny tuning fork.",
+   "start": 0.15,
+   "end": 2.665
+  },
+  {
+   "id": "buzz",
+   "text": "The battery makes it shake 32,768 times, every second.",
+   "start": 3.065,
+   "end": 8.13
+  },
+  {
+   "id": "half",
+   "text": "A chip cuts that number in half. Fifteen times. And you get exactly one tick.",
+   "start": 8.53,
+   "end": 13.098
+  },
+  {
+   "id": "gear",
+   "text": "Each tick turns a tiny motor. The motor turns the gears. And the gears turn the hands.",
+   "start": 13.498,
+   "end": 18.623
+  },
+  {
+   "id": "err",
+   "text": "It's so steady, it drifts only about half a second a day.",
+   "start": 19.023,
+   "end": 22.381
+  },
+  {
+   "id": "old",
+   "text": "And that little fork? It's quartz. Like the sand on a beach.",
+   "start": 22.781,
+   "end": 26.19
+  },
+  {
+   "id": "loop",
+   "text": "So every second on your wrist is 32,768 shakes.",
+   "start": 26.59,
+   "end": 31.449
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This arm is flying over a spinning mirror.",
+   0.4
+  ],
+  [
+   "gap",
+   "It flies about five nanometres high. A hair is 15,000 times thicker.",
+   0.4
+  ],
+  [
+   "fing",
+   "Even your fingerprint would be a mountain.",
+   0.4
+  ],
+  [
+   "fast",
+   "And the disk below spins 120 times a second. Its edge moves at 130 kilometres an hour.",
+   0.4
+  ],
+  [
+   "bit",
+   "Every tiny magnet on it is a one, or a zero. There are trillions.",
+   0.4
+  ],
+  [
+   "crash",
+   "If the arm ever touches, it can scratch your files away.",
+   0.4
+  ],
+  [
+   "loop",
+   "So your photos live under a flying arm.",
+   0.35
+  ]
+ ]
+}

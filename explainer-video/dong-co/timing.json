@@ -1,0 +1,47 @@
+{
+ "duration": 25.622,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "On the highway, your engine explodes a hundred times a second.",
+   "start": 0.15,
+   "end": 3.447
+  },
+  {
+   "id": "how",
+   "text": "Air and fuel go in. The piston squeezes them. One spark. And it burns.",
+   "start": 3.847,
+   "end": 8.082
+  },
+  {
+   "id": "hot",
+   "text": "That fire is over 2,000 degrees. Hot enough to melt the piston.",
+   "start": 8.482,
+   "end": 12.615
+  },
+  {
+   "id": "cool",
+   "text": "So why doesn't it? Water and oil carry the heat away, just in time.",
+   "start": 13.015,
+   "end": 16.918
+  },
+  {
+   "id": "stop",
+   "text": "And every piston stops dead, a hundred times a second.",
+   "start": 17.318,
+   "end": 20.552
+  },
+  {
+   "id": "fast",
+   "text": "In between, it hits 50 kilometres an hour.",
+   "start": 20.952,
+   "end": 23.487
+  },
+  {
+   "id": "loop",
+   "text": "And all you hear is a hum.",
+   "start": 23.887,
+   "end": 25.272
+  }
+ ]
+}

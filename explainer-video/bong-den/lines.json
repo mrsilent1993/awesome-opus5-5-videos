@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This tiny wire is hotter than lava.",
+   0.4
+  ],
+  [
+   "hot",
+   "It glows at about 2,500 degrees. Almost half as hot as the face of the Sun.",
+   0.4
+  ],
+  [
+   "long",
+   "Stretch it out, and it's 58 centimetres long. And thinner than a hair.",
+   0.4
+  ],
+  [
+   "air",
+   "Let any air in, and it burns up in seconds. So the bulb is filled with a lazy gas.",
+   0.4
+  ],
+  [
+   "waste",
+   "And most of the power is wasted. Only about 5 percent becomes light. The rest is heat.",
+   0.4
+  ],
+  [
+   "old",
+   "But one bulb in California has been on since 1901.",
+   0.4
+  ],
+  [
+   "loop",
+   "And it's still glowing.",
+   0.35
+  ]
+ ]
+}

@@ -98,7 +98,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 29 | 88 | Hành tinh mưa thuỷ tinh (ĐÃ XONG) | This beautiful blue planet would cut you to pieces. | Gió 7.000 km/giờ | Vũ trụ |
 | 30 | 89 | Cá mập có trước cây (ĐÃ XONG) | Sharks are older than trees. | 450 triệu năm so với 385 triệu năm | Biển |
 | 30 | 90 | Hạt ma neutrino (ĐÃ XONG) | A hundred trillion ghosts just flew through you. | Cả đời chỉ khoảng một hạt chạm vào người | Cơ thể |
-| 30 | 91 | Trường Thành nhìn từ vũ trụ | Can you see the Great Wall from space? | Như tìm sợi tóc cách 5 m | So sánh |
+| 30 | 91 | Trường Thành nhìn từ vũ trụ (ĐÃ XONG) | Can you see the Great Wall from space? | Như tìm sợi tóc cách 5 m | So sánh |
 | 31 | 92 | Chưa tới một nửa là người | Less than half of your cells are human. | 38 nghìn tỉ vi khuẩn chỉ nặng 200 g | Cơ thể |
 | 31 | 93 | Mười sáu lần bình minh | On this ship, the sun rises 16 times a day. | Một vòng Trái Đất 90 phút | Vũ trụ |
 | 31 | 94 | Chuồn chuồn khổng lồ | Dragonflies used to be this big. | Sải cánh 70 cm, trước cả khủng long | Mặt đất |

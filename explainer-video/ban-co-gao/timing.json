@@ -1,0 +1,59 @@
+{
+ "duration": 25.897,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Put one grain of rice on a chessboard. Then double it on every square.",
+   "start": 0.15,
+   "end": 4.109
+  },
+  {
+   "id": "s10",
+   "text": "Square ten. One spoonful.",
+   "start": 4.469,
+   "end": 6.084
+  },
+  {
+   "id": "s20",
+   "text": "Square twenty. One big bag.",
+   "start": 6.444,
+   "end": 8.363
+  },
+  {
+   "id": "s32",
+   "text": "Halfway. Two trucks, full.",
+   "start": 8.723,
+   "end": 10.092
+  },
+  {
+   "id": "s41",
+   "text": "Square forty-one. A whole ship.",
+   "start": 10.472,
+   "end": 12.293
+  },
+  {
+   "id": "s64",
+   "text": "And all sixty-four? The pile is about six kilometres high.",
+   "start": 12.673,
+   "end": 16.251
+  },
+  {
+   "id": "yrs",
+   "text": "That's more than six hundred years of rice, from every farm on Earth.",
+   "start": 16.671,
+   "end": 20.541
+  },
+  {
+   "id": "why",
+   "text": "Doubling feels slow. Then it explodes.",
+   "start": 20.961,
+   "end": 23.49
+  },
+  {
+   "id": "loop",
+   "text": "And it all starts with one grain.",
+   "start": 23.87,
+   "end": 25.547
+  }
+ ]
+}

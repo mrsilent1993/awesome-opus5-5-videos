@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.12,"lines":[
+["hook", "How tall is a million dollars?", 0.34],
+["mil", "In hundred dollar bills, about up to your waist.", 0.38],
+["bil", "A billion? One kilometre. Taller than any building on Earth.", 0.4],
+["tri", "Now, a trillion.", 0.4],
+["up", "It goes past the planes. Past the edge of space. Past the space station.", 0.4],
+["top", "And it stops a thousand kilometres up.", 0.4],
+["cnt", "Count one bill every second, and you'd need three hundred years.", 0.42],
+["loop", "So a million, a billion, a trillion? Not even close.", 0.35]]}

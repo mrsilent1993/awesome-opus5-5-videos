@@ -38,5 +38,14 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 10 | 28 | Nhảy từ rìa không gian (ĐÃ XONG) | Jump from 39 kilometres up. How fast do you fall? | Nhanh hơn tiếng động | Bầu trời |
 | 10 | 29 | ⭐ Một thìa sao neutron (ĐÃ XONG) | How heavy is one teaspoon of a neutron star? | Hàng tỷ tấn | Vũ trụ |
 | 10 | 30 | Thang máy lên vũ trụ | How long must a cable be to reach orbit? | Khoảng 36.000 km | Bầu trời |
+| 11 | 31 | Gạo trên bàn cờ (ĐÃ XONG) | Put one grain of rice on a chessboard. | Cả bàn cờ: đống gạo cao khoảng 6 km | So sánh kích thước |
+| 11 | 32 | Một nghìn tỷ đô cao bao nhiêu (ĐÃ XONG) | How tall is a million dollars? | 1 nghìn tỷ đô chồng cao 1.092 km | Bầu trời, vũ trụ |
+| 11 | 33 | Thay Mặt Trời bằng Betelgeuse (ĐÃ XONG) | What if we swapped our Sun for this star? | Rìa sao chạm vành đai tiểu hành tinh | Vũ trụ |
+| 12 | 34 | Mặt Trời bằng quả bóng đá | Shrink the Sun down to a football. Where's the Earth? | Ngôi sao kế tiếp ở tận Chicago | Vũ trụ, thành phố |
+| 12 | 35 | Voyager cách một ngày ánh sáng | Say hello to this spaceship. It answers in two days. | Máy phát mạnh bằng bóng đèn tủ lạnh | Vũ trụ |
+| 12 | 36 | Băng tan hết | What if all the ice on Earth melted? | Nước biển dâng khoảng 70 m | Biển, thành phố |
+| 13 | 37 | Thiên thạch diệt khủng long | This rock ended the dinosaurs. | Chạm biển mà đỉnh vẫn ngang tầm máy bay | Biển, vũ trụ |
+| 13 | 38 | Ngồi yên vẫn bay | Sit perfectly still. How fast are you moving? | Khoảng 800.000 km/h quanh thiên hà | Vũ trụ |
+| 13 | 39 | Trái Đất thành hố đen | How small must you crush the Earth to make a black hole? | Bằng viên bi | Vũ trụ |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

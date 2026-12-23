@@ -1,0 +1,53 @@
+{
+ "duration": 28.062,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if we swapped our Sun for this star?",
+   "start": 0.15,
+   "end": 2.054
+  },
+  {
+   "id": "name",
+   "text": "It's called Betelgeuse. You can see it with your own eyes, on Orion's shoulder.",
+   "start": 2.394,
+   "end": 6.665
+  },
+  {
+   "id": "size",
+   "text": "It's about 750 times wider than the Sun.",
+   "start": 7.045,
+   "end": 9.857
+  },
+  {
+   "id": "eat",
+   "text": "So Mercury, gone. Venus, gone. Earth, gone. Even Mars.",
+   "start": 10.237,
+   "end": 13.861
+  },
+  {
+   "id": "belt",
+   "text": "Its edge would reach the asteroid belt.",
+   "start": 14.261,
+   "end": 16.236
+  },
+  {
+   "id": "fly",
+   "text": "Fly around it in a passenger jet, and you'd land in four hundred years.",
+   "start": 16.617,
+   "end": 20.915
+  },
+  {
+   "id": "die",
+   "text": "And it's dying. One day it will explode, so bright you'd see it in the daytime.",
+   "start": 21.315,
+   "end": 25.641
+  },
+  {
+   "id": "loop",
+   "text": "So maybe, let's keep our Sun.",
+   "start": 26.061,
+   "end": 27.712
+  }
+ ]
+}

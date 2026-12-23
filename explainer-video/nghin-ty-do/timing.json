@@ -1,0 +1,53 @@
+{
+ "duration": 24.934,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How tall is a million dollars?",
+   "start": 0.15,
+   "end": 1.857
+  },
+  {
+   "id": "mil",
+   "text": "In hundred dollar bills, about up to your waist.",
+   "start": 2.197,
+   "end": 4.817
+  },
+  {
+   "id": "bil",
+   "text": "A billion? One kilometre. Taller than any building on Earth.",
+   "start": 5.197,
+   "end": 8.636
+  },
+  {
+   "id": "tri",
+   "text": "Now, a trillion.",
+   "start": 9.036,
+   "end": 9.98
+  },
+  {
+   "id": "up",
+   "text": "It goes past the planes. Past the edge of space. Past the space station.",
+   "start": 10.38,
+   "end": 14.61
+  },
+  {
+   "id": "top",
+   "text": "And it stops a thousand kilometres up.",
+   "start": 15.01,
+   "end": 16.973
+  },
+  {
+   "id": "cnt",
+   "text": "Count one bill every second, and you'd need three hundred years.",
+   "start": 17.373,
+   "end": 20.923
+  },
+  {
+   "id": "loop",
+   "text": "So a million, a billion, a trillion? Not even close.",
+   "start": 21.343,
+   "end": 24.584
+  }
+ ]
+}

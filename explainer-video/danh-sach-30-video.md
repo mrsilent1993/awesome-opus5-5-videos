@@ -83,9 +83,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 24 | 73 | Một thìa mật ong (ĐÃ XONG) | The life's work of twelve bees. | Một hũ: bay 2 vòng Trái Đất | Mặt đất |
 | 25 | 74 | Dấu chân trên Mặt Trăng (ĐÃ XONG) | How long will this footprint last? | Vài chục nghìn năm, không phải triệu | Vũ trụ |
 | 25 | 75 | Đứt cáp thang máy (ĐÃ XONG) | The elevator cable snaps. Do you fall? | Còn cáp khác, đối trọng, phanh kẹp ray | Thành phố |
-| 25 | 76 | Cửa sổ máy bay bo góc | Why do plane windows have round corners? | Hai chiếc Comet vỡ năm 1954 | Bầu trời |
-| 26 | 77 | Kim tự tháp và Cleopatra | Cleopatra lived closer to the Moon landing. | Lúc mới xây vẫn còn voi ma mút | Mặt đất |
-| 26 | 78 | Mặt Trăng hẹp hơn nước Úc | The Moon is narrower than Australia. | Chen vừa 30 Trái Đất ở giữa | Vũ trụ |
+| 25 | 76 | Cửa sổ máy bay bo góc (ĐÃ XONG) | Why do plane windows have round corners? | Hai chiếc Comet vỡ năm 1954 | Bầu trời |
+| 26 | 77 | Kim tự tháp và Cleopatra (ĐÃ XONG) | Cleopatra lived closer to the Moon landing. | Lúc mới xây vẫn còn voi ma mút | Mặt đất |
+| 26 | 78 | Mặt Trăng hẹp hơn nước Úc (ĐÃ XONG) | The Moon is narrower than Australia. | Chen vừa 30 Trái Đất ở giữa | Vũ trụ |
 | 26 | 79 | Trái tim | Your heart will beat two and a half billion times. | Đầy hơn 70 bể bơi Olympic | Cơ thể |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

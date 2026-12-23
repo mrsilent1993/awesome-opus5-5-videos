@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('dong-ho','Thirty-two thousand','D',120,{'hook': ('quiet', [1, 6]), 'buzz': ('move', [1, 4, 5]), 'half': ('big', [6, 4, 1, 5]), 'gear': ('move', [1, 6, 4, 5]), 'err': ('warm', [4, 1, 5]), 'old': ('warm', [6, 4, 1]), 'loop': ('quiet', [1])},**{'lead': 'flute', 'ost': 'marimba', 'motif': [(1, 0), (1, 2), (1, 4), (1, 2), (2, 5), (2, 4)]})

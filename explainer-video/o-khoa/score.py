@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('o-khoa','The zigzag','Am',116,{'hook': ('quiet', [1, 6]), 'pins': ('move', [1, 4, 5]), 'block': ('dark', [6, 4]), 'key': ('big', [4, 1, 5, 6]), 'wrong': ('dark', [2, 5]), 'num': ('big', [6, 4, 1, 5]), 'old': ('warm', [4, 1]), 'loop': ('quiet', [1])},**{'lead': 'flute', 'ost': 'harp', 'motif': [(1, 0), (1, 2), (1, 1), (1, 3), (2, 4), (2, 2)]})

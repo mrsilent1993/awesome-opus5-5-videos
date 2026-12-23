@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('giot-mua','No air rain','Em',122,{'hook': ('quiet', [1, 6]), 'fast': ('dark', [1, 6, 2, 5]), 'real': ('warm', [3, 4]), 'air': ('move', [6, 4, 5]), 'bun': ('move', [3, 7, 6, 4]), 'pop': ('big', [4, 5]), 'loop': ('warm', [3, 1])},**{'lead': 'flute', 'ost': 'glock', 'motif': [(1, 2), (1, 0), (1, 1), (1, 3), (1, 2), (1, 1), (2, 0)]})

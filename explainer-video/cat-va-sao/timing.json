@@ -1,0 +1,41 @@
+{
+ "duration": 20.636,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Which is more? Sand on every beach, or stars in space?",
+   "start": 0.15,
+   "end": 3.507
+  },
+  {
+   "id": "eye",
+   "text": "On a dark night, you can see a few thousand stars. That's one pinch of sand.",
+   "start": 3.907,
+   "end": 8.299
+  },
+  {
+   "id": "gal",
+   "text": "But our galaxy has over a hundred billion.",
+   "start": 8.699,
+   "end": 11.111
+  },
+  {
+   "id": "uni",
+   "text": "And there are hundreds of billions of galaxies.",
+   "start": 11.511,
+   "end": 13.883
+  },
+  {
+   "id": "win",
+   "text": "So the best guess? Stars win. Maybe ten for every single grain.",
+   "start": 14.283,
+   "end": 18.328
+  },
+  {
+   "id": "loop",
+   "text": "Now go pick up some sand.",
+   "start": 18.728,
+   "end": 20.286
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('vanh-sao-tho','Thinner than paper','Ebm',110,{'hook': ('quiet', [1, 6]), 'wide': ('big', [1, 6, 4, 5]), 'thin': ('move', [6, 3]), 'pap': ('warm', [4, 1, 5]), 'ice': ('move', [6, 3, 4, 5]), 'gone': ('quiet', [4, 1]), 'loop': ('quiet', [6, 5])},**{'lead': 'flute', 'ost': 'harp', 'motif': [(3, 0), (1, 1), (2, 2), (1, 4), (1, 3), (4, 2)]})

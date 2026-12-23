@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('dung-quay','The Earth stops','Bm',124,{'hook': ('move', [1, 6]), 'you': ('move', [1, 6, 3, 7]), 'all': ('big', [1, 6, 4, 5]), 'wind': ('dark', [1, 2]), 'slow': ('quiet', [6, 3, 4, 5]), 'good': ('warm', [3, 7]), 'loop': ('move', [1, 6])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(1, 0), (1, 2), (1, 3), (1, 2), (2, 1), (2, 2)]})

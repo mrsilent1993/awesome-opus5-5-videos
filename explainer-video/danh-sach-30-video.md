@@ -47,5 +47,25 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 13 | 37 | Thiên thạch diệt khủng long (ĐÃ XONG) | This rock ended the dinosaurs. | Chạm biển mà đỉnh vẫn ngang tầm máy bay | Biển, vũ trụ |
 | 13 | 38 | Ngồi yên vẫn bay (ĐÃ XONG) | Sit perfectly still. How fast are you moving? | Khoảng 800.000 km/h quanh thiên hà | Vũ trụ |
 | 13 | 39 | Trái Đất thành hố đen (ĐÃ XONG) | How small must you crush the Earth to make a black hole? | Bằng viên bi | Vũ trụ |
+| 14 | 40 | Trái Đất ngừng quay (ĐÃ XONG) | What if the Earth stopped spinning, right now? | Mọi thứ bay ngang 1.670 km/h | Vũ trụ, mặt đất |
+| 14 | 41 | Tháp gạch đồ chơi | How tall can a toy brick tower get? | 3,5 km thì viên dưới cùng bẹp | Bầu trời |
+| 14 | 42 | Ánh sáng trong một giây (ĐÃ XONG) | How far does light get in one second? | 7,5 vòng Trái Đất | Vũ trụ |
+| 15 | 43 | Nhảy cao trên các hành tinh (ĐÃ XONG) | Jump. How high do you get? | Trên sao chổi: bay luôn không xuống | Vũ trụ |
+| 15 | 44 | Sét | Lightning is only as wide as your thumb. | Nóng gấp 5 lần mặt Mặt Trời | Bầu trời |
+| 15 | 45 | Krakatoa | The loudest sound in recorded history. | Nghe được cách 4.800 km | Biển, đất liền |
+| 16 | 46 | Cát và sao | Which is more: sand or stars? | Khoảng 10 ngôi sao cho mỗi hạt cát | Bãi biển, vũ trụ |
+| 16 | 47 | Đi bộ lên Mặt Trăng | What if you walked to the Moon? | 8,8 năm không nghỉ | Vũ trụ |
+| 16 | 48 | Lịch sử Trái Đất trong 24 giờ | Squeeze Earth's whole history into one day. | Loài người: 6 giây cuối | So sánh thời gian |
+| 17 | 49 | Giọt mưa không có không khí | What if there was no air to slow the rain? | Rơi 700 km/h | Bầu trời |
+| 17 | 50 | Cá voi xanh | The biggest animal we know of. Ever. | Tim đập 2 nhịp mỗi phút | Biển |
+| 17 | 51 | Núi cao nhất không phải Everest | Everest is not the tallest mountain on Earth. | Mauna Kea hơn 10.000 m tính từ đáy biển | Biển, mặt đất |
+| 18 | 52 | Vành đai Sao Thổ mỏng cỡ nào | Saturn's rings look huge. | Dày khoảng 10 m | Vũ trụ |
+| 18 | 53 | Vì sao phi hành gia lơ lửng | Why do astronauts float? | Trọng lực vẫn còn 90% | Vũ trụ |
+| 18 | 54 | Đồng xu rơi từ nhà chọc trời | Drop a penny off a skyscraper. | Không chết ai, chỉ khoảng 40 km/h | Thành phố |
+| 19 | 55 | Mặt Trời giảm cân | The Sun is losing weight. | Hơn 4 triệu tấn mỗi giây | Vũ trụ |
+| 19 | 56 | Đạn đại bác bay vòng quanh Trái Đất | Fire a cannonball fast enough. | 28.000 km/h thì thành vệ tinh | Vũ trụ |
+| 19 | 57 | Cả thế giới cùng nhảy | What if everyone jumped at once? | Trái Đất gần như không nhúc nhích | So sánh |
+| 20 | 58 | Mây nặng bao nhiêu | How heavy is a cloud? | Khoảng 500 tấn, bằng 100 con voi | Bầu trời |
+| 20 | 59 | Mặt Trăng đang đi xa | The Moon is leaving us. | 3,8 cm mỗi năm | Vũ trụ |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

@@ -1,0 +1,47 @@
+{
+ "duration": 18.78,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Jump. How high do you go?",
+   "start": 0.15,
+   "end": 1.577
+  },
+  {
+   "id": "earth",
+   "text": "On Earth, about half a metre.",
+   "start": 1.977,
+   "end": 3.439
+  },
+  {
+   "id": "moon",
+   "text": "On the Moon, three metres. And you stay up for almost four seconds.",
+   "start": 3.839,
+   "end": 7.652
+  },
+  {
+   "id": "pluto",
+   "text": "On Pluto, you'd clear a house.",
+   "start": 8.052,
+   "end": 9.663
+  },
+  {
+   "id": "jup",
+   "text": "With Jupiter's gravity? Not even twenty centimetres.",
+   "start": 10.063,
+   "end": 13.223
+  },
+  {
+   "id": "comet",
+   "text": "But on this comet, you jump, and you never come down.",
+   "start": 13.623,
+   "end": 16.543
+  },
+  {
+   "id": "loop",
+   "text": "So be careful where you jump.",
+   "start": 16.943,
+   "end": 18.43
+  }
+ ]
+}

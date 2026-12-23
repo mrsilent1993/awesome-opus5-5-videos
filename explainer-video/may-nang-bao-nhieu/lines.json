@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "How much does a cloud weigh?",
+   0.4
+  ],
+  [
+   "ton",
+   "A small one, a kilometre wide, holds about 500 tonnes of water. That's a hundred elephants, over your head.",
+   0.4
+  ],
+  [
+   "why",
+   "So why doesn't it fall?",
+   0.4
+  ],
+  [
+   "drop",
+   "Because the drops are tiny. Thinner than a hair. They sink so slowly that rising air holds them up.",
+   0.4
+  ],
+  [
+   "join",
+   "But when millions of them join together, they do fall. That's rain.",
+   0.4
+  ],
+  [
+   "loop",
+   "So look up. How heavy is that one?",
+   0.35
+  ]
+ ]
+}

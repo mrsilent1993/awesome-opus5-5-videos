@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Squeeze Earth's whole history into one day.",
+   0.4
+  ],
+  [
+   "mid",
+   "Midnight. A ball of lava.",
+   0.4
+  ],
+  [
+   "life",
+   "Around four in the morning, life begins. Then, for most of the day, it's just slime.",
+   0.4
+  ],
+  [
+   "ani",
+   "At nine at night, the sea fills with animals.",
+   0.4
+  ],
+  [
+   "dino",
+   "Dinosaurs show up at a quarter to eleven. At 11:39, they're gone.",
+   0.4
+  ],
+  [
+   "hum",
+   "And humans? The last six seconds.",
+   0.4
+  ],
+  [
+   "loop",
+   "Tick. Tick. Midnight.",
+   0.35
+  ]
+ ]
+}

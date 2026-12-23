@@ -1,0 +1,78 @@
+X:1
+T:The tallest one
+M:4/4
+L:1/8
+Q:1/4=112
+K:A
+V:LD inst=horn role=melody gain=0.95
+[M:11/8] !mark:hook! !mf! a2e'2 e'2b'2 a2e'  |
+[M:22/8] !mark:mk! !mf! d'2a'2f''3d'' a2e'2c''3a' e'2b'2g''2  |
+[M:24/8] !mark:drain! !f! f'2c''2a''3f'' d'2a'2f''3d'' a2e'2c''3a'  |
+[M:20/8] !mark:chim! !mf! f'2c''2 c'2g'2 d'2a'2 e'2b'2 f'2c''2  |
+[M:21/8] !mark:fat! !mf! d'2a'2 a2e'2 f'2c''2 e'2b'2 d'2a'2f''  |
+[M:7/8] !mark:loop! !mf! d'2a'2 a2e'  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=marimba gain=0.75
+[M:11/8] !mf! Acec egbg Ace  |
+[M:22/8] !mf! dfafd'afa Acecaece egbge'b  |
+[M:24/8] !f! fac'af'c'ac' dfafd'afa Acecaece  |
+[M:20/8] !mf! fac'a cege dfaf egbg fac'a  |
+[M:21/8] !mf! dfaf Acec fac'a egbg dfafd'  |
+[M:7/8] !mf! dfaf Ace  |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:11/8] !mf! A,2E2 E2B2 A,2z  |
+[M:22/8] z22 |
+[M:24/8] z24 |
+[M:20/8] !mf! F2c2 C2G2 D2A2 E2B2 F2c2  |
+[M:21/8] !mf! D2A2 A,2E2 F2c2 E2B2 D2A2z  |
+[M:7/8] !mf! D2A2 A,2z  |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:11/8] !mf! [A,CE]4 [EGB]4 [A,CE]3  |
+[M:22/8] !mf! [DFA]8 [A,CE]8 [EGB]6  |
+[M:24/8] !f! [FAc]8 [DFA]8 [A,CE]8  |
+[M:20/8] !mf! [FAc]4 [CEG]4 [DFA]4 [EGB]4 [FAc]4  |
+[M:21/8] !mf! [DFA]4 [A,CE]4 [FAc]4 [EGB]4 [DFA]5  |
+[M:7/8] !mf! [DFA]4 [A,CE]3  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:11/8] z11 |
+[M:22/8] z22 |
+[M:24/8] z24 |
+[M:20/8] z20 |
+[M:21/8] z21 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:11/8] z11 |
+[M:22/8] !mf! D8 A,8 E6  |
+[M:24/8] !f! F8 D8 A,8  |
+[M:20/8] z20 |
+[M:21/8] z21 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:11/8] z11 |
+[M:22/8] !mf! a'' z d''' z f''' z d''' z e'' z a'' z c''' z a'' z b'' z e''' z g''' z  |
+[M:24/8] z24 |
+[M:20/8] z20 |
+[M:21/8] z21 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:11/8] !mf! A,,4 E,4 A,,3  |
+[M:22/8] !mf! D,8 A,,8 E,6  |
+[M:24/8] !f! F,8 D,8 A,,8  |
+[M:20/8] !mf! F,4 C,4 D,4 E,4 F,4  |
+[M:21/8] !mf! D,4 A,,4 F,4 E,4 D,5  |
+[M:7/8] !mf! D,4 A,,3  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:11/8] !mf! C,,4 C,,4 C,,3  |
+[M:22/8] z22 |
+[M:24/8] !f! C,,4C,,4 C,,4C,,4 C,,4C,,4  |
+[M:20/8] !mf! C,,4 C,,4 C,,4 C,,4 C,,4  |
+[M:21/8] !mf! C,,4 C,,4 C,,4 C,,4 C,,5  |
+[M:7/8] !mf! C,,4 C,,3  |
+[M:8/8] z8 |

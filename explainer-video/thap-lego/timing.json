@@ -1,0 +1,41 @@
+{
+ "duration": 22.276,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How tall can a toy brick tower get?",
+   "start": 0.15,
+   "end": 1.988
+  },
+  {
+   "id": "one",
+   "text": "One small brick can carry 432 kilograms. That's a horse.",
+   "start": 2.388,
+   "end": 6.703
+  },
+  {
+   "id": "burj",
+   "text": "At a hundred thousand bricks, you pass the tallest building on Earth.",
+   "start": 7.103,
+   "end": 10.761
+  },
+  {
+   "id": "top",
+   "text": "At 375,000, three and a half kilometres up, the bottom brick gives in.",
+   "start": 11.161,
+   "end": 16.511
+  },
+  {
+   "id": "bend",
+   "text": "But in real life, it would bend and fall long before that.",
+   "start": 16.911,
+   "end": 20.096
+  },
+  {
+   "id": "loop",
+   "text": "So, how tall is yours?",
+   "start": 20.496,
+   "end": 21.926
+  }
+ ]
+}

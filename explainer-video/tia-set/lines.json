@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Lightning is only about as wide as your thumb.",
+   0.4
+  ],
+  [
+   "hot",
+   "But it's five times hotter than the surface of the Sun.",
+   0.4
+  ],
+  [
+   "boom",
+   "The air around it explodes. That's thunder.",
+   0.4
+  ],
+  [
+   "count",
+   "Light reaches you instantly. Sound needs three seconds for every kilometre. So count. Nine seconds? Three kilometres away.",
+   0.4
+  ],
+  [
+   "many",
+   "And around the world, lightning flashes about 45 times every second.",
+   0.4
+  ],
+  [
+   "loop",
+   "There goes another one.",
+   0.35
+  ]
+ ]
+}

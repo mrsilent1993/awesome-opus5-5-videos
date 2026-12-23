@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('trai-dat-24-gio','One day of Earth','G',124,{'hook': ('move', [1, 4]), 'mid': ('dark', [2, 5]), 'life': ('quiet', [6, 3, 4, 5]), 'ani': ('warm', [4, 1, 5]), 'dino': ('big', [6, 4, 2, 5]), 'hum': ('move', [6, 5]), 'loop': ('quiet', [5, 1])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(1, 0), (1, 1), (1, 2), (1, 3), (2, 2), (2, 1)]})

@@ -1,0 +1,41 @@
+{
+ "duration": 28.289,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Everest is not the tallest mountain on Earth.",
+   "start": 0.15,
+   "end": 2.496
+  },
+  {
+   "id": "mk",
+   "text": "This is Mauna Kea, in Hawaii. It looks smaller. Only 4,200 metres.",
+   "start": 2.896,
+   "end": 8.378
+  },
+  {
+   "id": "drain",
+   "text": "Now take away the ocean. It starts on the sea floor. More than ten thousand metres, bottom to top.",
+   "start": 8.779,
+   "end": 14.715
+  },
+  {
+   "id": "chim",
+   "text": "And the mountain closest to space? Not that one either. It's Chimborazo, in Ecuador.",
+   "start": 15.115,
+   "end": 20.191
+  },
+  {
+   "id": "fat",
+   "text": "Because the Earth is fat in the middle. So its top is two kilometres farther out than Everest's.",
+   "start": 20.591,
+   "end": 25.942
+  },
+  {
+   "id": "loop",
+   "text": "So, which one is the tallest?",
+   "start": 26.342,
+   "end": 27.939
+  }
+ ]
+}

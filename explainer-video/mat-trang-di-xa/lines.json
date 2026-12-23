@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "The Moon is leaving us.",
+   0.4
+  ],
+  [
+   "cm",
+   "Every year, it moves almost four centimetres away. About as fast as your fingernails grow.",
+   0.4
+  ],
+  [
+   "las",
+   "We know because astronauts left mirrors up there. And we still hit them with lasers.",
+   0.4
+  ],
+  [
+   "day",
+   "It's also slowing the Earth. Near the end of the dinosaurs, a day was half an hour shorter.",
+   0.4
+  ],
+  [
+   "ecl",
+   "And one day, the Moon will look too small to cover the Sun. No more total eclipses.",
+   0.4
+  ],
+  [
+   "loop",
+   "So say hello tonight, while it's close.",
+   0.35
+  ]
+ ]
+}

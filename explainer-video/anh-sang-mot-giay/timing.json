@@ -1,0 +1,47 @@
+{
+ "duration": 23.281,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How far does light get in one second?",
+   "start": 0.15,
+   "end": 1.962
+  },
+  {
+   "id": "lap",
+   "text": "Seven and a half times around the Earth. In one second.",
+   "start": 2.362,
+   "end": 5.378
+  },
+  {
+   "id": "jet",
+   "text": "A jet needs two days for one lap.",
+   "start": 5.778,
+   "end": 7.668
+  },
+  {
+   "id": "past",
+   "text": "But light still takes time. So the Moon you see is one second old. The Sun, eight minutes. The next star? Four years.",
+   "start": 8.069,
+   "end": 14.882
+  },
+  {
+   "id": "all",
+   "text": "Everything you see is the past.",
+   "start": 15.282,
+   "end": 16.898
+  },
+  {
+   "id": "scr",
+   "text": "Even this screen. By a billionth of a second.",
+   "start": 17.298,
+   "end": 20.007
+  },
+  {
+   "id": "loop",
+   "text": "Now blink. Light just went around twice.",
+   "start": 20.407,
+   "end": 22.931
+  }
+ ]
+}

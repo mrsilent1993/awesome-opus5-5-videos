@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Saturn's rings are thinner than paper.",
+   0.4
+  ],
+  [
+   "wide",
+   "They're about 270,000 kilometres across. That's most of the way to the Moon.",
+   0.4
+  ],
+  [
+   "thin",
+   "But only about ten metres thick, in most places.",
+   0.4
+  ],
+  [
+   "pap",
+   "So shrink them to the thickness of paper. The sheet would still be almost three kilometres wide.",
+   0.4
+  ],
+  [
+   "ice",
+   "And they're not solid. They're billions of pieces of ice. Some like sand. Some like houses.",
+   0.4
+  ],
+  [
+   "gone",
+   "Slowly, they're raining down onto Saturn.",
+   0.4
+  ],
+  [
+   "loop",
+   "So look while you can.",
+   0.35
+  ]
+ ]
+}

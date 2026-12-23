@@ -1,0 +1,47 @@
+{
+ "duration": 25.157,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The Sun is losing weight.",
+   "start": 0.15,
+   "end": 1.44
+  },
+  {
+   "id": "sec",
+   "text": "Every second, it loses four million tonnes. That's about 400 Eiffel Towers.",
+   "start": 1.84,
+   "end": 6.962
+  },
+  {
+   "id": "light",
+   "text": "All of it turns into sunlight.",
+   "start": 7.362,
+   "end": 8.787
+  },
+  {
+   "id": "face",
+   "text": "So the warmth on your face used to be a piece of the Sun.",
+   "start": 9.187,
+   "end": 12.37
+  },
+  {
+   "id": "life",
+   "text": "Worried? In four and a half billion years, it has lost less than one part in a thousand.",
+   "start": 12.77,
+   "end": 17.593
+  },
+  {
+   "id": "drift",
+   "text": "And as it gets lighter, the Earth drifts away. About one and a half centimetres a year.",
+   "start": 17.993,
+   "end": 22.73
+  },
+  {
+   "id": "loop",
+   "text": "And there go another four million.",
+   "start": 23.13,
+   "end": 24.807
+  }
+ ]
+}

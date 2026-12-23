@@ -1,0 +1,41 @@
+{
+ "duration": 21.53,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Drop a coin off the Empire State Building. Is it deadly?",
+   "start": 0.15,
+   "end": 3.557
+  },
+  {
+   "id": "vac",
+   "text": "With no air, it would hit at 300 kilometres an hour.",
+   "start": 3.957,
+   "end": 7.268
+  },
+  {
+   "id": "air",
+   "text": "But after about fifteen metres, the air stops it speeding up. It just flutters down. At about forty.",
+   "start": 7.668,
+   "end": 13.622
+  },
+  {
+   "id": "head",
+   "text": "On your head, that's a flick.",
+   "start": 14.022,
+   "end": 15.363
+  },
+  {
+   "id": "pen",
+   "text": "But a pen? A pen can fall like an arrow. That could really hurt.",
+   "start": 15.763,
+   "end": 19.152
+  },
+  {
+   "id": "loop",
+   "text": "So keep your pens in your pocket.",
+   "start": 19.552,
+   "end": 21.18
+  }
+ ]
+}

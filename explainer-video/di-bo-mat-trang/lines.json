@@ -1,0 +1,46 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "What if you walked to the Moon?",
+   0.4
+  ],
+  [
+   "rule",
+   "No sleep. No breaks. Five kilometres an hour.",
+   0.4
+  ],
+  [
+   "day",
+   "After one day, you're already in space.",
+   0.4
+  ],
+  [
+   "iss",
+   "Day four, you pass the space station.",
+   0.4
+  ],
+  [
+   "sat",
+   "Month ten, the TV satellites.",
+   0.4
+  ],
+  [
+   "noth",
+   "And then, eight years of nothing.",
+   0.4
+  ],
+  [
+   "arr",
+   "You arrive after almost nine years. Apollo took three days.",
+   0.4
+  ],
+  [
+   "loop",
+   "So bring good shoes.",
+   0.35
+  ]
+ ]
+}

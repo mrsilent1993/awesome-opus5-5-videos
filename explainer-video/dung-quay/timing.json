@@ -1,0 +1,47 @@
+{
+ "duration": 25.358,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if the Earth stopped spinning, right now?",
+   "start": 0.15,
+   "end": 2.175
+  },
+  {
+   "id": "you",
+   "text": "You wouldn't stop. At the equator, you'd fly east at 1,670 kilometres an hour.",
+   "start": 2.575,
+   "end": 8.634
+  },
+  {
+   "id": "all",
+   "text": "So would every car. Every house. And the whole ocean.",
+   "start": 9.034,
+   "end": 12.0
+  },
+  {
+   "id": "wind",
+   "text": "The wind alone would beat any hurricane.",
+   "start": 12.4,
+   "end": 14.456
+  },
+  {
+   "id": "slow",
+   "text": "And if it stopped slowly? One day would last a year. Six months of sun. Six months of night.",
+   "start": 14.856,
+   "end": 20.229
+  },
+  {
+   "id": "good",
+   "text": "Good news. Nothing we know of could stop it.",
+   "start": 20.629,
+   "end": 22.935
+  },
+  {
+   "id": "loop",
+   "text": "So relax. It's still spinning.",
+   "start": 23.335,
+   "end": 25.008
+  }
+ ]
+}

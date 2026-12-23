@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Jump. How high do you go?",
+   0.4
+  ],
+  [
+   "earth",
+   "On Earth, about half a metre.",
+   0.4
+  ],
+  [
+   "moon",
+   "On the Moon, three metres. And you stay up for almost four seconds.",
+   0.4
+  ],
+  [
+   "pluto",
+   "On Pluto, you'd clear a house.",
+   0.4
+  ],
+  [
+   "jup",
+   "With Jupiter's gravity? Not even twenty centimetres.",
+   0.4
+  ],
+  [
+   "comet",
+   "But on this comet, you jump, and you never come down.",
+   0.4
+  ],
+  [
+   "loop",
+   "So be careful where you jump.",
+   0.35
+  ]
+ ]
+}

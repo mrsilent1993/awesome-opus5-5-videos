@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Which is more? Sand on every beach, or stars in space?",
+   0.4
+  ],
+  [
+   "eye",
+   "On a dark night, you can see a few thousand stars. That's one pinch of sand.",
+   0.4
+  ],
+  [
+   "gal",
+   "But our galaxy has over a hundred billion.",
+   0.4
+  ],
+  [
+   "uni",
+   "And there are hundreds of billions of galaxies.",
+   0.4
+  ],
+  [
+   "win",
+   "So the best guess? Stars win. Maybe ten for every single grain.",
+   0.4
+  ],
+  [
+   "loop",
+   "Now go pick up some sand.",
+   0.35
+  ]
+ ]
+}

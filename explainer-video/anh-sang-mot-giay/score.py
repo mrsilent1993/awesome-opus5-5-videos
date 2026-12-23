@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('anh-sang-mot-giay','One light second','F#m',120,{'hook': ('quiet', [1, 6]), 'lap': ('big', [1, 6, 3]), 'jet': ('move', [4, 5]), 'past': ('warm', [6, 3, 4, 1, 6, 5]), 'all': ('quiet', [4, 1]), 'scr': ('move', [6, 7]), 'loop': ('big', [1, 6])},**{'lead': 'violins', 'ost': 'glock', 'motif': [(1, 3), (1, 2), (1, 1), (1, 2), (1, 0), (3, 2)]})

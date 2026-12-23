@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "What if there was no air to slow the rain?",
+   0.4
+  ],
+  [
+   "fast",
+   "A drop from two kilometres up would hit you at 700 kilometres an hour.",
+   0.4
+  ],
+  [
+   "real",
+   "Real rain? About thirty.",
+   0.4
+  ],
+  [
+   "air",
+   "The faster it falls, the harder the air pushes back.",
+   0.4
+  ],
+  [
+   "bun",
+   "And that push squashes it. So a big raindrop looks like a burger bun, not a tear.",
+   0.4
+  ],
+  [
+   "pop",
+   "Any bigger, and it bursts.",
+   0.4
+  ],
+  [
+   "loop",
+   "So thank the air. And enjoy the rain.",
+   0.35
+  ]
+ ]
+}

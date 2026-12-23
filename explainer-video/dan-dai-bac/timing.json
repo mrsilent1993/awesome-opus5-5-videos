@@ -1,0 +1,47 @@
+{
+ "duration": 26.036,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Can a cannonball go around the whole world?",
+   "start": 0.15,
+   "end": 2.416
+  },
+  {
+   "id": "slow",
+   "text": "Fire it from a very tall mountain. Too slow, and it falls.",
+   "start": 2.816,
+   "end": 6.338
+  },
+  {
+   "id": "mid",
+   "text": "Faster, and it lands in another country.",
+   "start": 6.738,
+   "end": 8.906
+  },
+  {
+   "id": "orb",
+   "text": "But at 28,000 kilometres an hour, the ground curves away as fast as the ball falls. It never lands.",
+   "start": 9.306,
+   "end": 16.278
+  },
+  {
+   "id": "back",
+   "text": "And ninety minutes later, it comes back from behind.",
+   "start": 16.678,
+   "end": 19.44
+  },
+  {
+   "id": "sat",
+   "text": "That's all a satellite is. Newton worked it out over 300 years ago.",
+   "start": 19.84,
+   "end": 24.202
+  },
+  {
+   "id": "loop",
+   "text": "So, ready? Duck!",
+   "start": 24.602,
+   "end": 25.686
+  }
+ ]
+}

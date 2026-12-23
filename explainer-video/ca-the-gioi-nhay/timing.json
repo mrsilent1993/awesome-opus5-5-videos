@@ -1,0 +1,47 @@
+{
+ "duration": 21.102,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if everyone on Earth jumped at the same time?",
+   "start": 0.15,
+   "end": 2.676
+  },
+  {
+   "id": "fit",
+   "text": "Standing shoulder to shoulder, all eight billion of us would fit in a city like London.",
+   "start": 3.076,
+   "end": 7.835
+  },
+  {
+   "id": "jump",
+   "text": "Three. Two. One. Jump!",
+   "start": 8.235,
+   "end": 9.556
+  },
+  {
+   "id": "move",
+   "text": "The Earth does move. But by far less than the width of an atom.",
+   "start": 9.956,
+   "end": 13.53
+  },
+  {
+   "id": "why",
+   "text": "Because it weighs ten trillion times more than all of us.",
+   "start": 13.93,
+   "end": 16.829
+  },
+  {
+   "id": "land",
+   "text": "Then we land, and it moves right back.",
+   "start": 17.229,
+   "end": 19.212
+  },
+  {
+   "id": "loop",
+   "text": "Nice try. Again?",
+   "start": 19.612,
+   "end": 20.752
+  }
+ ]
+}

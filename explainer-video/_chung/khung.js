@@ -1,7 +1,7 @@
 // khung.js: the set-up every new film shares. const F=await khung(caps,{fov}); then F.look(...), F.cnt(...), F.flash(...), F.lab(...), F.run(frame).
 import * as T from "three";import{RoomEnvironment}from"three/addons/environments/RoomEnvironment.js";
 import{clamp,lerp,ss,sss,rng,noiseBytes,loadFilm,hud,makeTex,kit,YEL}from"./lib.js";import{planet}from"./planet.js";const PI=Math.PI,TAU=2*PI,D2=PI/180;
-export async function khung(caps,{fov=34}={}){const film=await loadFilm(),{DUR,A,B}=film,W=1080,H=1920,TF=Math.tan(fov*PI/360),c=document.getElementById("h").getContext("2d"),U=hud(c,film,caps);
+export async function khung(caps,{fov=34}={}){caps=caps||await(await fetch("caps.json")).json();const film=await loadFilm(),{DUR,A,B}=film,W=1080,H=1920,TF=Math.tan(fov*PI/360),c=document.getElementById("h").getContext("2d"),U=hud(c,film,caps);
  const wd=(l,i)=>{const q=film.words.filter(w=>w.line===l);return q[Math.min(i,q.length-1)].start};
  const ren=new T.WebGLRenderer({canvas:document.getElementById("g"),antialias:true,preserveDrawingBuffer:true,logarithmicDepthBuffer:true});ren.setSize(W,H,false);ren.toneMapping=T.ACESFilmicToneMapping;ren.autoClear=false;ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;
  const ntex=makeTex(T,noiseBytes(512),512),K=kit(T),env=new T.PMREMGenerator(ren).fromScene(new RoomEnvironment(),.04).texture,cam=new T.PerspectiveCamera(fov,W/H,.1,1e6);

@@ -1,0 +1,41 @@
+{
+ "duration": 22.289,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This is the biggest animal we know of. Ever.",
+   "start": 0.15,
+   "end": 2.58
+  },
+  {
+   "id": "len",
+   "text": "A blue whale can be thirty metres long. That's almost three buses.",
+   "start": 2.98,
+   "end": 6.702
+  },
+  {
+   "id": "ton",
+   "text": "Its tongue alone can weigh as much as an elephant.",
+   "start": 7.102,
+   "end": 9.542
+  },
+  {
+   "id": "hrt",
+   "text": "Its heart weighs more than two grown men. And on a deep dive, it can beat just twice a minute.",
+   "start": 9.942,
+   "end": 15.245
+  },
+  {
+   "id": "eat",
+   "text": "So what does it hunt? Krill. As long as your finger. Tonnes of them, every day.",
+   "start": 15.645,
+   "end": 19.556
+  },
+  {
+   "id": "loop",
+   "text": "Shh. Wait for the next beat.",
+   "start": 19.956,
+   "end": 21.939
+  }
+ ]
+}

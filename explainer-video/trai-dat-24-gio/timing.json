@@ -1,0 +1,47 @@
+{
+ "duration": 21.336,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Squeeze Earth's whole history into one day.",
+   "start": 0.15,
+   "end": 2.367
+  },
+  {
+   "id": "mid",
+   "text": "Midnight. A ball of lava.",
+   "start": 2.767,
+   "end": 4.324
+  },
+  {
+   "id": "life",
+   "text": "Around four in the morning, life begins. Then, for most of the day, it's just slime.",
+   "start": 4.724,
+   "end": 9.358
+  },
+  {
+   "id": "ani",
+   "text": "At nine at night, the sea fills with animals.",
+   "start": 9.758,
+   "end": 12.393
+  },
+  {
+   "id": "dino",
+   "text": "Dinosaurs show up at a quarter to eleven. At 11:39, they're gone.",
+   "start": 12.793,
+   "end": 17.1
+  },
+  {
+   "id": "hum",
+   "text": "And humans? The last six seconds.",
+   "start": 17.5,
+   "end": 19.52
+  },
+  {
+   "id": "loop",
+   "text": "Tick. Tick. Midnight.",
+   "start": 19.92,
+   "end": 20.986
+  }
+ ]
+}

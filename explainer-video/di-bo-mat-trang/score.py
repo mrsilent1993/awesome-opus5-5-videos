@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('di-bo-mat-trang','Long walk','D',120,{'hook': ('move', [1, 4]), 'rule': ('move', [1, 5]), 'day': ('move', [6, 4]), 'iss': ('move', [2, 5]), 'sat': ('move', [6, 4]), 'noth': ('quiet', [6, 3]), 'arr': ('big', [4, 5, 1]), 'loop': ('move', [4, 1])},**{'lead': 'flute', 'ost': 'marimba', 'motif': [(1, 0), (1, 2), (1, 1), (1, 2), (1, 3), (1, 2), (2, 0)]})

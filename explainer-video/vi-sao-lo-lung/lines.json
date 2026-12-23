@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Why do astronauts float?",
+   0.4
+  ],
+  [
+   "grav",
+   "It's not because there's no gravity. Up there, it's still about 90 percent.",
+   0.4
+  ],
+  [
+   "lad",
+   "On a ladder that tall, you'd just stand there.",
+   0.4
+  ],
+  [
+   "fall",
+   "They float because they're falling. All the time.",
+   0.4
+  ],
+  [
+   "side",
+   "But they also fly sideways. Almost eight kilometres every second. So the ground curves away, and they keep missing it.",
+   0.4
+  ],
+  [
+   "sun",
+   "One lap takes ninety minutes. That's sixteen sunrises a day.",
+   0.4
+  ],
+  [
+   "loop",
+   "And they just keep falling.",
+   0.35
+  ]
+ ]
+}

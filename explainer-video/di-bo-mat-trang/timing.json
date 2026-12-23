@@ -1,0 +1,53 @@
+{
+ "duration": 19.803,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if you walked to the Moon?",
+   "start": 0.15,
+   "end": 1.387
+  },
+  {
+   "id": "rule",
+   "text": "No sleep. No breaks. Five kilometres an hour.",
+   "start": 1.787,
+   "end": 4.675
+  },
+  {
+   "id": "day",
+   "text": "After one day, you're already in space.",
+   "start": 5.075,
+   "end": 7.135
+  },
+  {
+   "id": "iss",
+   "text": "Day four, you pass the space station.",
+   "start": 7.535,
+   "end": 9.497
+  },
+  {
+   "id": "sat",
+   "text": "Month ten, the TV satellites.",
+   "start": 9.897,
+   "end": 11.764
+  },
+  {
+   "id": "noth",
+   "text": "And then, eight years of nothing.",
+   "start": 12.164,
+   "end": 13.704
+  },
+  {
+   "id": "arr",
+   "text": "You arrive after almost nine years. Apollo took three days.",
+   "start": 14.104,
+   "end": 17.907
+  },
+  {
+   "id": "loop",
+   "text": "So bring good shoes.",
+   "start": 18.307,
+   "end": 19.453
+  }
+ ]
+}

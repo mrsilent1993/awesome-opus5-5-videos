@@ -1,0 +1,78 @@
+X:1
+T:The biggest animal
+M:4/4
+L:1/8
+Q:1/4=96
+K:Fm
+V:LD inst=cello role=melody gain=0.95
+[M:10/8] !mark:hook! !mp! f3c' d'3a' f2  |
+[M:13/8] !mark:len! !mf! b3f' f3c' c'3g'c''  |
+[M:9/8] !mark:ton! !mf! d'3a' b3f'b'  |
+[M:18/8] !mark:hrt! z18 |
+[M:14/8] !mark:eat! !f! d'3a' b3f' f3c' c'2  |
+[M:7/8] !mark:loop! !mp! b3f' f3  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=harp gain=0.75
+[M:10/8] z10 |
+[M:13/8] !mf! Bdfd FAcA cegec'  |
+[M:9/8] !mf! dfaf Bdfdb  |
+[M:18/8] z18 |
+[M:14/8] !f! dfaf Bdfd FAcA ce  |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:10/8] z10 |
+[M:13/8] z13 |
+[M:9/8] !mf! D2A2 B,2F2z  |
+[M:18/8] z18 |
+[M:14/8] z14 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:10/8] !mp! [F,A,C]4 [DFA]4 [F,A,C]2  |
+[M:13/8] !mf! [B,DF]4 [F,A,C]4 [CEG]5  |
+[M:9/8] !mf! [DFA]4 [B,DF]5  |
+[M:18/8] !mf! [F,A,C]4 [DFA]4 [B,DF]4 [CEG]4 [F,A,C]2  |
+[M:14/8] !f! [DFA]4 [B,DF]4 [F,A,C]4 [CEG]2  |
+[M:7/8] !mp! [B,DF]4 [F,A,C]3  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:10/8] z10 |
+[M:13/8] z13 |
+[M:9/8] z9 |
+[M:18/8] !mf! [FAc]4 [dfa]4 [Bdf]4 [ceg]4 [FAc]2  |
+[M:14/8] z14 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:10/8] z10 |
+[M:13/8] !mf! B,4 F,4 C5  |
+[M:9/8] z9 |
+[M:18/8] !mf! F,4 D4 B,4 C4 F,2  |
+[M:14/8] !f! D4 B,4 F,4 C2  |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:10/8] !mp! c'' z f'' z a'' z d''' z c'' z  |
+[M:13/8] !mf! f'' z b'' z c'' z f'' z g'' z c''' z z  |
+[M:9/8] z9 |
+[M:18/8] z18 |
+[M:14/8] z14 |
+[M:7/8] !mp! f'' z b'' z c'' z z  |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:10/8] !mp! F,,4 D,4 F,,2  |
+[M:13/8] !mf! B,,4 F,,4 C,5  |
+[M:9/8] !mf! D,4 B,,5  |
+[M:18/8] !mf! F,,4 D,4 B,,4 C,4 F,,2  |
+[M:14/8] !f! D,4 B,,4 F,,4 C,2  |
+[M:7/8] !mp! B,,4 F,,3  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:10/8] z10 |
+[M:13/8] z13 |
+[M:9/8] !mf! C,,4 C,,5  |
+[M:18/8] !mf! C,,4 C,,4 C,,4 C,,4 C,,2  |
+[M:14/8] !f! C,,4 C,,4 C,,4 C,,2  |
+[M:7/8] z7 |
+[M:8/8] z8 |

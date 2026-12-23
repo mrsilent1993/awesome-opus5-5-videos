@@ -1,0 +1,47 @@
+{
+ "duration": 27.852,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This was the loudest sound in recorded history.",
+   "start": 0.15,
+   "end": 2.678
+  },
+  {
+   "id": "blow",
+   "text": "In 1883, the volcano Krakatoa blew itself apart.",
+   "start": 3.078,
+   "end": 7.976
+  },
+  {
+   "id": "ear",
+   "text": "65 kilometres away, it burst sailors' eardrums.",
+   "start": 8.376,
+   "end": 11.877
+  },
+  {
+   "id": "far",
+   "text": "And 4,800 kilometres away, people heard cannons. That's farther than New York to Los Angeles.",
+   "start": 12.277,
+   "end": 19.366
+  },
+  {
+   "id": "time",
+   "text": "The sound took four hours to get there.",
+   "start": 19.766,
+   "end": 21.751
+  },
+  {
+   "id": "lap",
+   "text": "And the shock wave circled the whole planet. More than three times.",
+   "start": 22.151,
+   "end": 25.907
+  },
+  {
+   "id": "loop",
+   "text": "And it all started here.",
+   "start": 26.307,
+   "end": 27.502
+  }
+ ]
+}

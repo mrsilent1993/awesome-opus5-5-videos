@@ -194,7 +194,7 @@ def render():
     if DEV=="POS":json.dump(allp,open(OUT+"/pos.json","w"),separators=(",",":"));print("POS",len(allp));return
     r=sc.render;r.resolution_x,r.resolution_y,r.resolution_percentage=1080,1920,PCT;r.fps=30;r.use_motion_blur=True;r.motion_blur_shutter=.4;r.use_persistent_data=True;r.image_settings.file_format="JPEG";r.image_settings.quality=96
     v=sc.view_settings;v.view_transform="AgX";v.look="AgX - Medium High Contrast";v.exposure=EXPO;sc.frame_start,sc.frame_end=0,NF
-    r.engine="CYCLES";c=sc.cycles;c.samples=SPP;c.use_adaptive_sampling=True;c.adaptive_threshold=.02;c.use_denoising=True;c.denoiser="OPENIMAGEDENOISE";c.max_bounces=10;c.transmission_bounces=8;c.transparent_max_bounces=12;c.glossy_bounces=5;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=6
+    r.engine="CYCLES";c=sc.cycles;c.samples=SPP;c.use_adaptive_sampling=True;c.adaptive_threshold=.02;c.use_denoising=True;c.denoising_prefilter="FAST";c.denoiser="OPENIMAGEDENOISE";c.max_bounces=10;c.transmission_bounces=8;c.transparent_max_bounces=12;c.glossy_bounces=5;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=6
     info={"blender":bpy.app.version_string,"device":DEV}
     if DEV=="CPU":n=int(os.environ.get("THREADS","2"));r.threads_mode="FIXED" if n else "AUTO";r.threads=n or 1
     else:

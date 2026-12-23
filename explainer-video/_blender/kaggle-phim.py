@@ -10,7 +10,8 @@ open(T+"/film.py","w").write(@SCENE@);F=T+"/f"
 def go(a,step,dev,gpu,frames=""):
     return subprocess.Popen(f"timeout {ARG['limit']} {B} -b --factory-startup -P {T}/film.py -- {F} {a} {step} {ARG['spp']} {ARG['pct']} {dev} {frames} > {T}/l{a} 2>&1",shell=True,env=dict(os.environ,CUDA_VISIBLE_DEVICES=str(gpu),THREADS="0"))
 def end(P):
-    for p in P:p.wait()
+    while any(p.poll() is None for p in P):
+        time.sleep(30);print(round(time.time()-T0),"s",[(open(l).read().split("FRAME ")[-1].split("\n")[0]) for l in sorted(glob.glob(T+"/l*"))],len(glob.glob(F+"/*.jpg")),flush=True)
     for l in sorted(glob.glob(T+"/l*")):print(l,open(l).read()[-700:],flush=True)
 fr=ARG.get("frames","");s0,st=ARG.get("start",0),ARG.get("step",1)
 if g:

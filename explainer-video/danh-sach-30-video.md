@@ -103,7 +103,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 31 | 93 | Mười sáu lần bình minh (ĐÃ XONG) | On this ship, the sun rises 16 times a day. | Một vòng Trái Đất 90 phút | Vũ trụ |
 | 31 | 94 | Chuồn chuồn khổng lồ (ĐÃ XONG) | Dragonflies used to be this big. | Sải cánh 70 cm, trước cả khủng long | Mặt đất |
 | 32 | 95 | Mặt Trời gào thét (ĐÃ XONG) | The Sun is screaming. You just can't hear it. | Tắt Mặt Trời, tiếng còn vang 14 năm | Vũ trụ |
-| 32 | 96 | Con chim bay cao nhất | This bird hit a plane. At 11,300 metres. | Cao hơn Everest hơn 2 km | Bầu trời |
+| 32 | 96 | Con chim bay cao nhất (ĐÃ XONG) | This bird hit a plane. At 11,300 metres. | Cao hơn Everest hơn 2 km | Bầu trời |
 | 32 | 97 | Ánh nắng 170.000 năm tuổi | The sunlight on your face is about 170,000 years old. | Ra khỏi Mặt Trời rồi chỉ mất 8 phút | Vũ trụ |
 | 33 | 98 | Yellowstone | Under this pretty pool sleeps a giant volcano. | Lần phun lớn nhất gấp 2.000 lần St. Helens | Lòng đất |
 | 33 | 99 | Ta nhìn được bao xa | How far can we see? | 46 tỉ năm ánh sáng mọi hướng | Vũ trụ |

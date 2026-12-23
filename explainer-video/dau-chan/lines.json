@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "How long will this footprint last?",
+   0.4
+  ],
+  [
+   "beach",
+   "On a beach? Until the next wave.",
+   0.4
+  ],
+  [
+   "moon",
+   "But this one is on the Moon. No wind. No rain. No waves.",
+   0.4
+  ],
+  [
+   "rock",
+   "Only tiny space rocks, that slowly stir the dust.",
+   0.4
+  ],
+  [
+   "time",
+   "We used to think it would last for millions of years. Now, scientists think tens of thousands.",
+   0.4
+  ],
+  [
+   "men",
+   "So far, only twelve people have ever walked here. The last one left in 1972.",
+   0.4
+  ],
+  [
+   "loop",
+   "So who's next?",
+   0.35
+  ]
+ ]
+}

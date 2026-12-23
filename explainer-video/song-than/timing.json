@@ -1,0 +1,47 @@
+{
+ "duration": 28.669,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This wave reached higher than the Empire State Building.",
+   "start": 0.15,
+   "end": 3.034
+  },
+  {
+   "id": "shake",
+   "text": "In 1958, a huge earthquake shook a bay in Alaska.",
+   "start": 3.434,
+   "end": 7.401
+  },
+  {
+   "id": "rock",
+   "text": "Thirty million cubic metres of rock fell into the water.",
+   "start": 7.801,
+   "end": 10.991
+  },
+  {
+   "id": "wave",
+   "text": "The splash ran 524 metres up the other side. It ripped out every tree.",
+   "start": 11.391,
+   "end": 16.404
+  },
+  {
+   "id": "boat",
+   "text": "A father and his son were in this small boat. The wave carried them over the treetops. And they survived.",
+   "start": 16.804,
+   "end": 22.793
+  },
+  {
+   "id": "line",
+   "text": "Today, you can still see the line, where the old forest stops.",
+   "start": 23.193,
+   "end": 26.55
+  },
+  {
+   "id": "loop",
+   "text": "And the bay is quiet again.",
+   "start": 26.95,
+   "end": 28.319
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Blink. You just missed a lot.",
+   0.4
+  ],
+  [
+   "third",
+   "That took about a third of a second.",
+   0.4
+  ],
+  [
+   "hum",
+   "A hummingbird flapped its wings 15 times.",
+   0.4
+  ],
+  [
+   "iss",
+   "The space station flew two and a half kilometres.",
+   0.4
+  ],
+  [
+   "sun",
+   "The Earth moved ten kilometres around the Sun.",
+   0.4
+  ],
+  [
+   "light",
+   "And light could have circled the world twice.",
+   0.4
+  ],
+  [
+   "day",
+   "Add up all your blinks, and your eyes are closed for about an hour a day. While you're awake.",
+   0.4
+  ],
+  [
+   "loop",
+   "Wait. Did you blink again?",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,78 @@
+X:1
+T:Fastest
+M:4/4
+L:1/8
+Q:1/4=138
+K:Em
+V:LD inst=violins role=melody gain=0.95
+[M:15/8] !mark:hook! !mf! eebg'e'2bg c'c'g'e''c''2g'  |
+[M:17/8] !mark:man! !mf! eebg'e'2bg aae'c''a'2e'c'a  |
+[M:11/8] !mark:chee! !f! c'c'g'e'' bbf'd'' c'c'g'  |
+[M:26/8] !mark:falc! !f! aae'c''a'2e'c' eebg'e'2bg c'c'g'e''c''2g'e' bb  |
+[M:42/8] !mark:mite! !f! c'c'g'e''c''2g'e' ggd'b'g'2d'b aae'c''a'2e'c' bbf'd''b'2f'd' eebg'e'2bg bb  |
+[M:13/8] !mark:loop! !mf! c'c'g'e''c''2g'e' eebg'e'  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=marimba gain=0.75
+[M:15/8] !mf! EGBGeBGB cegec'ge  |
+[M:17/8] !mf! EGBGeBGB AcecaeceA  |
+[M:11/8] !f! cege Bdfd ceg  |
+[M:26/8] !f! Acecaece EGBGeBGB cegec'geg Bd  |
+[M:42/8] !f! cegec'geg GBdBgdBd Acecaece Bdfdbfdf EGBGeBGB Bd  |
+[M:13/8] !mf! cegec'geg EGBGe  |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:15/8] !mf! E,2B,2E,2B,2 C2G2C2z  |
+[M:17/8] !mf! E,2B,2E,2B,2 A,2E2A,2E2z  |
+[M:11/8] z11 |
+[M:26/8] z26 |
+[M:42/8] z42 |
+[M:13/8] !mf! C2G2C2G2 E,2B,2z  |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:15/8] !mf! [E,G,B,]8 [CEG]7  |
+[M:17/8] !mf! [E,G,B,]8 [A,CE]9  |
+[M:11/8] !f! [CEG]4 [B,DF]4 [CEG]3  |
+[M:26/8] !f! [A,CE]8 [E,G,B,]8 [CEG]8 [B,DF]2  |
+[M:42/8] !f! [CEG]8 [G,B,D]8 [A,CE]8 [B,DF]8 [E,G,B,]8 [B,DF]2  |
+[M:13/8] !mf! [CEG]8 [E,G,B,]5  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:15/8] z15 |
+[M:17/8] z17 |
+[M:11/8] z11 |
+[M:26/8] z26 |
+[M:42/8] z42 |
+[M:13/8] z13 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:15/8] z15 |
+[M:17/8] z17 |
+[M:11/8] !f! C4 B,4 C3  |
+[M:26/8] !f! A,8 E,8 C8 B,2  |
+[M:42/8] !f! C8 G,8 A,8 B,8 E,8 B,2  |
+[M:13/8] z13 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:15/8] z15 |
+[M:17/8] z17 |
+[M:11/8] z11 |
+[M:26/8] z26 |
+[M:42/8] z42 |
+[M:13/8] z13 |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:15/8] !mf! E,,8 C,7  |
+[M:17/8] !mf! E,,8 A,,9  |
+[M:11/8] !f! C,4 B,,4 C,3  |
+[M:26/8] !f! A,,8 E,,8 C,8 B,,2  |
+[M:42/8] !f! C,8 G,,8 A,,8 B,,8 E,,8 B,,2  |
+[M:13/8] !mf! C,8 E,,5  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:15/8] !mf! C,,8 C,,7  |
+[M:17/8] !mf! C,,8 C,,9  |
+[M:11/8] !f! C,,4 C,,4 C,,3  |
+[M:26/8] !f! C,,4C,,4 C,,4C,,4 C,,4C,,4 C,,2  |
+[M:42/8] !f! C,,4C,,4 C,,4C,,4 C,,4C,,4 C,,4C,,4 C,,4C,,4 C,,2  |
+[M:13/8] !mf! C,,8 C,,5  |
+[M:8/8] z8 |

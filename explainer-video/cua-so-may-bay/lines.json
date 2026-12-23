@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Why do plane windows have round corners?",
+   0.4
+  ],
+  [
+   "air",
+   "Up high, the air inside pushes out. About half a tonne, on every window.",
+   0.4
+  ],
+  [
+   "sq",
+   "With square corners, that force piles up in the corners.",
+   0.4
+  ],
+  [
+   "com",
+   "In 1954, two Comet jets broke apart in the sky. The cracks had started at corners cut in the metal.",
+   0.4
+  ],
+  [
+   "rnd",
+   "On a round shape, the force flows smoothly around.",
+   0.4
+  ],
+  [
+   "hole",
+   "And that tiny hole? It lets the strong outer window take the pressure. And it stops the fog.",
+   0.4
+  ],
+  [
+   "loop",
+   "Next flight, look for it.",
+   0.35
+  ]
+ ]
+}

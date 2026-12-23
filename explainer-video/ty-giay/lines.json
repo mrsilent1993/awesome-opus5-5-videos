@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "A million seconds is eleven days. So how long is a billion?",
+   0.4
+  ],
+  [
+   "yr",
+   "Almost 32 years.",
+   0.4
+  ],
+  [
+   "life",
+   "A long human life is only two and a half billion seconds.",
+   0.4
+  ],
+  [
+   "tri",
+   "And a trillion? Almost 32,000 years. Back then, there were no cities. No farms. People were painting caves.",
+   0.4
+  ],
+  [
+   "rich",
+   "So a million, a billion, and a trillion are not even close.",
+   0.4
+  ],
+  [
+   "loop",
+   "And you just spent about twenty.",
+   0.35
+  ]
+ ]
+}

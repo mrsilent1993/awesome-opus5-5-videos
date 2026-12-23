@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Your heart will beat about two and a half billion times.",
+   0.4
+  ],
+  [
+   "day",
+   "That's a hundred thousand beats a day. With no days off.",
+   0.4
+  ],
+  [
+   "min",
+   "Every minute, it pumps about five litres. That's all the blood you have.",
+   0.4
+  ],
+  [
+   "bath",
+   "In one day, that's about fifty bathtubs.",
+   0.4
+  ],
+  [
+   "pool",
+   "In a lifetime? More than 70 Olympic swimming pools.",
+   0.4
+  ],
+  [
+   "mam",
+   "Most mammals, from mice to elephants, get about one billion beats. We get more than twice that.",
+   0.4
+  ],
+  [
+   "loop",
+   "And you just used about thirty.",
+   0.35
+  ]
+ ]
+}

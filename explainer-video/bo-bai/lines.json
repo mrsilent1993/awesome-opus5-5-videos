@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Shuffle a deck of cards. That order has probably never existed before.",
+   0.4
+  ],
+  [
+   "num",
+   "There are only 52 cards. But the number of ways to order them has 68 digits.",
+   0.4
+  ],
+  [
+   "atom",
+   "That's more than all the atoms in the Earth.",
+   0.4
+  ],
+  [
+   "time",
+   "Imagine all eight billion of us, shuffling once every second, since the Big Bang.",
+   0.4
+  ],
+  [
+   "none",
+   "We still would have seen almost none of them.",
+   0.4
+  ],
+  [
+   "loop",
+   "So shuffle again. You just made history.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "On this planet, a day is longer than a year.",
+   0.4
+  ],
+  [
+   "day",
+   "It's Venus. It goes around the Sun in 225 Earth days. But it needs 243 to spin just once.",
+   0.4
+  ],
+  [
+   "back",
+   "And it spins backwards. So the Sun rises in the west.",
+   0.4
+  ],
+  [
+   "hot",
+   "It's 465 degrees. Hot enough to melt lead.",
+   0.4
+  ],
+  [
+   "pres",
+   "The air pushes down like 900 metres of ocean.",
+   0.4
+  ],
+  [
+   "prob",
+   "The toughest lander survived about two hours.",
+   0.4
+  ],
+  [
+   "loop",
+   "So nobody has ever seen a whole day there.",
+   0.35
+  ]
+ ]
+}

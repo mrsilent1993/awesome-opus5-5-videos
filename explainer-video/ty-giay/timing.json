@@ -1,0 +1,41 @@
+{
+ "duration": 23.225,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A million seconds is eleven days. So how long is a billion?",
+   "start": 0.15,
+   "end": 3.845
+  },
+  {
+   "id": "yr",
+   "text": "Almost 32 years.",
+   "start": 4.245,
+   "end": 5.655
+  },
+  {
+   "id": "life",
+   "text": "A long human life is only two and a half billion seconds.",
+   "start": 6.055,
+   "end": 9.51
+  },
+  {
+   "id": "tri",
+   "text": "And a trillion? Almost 32,000 years. Back then, there were no cities. No farms. People were painting caves.",
+   "start": 9.91,
+   "end": 17.097
+  },
+  {
+   "id": "rich",
+   "text": "So a million, a billion, and a trillion are not even close.",
+   "start": 17.497,
+   "end": 21.027
+  },
+  {
+   "id": "loop",
+   "text": "And you just spent about twenty.",
+   "start": 21.427,
+   "end": 22.875
+  }
+ ]
+}

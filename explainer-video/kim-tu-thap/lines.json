@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Cleopatra lived closer to the Moon landing than to the building of this pyramid.",
+   0.4
+  ],
+  [
+   "blk",
+   "It has over two million blocks. To finish in 20 years, they had to place one every five minutes. Day and night.",
+   0.4
+  ],
+  [
+   "tall",
+   "For 3,800 years, nothing we built was taller.",
+   0.4
+  ],
+  [
+   "wht",
+   "And it used to be white. Smooth, shining limestone.",
+   0.4
+  ],
+  [
+   "mam",
+   "When it was new, there were still mammoths alive.",
+   0.4
+  ],
+  [
+   "loop",
+   "To Cleopatra, it was already ancient.",
+   0.35
+  ]
+ ]
+}

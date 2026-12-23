@@ -1,0 +1,41 @@
+{
+ "duration": 28.397,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The Moon is narrower than Australia.",
+   "start": 0.15,
+   "end": 1.939
+  },
+  {
+   "id": "wid",
+   "text": "It's about 3,500 kilometres across. Australia is about 4,000.",
+   "start": 2.339,
+   "end": 8.002
+  },
+  {
+   "id": "peel",
+   "text": "But peel the Moon, and lay it flat? You could cover Australia almost five times.",
+   "start": 8.402,
+   "end": 13.324
+  },
+  {
+   "id": "far",
+   "text": "It looks close. But you could fit thirty Earths in between.",
+   "start": 13.724,
+   "end": 16.868
+  },
+  {
+   "id": "sun",
+   "text": "And the Sun is 400 times wider. But it's also 400 times farther away. So in our sky, they look the same size.",
+   "start": 17.268,
+   "end": 25.529
+  },
+  {
+   "id": "loop",
+   "text": "That's why this small Moon can hide the Sun.",
+   "start": 25.929,
+   "end": 28.047
+  }
+ ]
+}

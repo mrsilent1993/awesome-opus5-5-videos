@@ -1,0 +1,47 @@
+{
+ "duration": 24.553,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The tallest tree on Earth started as a seed this small.",
+   "start": 0.15,
+   "end": 2.914
+  },
+  {
+   "id": "tall",
+   "text": "Its name is Hyperion. It's 116 metres tall.",
+   "start": 3.314,
+   "end": 6.975
+  },
+  {
+   "id": "lib",
+   "text": "That's taller than the Statue of Liberty.",
+   "start": 7.375,
+   "end": 9.283
+  },
+  {
+   "id": "age",
+   "text": "It was already growing before Columbus crossed the ocean.",
+   "start": 9.683,
+   "end": 12.589
+  },
+  {
+   "id": "water",
+   "text": "And it lifts water all the way to the top. With no pump. The leaves pull it up, as they dry in the Sun.",
+   "start": 12.989,
+   "end": 19.055
+  },
+  {
+   "id": "close",
+   "text": "You can't visit it. Too many people were hurting its roots.",
+   "start": 19.455,
+   "end": 22.462
+  },
+  {
+   "id": "loop",
+   "text": "And it all began right here.",
+   "start": 22.862,
+   "end": 24.203
+  }
+ ]
+}

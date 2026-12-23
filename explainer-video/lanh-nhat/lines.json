@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "How cold can it get?",
+   0.4
+  ],
+  [
+   "home",
+   "Your freezer is minus 18. Antarctica once hit minus 89.",
+   0.4
+  ],
+  [
+   "moon",
+   "A dark crater on the Moon? Minus 249.",
+   0.4
+  ],
+  [
+   "neb",
+   "And this nebula is the coldest natural place we know. Just one degree above the limit.",
+   0.4
+  ],
+  [
+   "lim",
+   "Because there is a limit. Minus 273. Absolute zero. Where atoms almost stop moving.",
+   0.4
+  ],
+  [
+   "lab",
+   "In space, scientists got within ten trillionths of a degree. But nobody can ever reach it.",
+   0.4
+  ],
+  [
+   "loop",
+   "So, is your freezer still cold?",
+   0.35
+  ]
+ ]
+}

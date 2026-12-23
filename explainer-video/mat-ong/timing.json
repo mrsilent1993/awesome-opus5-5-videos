@@ -1,0 +1,41 @@
+{
+ "duration": 24.355,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This teaspoon of honey is the life's work of twelve bees.",
+   "start": 0.15,
+   "end": 3.459
+  },
+  {
+   "id": "bee",
+   "text": "In her whole life, one worker bee makes just a twelfth of a teaspoon.",
+   "start": 3.859,
+   "end": 7.687
+  },
+  {
+   "id": "jar",
+   "text": "One big jar takes two million flowers. And 90,000 kilometres of flying. That's twice around the world.",
+   "start": 8.087,
+   "end": 15.07
+  },
+  {
+   "id": "wing",
+   "text": "Her wings beat over 200 times a second.",
+   "start": 15.47,
+   "end": 18.051
+  },
+  {
+   "id": "dance",
+   "text": "And when she finds good flowers, she dances, to show her sisters the way.",
+   "start": 18.451,
+   "end": 22.405
+  },
+  {
+   "id": "loop",
+   "text": "So don't waste a drop.",
+   "start": 22.805,
+   "end": 24.005
+  }
+ ]
+}

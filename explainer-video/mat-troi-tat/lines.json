@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "What if the Sun went out, right now?",
+   0.4
+  ],
+  [
+   "eight",
+   "For eight minutes, you wouldn't notice. That's how old sunlight is.",
+   0.4
+  ],
+  [
+   "dark",
+   "Then, darkness. And the Moon disappears too.",
+   0.4
+  ],
+  [
+   "week",
+   "After about a week, the world drops below freezing.",
+   0.4
+  ],
+  [
+   "year",
+   "After a year, it's about minus 70.",
+   0.4
+  ],
+  [
+   "sea",
+   "The oceans freeze on top. But deep below, life around hot vents goes on.",
+   0.4
+  ],
+  [
+   "loop",
+   "Good news. The Sun still has five billion years.",
+   0.35
+  ]
+ ]
+}

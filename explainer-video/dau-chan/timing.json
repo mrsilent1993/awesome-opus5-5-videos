@@ -1,0 +1,47 @@
+{
+ "duration": 25.51,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How long will this footprint last?",
+   "start": 0.15,
+   "end": 1.818
+  },
+  {
+   "id": "beach",
+   "text": "On a beach? Until the next wave.",
+   "start": 2.218,
+   "end": 4.17
+  },
+  {
+   "id": "moon",
+   "text": "But this one is on the Moon. No wind. No rain. No waves.",
+   "start": 4.57,
+   "end": 8.305
+  },
+  {
+   "id": "rock",
+   "text": "Only tiny space rocks, that slowly stir the dust.",
+   "start": 8.705,
+   "end": 11.66
+  },
+  {
+   "id": "time",
+   "text": "We used to think it would last for millions of years. Now, scientists think tens of thousands.",
+   "start": 12.06,
+   "end": 17.582
+  },
+  {
+   "id": "men",
+   "text": "So far, only twelve people have ever walked here. The last one left in 1972.",
+   "start": 17.982,
+   "end": 23.693
+  },
+  {
+   "id": "loop",
+   "text": "So who's next?",
+   "start": 24.093,
+   "end": 25.16
+  }
+ ]
+}

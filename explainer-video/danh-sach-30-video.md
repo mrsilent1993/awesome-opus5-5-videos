@@ -67,5 +67,25 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 19 | 57 | Cả thế giới cùng nhảy (ĐÃ XONG) | What if everyone jumped at once? | Trái Đất gần như không nhúc nhích | So sánh |
 | 20 | 58 | Mây nặng bao nhiêu (ĐÃ XONG) | How heavy is a cloud? | Khoảng 500 tấn, bằng 100 con voi | Bầu trời |
 | 20 | 59 | Mặt Trăng đang đi xa (ĐÃ XONG) | The Moon is leaving us. | 3,8 cm mỗi năm | Vũ trụ |
+| 20 | 60 | Hơi thở cuối của Caesar | You just breathed in Caesar's last breath. | Mỗi hơi thở có khoảng 1 phân tử | Thu nhỏ |
+| 20 | 61 | Bao nhiêu bóng bay nhấc được bạn | How many balloons would it take to lift you? | Khoảng 7.000 quả; cả ngôi nhà 10 triệu | Bầu trời |
+| 21 | 62 | Xáo bộ bài | That order has never existed before. | Nhiều hơn số nguyên tử của Trái Đất | So sánh |
+| 21 | 63 | Đua các loài nhanh nhất | Race the fastest animals on Earth. | Con ve bé xíu: 300 thân mỗi giây | Mặt đất |
+| 21 | 64 | Triệu, tỷ, nghìn tỷ giây | A million seconds is eleven days. | Một nghìn tỷ giây: gần 32.000 năm | So sánh thời gian |
+| 22 | 65 | Hố đen M87 | This black hole is bigger than all our planets' orbits. | 38 tỷ km | Vũ trụ |
+| 22 | 66 | Sao Kim | On this planet, a day is longer than a year. | Mặt trời mọc ở hướng tây | Vũ trụ |
+| 22 | 67 | Bạch tuộc | Three hearts, and blue blood. | Phần lớn tế bào não nằm ở tay | Biển |
+| 23 | 68 | Cây cao nhất | The tallest tree started as a seed this small. | 116 m, cao hơn tượng Nữ thần Tự do | Mặt đất |
+| 23 | 69 | Mặt Trời tắt | What if the Sun went out, right now? | 8 phút đầu không ai biết | Vũ trụ |
+| 23 | 70 | Lạnh nhất là bao nhiêu | How cold can it get? | Tinh vân Boomerang: hơn đáy 1 độ | Vũ trụ |
+| 24 | 71 | Trong một cái chớp mắt | Blink. You just missed a lot. | Ánh sáng bay 2 vòng Trái Đất | So sánh |
+| 24 | 72 | Sóng cao nhất | This wave reached higher than the Empire State. | 524 m, vịnh Lituya 1958 | Biển |
+| 24 | 73 | Một thìa mật ong | The life's work of twelve bees. | Một hũ: bay 2 vòng Trái Đất | Mặt đất |
+| 25 | 74 | Dấu chân trên Mặt Trăng | How long will this footprint last? | Vài chục nghìn năm, không phải triệu | Vũ trụ |
+| 25 | 75 | Đứt cáp thang máy | The elevator cable snaps. Do you fall? | Còn cáp khác, đối trọng, phanh kẹp ray | Thành phố |
+| 25 | 76 | Cửa sổ máy bay bo góc | Why do plane windows have round corners? | Hai chiếc Comet vỡ năm 1954 | Bầu trời |
+| 26 | 77 | Kim tự tháp và Cleopatra | Cleopatra lived closer to the Moon landing. | Lúc mới xây vẫn còn voi ma mút | Mặt đất |
+| 26 | 78 | Mặt Trăng hẹp hơn nước Úc | The Moon is narrower than Australia. | Chen vừa 30 Trái Đất ở giữa | Vũ trụ |
+| 26 | 79 | Trái tim | Your heart will beat two and a half billion times. | Đầy hơn 70 bể bơi Olympic | Cơ thể |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

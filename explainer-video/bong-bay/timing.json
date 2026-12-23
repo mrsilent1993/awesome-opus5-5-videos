@@ -1,0 +1,47 @@
+{
+ "duration": 27.335,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "How many balloons would it take to lift you?",
+   "start": 0.15,
+   "end": 2.171
+  },
+  {
+   "id": "one",
+   "text": "One party balloon lifts about ten grams. That's two sheets of paper.",
+   "start": 2.571,
+   "end": 6.675
+  },
+  {
+   "id": "you",
+   "text": "So a grown-up needs about seven thousand.",
+   "start": 7.075,
+   "end": 9.411
+  },
+  {
+   "id": "house",
+   "text": "And a whole house? About ten million.",
+   "start": 9.811,
+   "end": 11.802
+  },
+  {
+   "id": "real",
+   "text": "But in 2011, a team really did it. With a light little house, and 300 giant balloons. It flew three kilometres high.",
+   "start": 12.202,
+   "end": 20.519
+  },
+  {
+   "id": "pop",
+   "text": "One problem. The higher you go, the more balloons swell. And then, they pop.",
+   "start": 20.919,
+   "end": 25.282
+  },
+  {
+   "id": "loop",
+   "text": "So, how do you get down?",
+   "start": 25.682,
+   "end": 26.985
+  }
+ ]
+}

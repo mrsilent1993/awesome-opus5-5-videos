@@ -1,0 +1,41 @@
+{
+ "duration": 30.714,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The elevator cable snaps. Do you fall?",
+   "start": 0.15,
+   "end": 2.342
+  },
+  {
+   "id": "many",
+   "text": "First, there isn't just one cable. There are usually four or more. And one can often hold the whole car.",
+   "start": 2.742,
+   "end": 8.711
+  },
+  {
+   "id": "wt",
+   "text": "On the other end hangs a counterweight. It's heavier than the empty car. So with nobody inside, you'd go up.",
+   "start": 9.111,
+   "end": 15.492
+  },
+  {
+   "id": "brake",
+   "text": "And if every cable snaps? The car speeds up, a safety wheel trips, and steel jaws grab the rails.",
+   "start": 15.892,
+   "end": 22.204
+  },
+  {
+   "id": "otis",
+   "text": "In 1854, Elisha Otis stood on one, and had the rope cut. It stopped at once.",
+   "start": 22.604,
+   "end": 29.069
+  },
+  {
+   "id": "loop",
+   "text": "So, going up?",
+   "start": 29.469,
+   "end": 30.364
+  }
+ ]
+}

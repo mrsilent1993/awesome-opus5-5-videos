@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This animal has three hearts, and blue blood.",
+   0.4
+  ],
+  [
+   "heart",
+   "Two hearts push blood through the gills. One sends it to the rest of the body.",
+   0.4
+  ],
+  [
+   "blue",
+   "It's blue because it carries oxygen with copper. Ours uses iron.",
+   0.4
+  ],
+  [
+   "arm",
+   "Most of its brain cells are in its arms. So each arm can taste, and almost think for itself.",
+   0.4
+  ],
+  [
+   "bone",
+   "And with no bones, a big octopus fits through a tiny hole.",
+   0.4
+  ],
+  [
+   "col",
+   "It can also change colour in less than a second.",
+   0.4
+  ],
+  [
+   "loop",
+   "So look closely. Can you still see it?",
+   0.35
+  ]
+ ]
+}

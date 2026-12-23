@@ -1,0 +1,87 @@
+X:1
+T:Lights out
+M:4/4
+L:1/8
+Q:1/4=98
+K:Bm
+V:LD inst=violins role=melody gain=0.95
+[M:7/8] !mark:hook! z7 |
+[M:13/8] !mark:eight! !mp! g'3d' e'3b b3ff'  |
+[M:10/8] !mark:dark! z10 |
+[M:11/8] !mark:week! z11 |
+[M:8/8] !mark:year! z8 |
+[M:16/8] !mark:sea! !mf! e'3b b3f g'3d' f'3c'  |
+[M:11/8] !mark:loop! !mp! e'3b b3f e'3  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=glock gain=0.75
+[M:7/8] z7 |
+[M:13/8] z13 |
+[M:10/8] z10 |
+[M:11/8] z11 |
+[M:8/8] z8 |
+[M:16/8] !mf! egbg Bdfd gbd'b fac'a  |
+[M:11/8] z11 |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:7/8] z7 |
+[M:13/8] z13 |
+[M:10/8] z10 |
+[M:11/8] z11 |
+[M:8/8] z8 |
+[M:16/8] z16 |
+[M:11/8] z11 |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:7/8] !mf! [B,DF]7  |
+[M:13/8] !mp! [GBd]4 [EGB]4 [B,DF]5  |
+[M:10/8] !mf! [B,DF]4 [GBd]4 [B,DF]2  |
+[M:11/8] !mf! [EGB]4 [FAc]4 [EGB]3  |
+[M:8/8] !mf! [GBd]4 [EGB]4  |
+[M:16/8] !mf! [EGB]4 [B,DF]4 [GBd]4 [FAc]4  |
+[M:11/8] !mp! [EGB]4 [B,DF]4 [EGB]3  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:7/8] !mf! [Bdf]7  |
+[M:13/8] z13 |
+[M:10/8] !mf! [Bdf]4 [gbd']4 [Bdf]2  |
+[M:11/8] !mf! [egb]4 [fac']4 [egb]3  |
+[M:8/8] !mf! [gbd']4 [egb]4  |
+[M:16/8] z16 |
+[M:11/8] z11 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:7/8] !mf! B,7  |
+[M:13/8] z13 |
+[M:10/8] !mf! B,4 G4 B,2  |
+[M:11/8] !mf! E4 F4 E3  |
+[M:8/8] !mf! G4 E4  |
+[M:16/8] !mf! E4 B,4 G4 F4  |
+[M:11/8] z11 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:7/8] z7 |
+[M:13/8] !mp! d''' z g''' z b'' z e''' z f'' z b'' z z  |
+[M:10/8] z10 |
+[M:11/8] z11 |
+[M:8/8] z8 |
+[M:16/8] !mf! b'' z e''' z f'' z b'' z d''' z g''' z c''' z f''' z  |
+[M:11/8] !mp! b'' z e''' z f'' z b'' z b'' z z  |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:7/8] !mf! B,,7  |
+[M:13/8] !mp! G,4 E,4 B,,5  |
+[M:10/8] !mf! B,,4 G,4 B,,2  |
+[M:11/8] !mf! E,4 F,4 E,3  |
+[M:8/8] !mf! G,4 E,4  |
+[M:16/8] !mf! E,4 B,,4 G,4 F,4  |
+[M:11/8] !mp! E,4 B,,4 E,3  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:7/8] !mf! C,,7  |
+[M:13/8] z13 |
+[M:10/8] !mf! C,,4 C,,4 C,,2  |
+[M:11/8] !mf! C,,4 C,,4 C,,3  |
+[M:8/8] !mf! C,,4 C,,4  |
+[M:16/8] z16 |
+[M:11/8] z11 |
+[M:8/8] z8 |

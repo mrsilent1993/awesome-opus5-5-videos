@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This black hole is bigger than all the orbits of our planets.",
+   0.4
+  ],
+  [
+   "big",
+   "It weighs more than six billion Suns.",
+   0.4
+  ],
+  [
+   "size",
+   "It's 38 billion kilometres across. Put it where the Sun is, and every planet is inside.",
+   0.4
+  ],
+  [
+   "voy",
+   "Voyager needed over 35 years to fly that far from the Sun.",
+   0.4
+  ],
+  [
+   "pho",
+   "In 2019, it became the first black hole we ever photographed. The ring is hot, glowing gas.",
+   0.4
+  ],
+  [
+   "far",
+   "Luckily, it's 55 million light years away.",
+   0.4
+  ],
+  [
+   "loop",
+   "So let's stay right here.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "duration": 23.257,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if the Sun went out, right now?",
+   "start": 0.15,
+   "end": 1.823
+  },
+  {
+   "id": "eight",
+   "text": "For eight minutes, you wouldn't notice. That's how old sunlight is.",
+   "start": 2.223,
+   "end": 5.723
+  },
+  {
+   "id": "dark",
+   "text": "Then, darkness. And the Moon disappears too.",
+   "start": 6.123,
+   "end": 8.662
+  },
+  {
+   "id": "week",
+   "text": "After about a week, the world drops below freezing.",
+   "start": 9.062,
+   "end": 11.998
+  },
+  {
+   "id": "year",
+   "text": "After a year, it's about minus 70.",
+   "start": 12.398,
+   "end": 14.561
+  },
+  {
+   "id": "sea",
+   "text": "The oceans freeze on top. But deep below, life around hot vents goes on.",
+   "start": 14.961,
+   "end": 19.548
+  },
+  {
+   "id": "loop",
+   "text": "Good news. The Sun still has five billion years.",
+   "start": 19.948,
+   "end": 22.907
+  }
+ ]
+}

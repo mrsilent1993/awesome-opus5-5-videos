@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "You just breathed in a piece of Julius Caesar's last breath.",
+   0.4
+  ],
+  [
+   "num",
+   "One breath holds more than ten billion trillion molecules. Far more than the sand on every beach.",
+   0.4
+  ],
+  [
+   "mix",
+   "His last breath drifted away. And two thousand years of wind mixed it around the whole world.",
+   0.4
+  ],
+  [
+   "one",
+   "So every time you breathe in, you catch about one molecule of it.",
+   0.4
+  ],
+  [
+   "all",
+   "And not only his. Cleopatra's. Leonardo's. Even your great-great-grandmother's.",
+   0.4
+  ],
+  [
+   "loop",
+   "Now breathe out. Someone will get yours.",
+   0.35
+  ]
+ ]
+}

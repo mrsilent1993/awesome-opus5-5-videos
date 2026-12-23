@@ -1,0 +1,41 @@
+{
+ "duration": 23.05,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Shuffle a deck of cards. That order has probably never existed before.",
+   "start": 0.15,
+   "end": 4.471
+  },
+  {
+   "id": "num",
+   "text": "There are only 52 cards. But the number of ways to order them has 68 digits.",
+   "start": 4.871,
+   "end": 9.914
+  },
+  {
+   "id": "atom",
+   "text": "That's more than all the atoms in the Earth.",
+   "start": 10.314,
+   "end": 12.328
+  },
+  {
+   "id": "time",
+   "text": "Imagine all eight billion of us, shuffling once every second, since the Big Bang.",
+   "start": 12.728,
+   "end": 17.299
+  },
+  {
+   "id": "none",
+   "text": "We still would have seen almost none of them.",
+   "start": 17.699,
+   "end": 19.782
+  },
+  {
+   "id": "loop",
+   "text": "So shuffle again. You just made history.",
+   "start": 20.182,
+   "end": 22.7
+  }
+ ]
+}

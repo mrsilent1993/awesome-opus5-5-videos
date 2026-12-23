@@ -1,0 +1,78 @@
+X:1
+T:A billion seconds
+M:4/4
+L:1/8
+Q:1/4=120
+K:C
+V:LD inst=flute role=melody gain=0.95
+[M:17/8] !mark:hook! !mf! c2c2e'2g2 g2g2b'2d'2g  |
+[M:7/8] !mark:yr! !mp! a2a2 f2f  |
+[M:15/8] !mark:life! !mf! f2f2 c2c2 g2g2 f2f  |
+[M:30/8] !mark:tri! z30 |
+[M:16/8] !mark:rich! !f! f2f2 g2g2 a2a2 c2c2  |
+[M:7/8] !mark:loop! !mf! c2c2e'2g  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=glock gain=0.75
+[M:17/8] !mf! CEGEcGEG GBdBgdBdG  |
+[M:7/8] z7 |
+[M:15/8] !mf! FAcA CEGE GBdB FAc  |
+[M:30/8] z30 |
+[M:16/8] !f! FAcA GBdB Acec CEGE  |
+[M:7/8] !mf! CEGEcGE  |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:17/8] !mf! C,2G,2C,2G,2 G,2D2G,2D2z  |
+[M:7/8] z7 |
+[M:15/8] z15 |
+[M:30/8] z30 |
+[M:16/8] z16 |
+[M:7/8] !mf! C,2G,2C,2z  |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:17/8] !mf! [C,E,G,]8 [G,B,D]9  |
+[M:7/8] !mp! [A,CE]4 [F,A,C]3  |
+[M:15/8] !mf! [F,A,C]4 [C,E,G,]4 [G,B,D]4 [F,A,C]3  |
+[M:30/8] !mf! [A,CE]8 [F,A,C]8 [E,G,B,]8 [G,B,D]6  |
+[M:16/8] !f! [F,A,C]4 [G,B,D]4 [A,CE]4 [C,E,G,]4  |
+[M:7/8] !mf! [C,E,G,]7  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:17/8] z17 |
+[M:7/8] z7 |
+[M:15/8] z15 |
+[M:30/8] !mf! [Ace]8 [FAc]8 [EGB]8 [GBd]6  |
+[M:16/8] z16 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:17/8] z17 |
+[M:7/8] z7 |
+[M:15/8] !mf! F,4 C,4 G,4 F,3  |
+[M:30/8] !mf! A,8 F,8 E,8 G,6  |
+[M:16/8] !f! F,4 G,4 A,4 C,4  |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:17/8] z17 |
+[M:7/8] !mp! e'' z a'' z c'' z z  |
+[M:15/8] !mf! c'' z f'' z g' z c'' z d'' z g'' z c'' z z  |
+[M:30/8] z30 |
+[M:16/8] z16 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:17/8] !mf! C,,8 G,,9  |
+[M:7/8] !mp! A,,4 F,,3  |
+[M:15/8] !mf! F,,4 C,,4 G,,4 F,,3  |
+[M:30/8] !mf! A,,8 F,,8 E,,8 G,,6  |
+[M:16/8] !f! F,,4 G,,4 A,,4 C,,4  |
+[M:7/8] !mf! C,,7  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:17/8] !mf! C,,8 C,,9  |
+[M:7/8] z7 |
+[M:15/8] z15 |
+[M:30/8] !mf! C,,8 C,,8 C,,8 C,,6  |
+[M:16/8] !f! C,,4 C,,4 C,,4 C,,4  |
+[M:7/8] !mf! C,,7  |
+[M:8/8] z8 |

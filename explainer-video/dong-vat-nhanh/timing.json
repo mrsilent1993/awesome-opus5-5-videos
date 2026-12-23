@@ -1,0 +1,41 @@
+{
+ "duration": 27.203,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Race the fastest animals on Earth. Who wins?",
+   "start": 0.15,
+   "end": 2.959
+  },
+  {
+   "id": "man",
+   "text": "The fastest human ever hit 44 kilometres an hour.",
+   "start": 3.359,
+   "end": 6.672
+  },
+  {
+   "id": "chee",
+   "text": "A cheetah does about a hundred. Bye.",
+   "start": 7.072,
+   "end": 9.168
+  },
+  {
+   "id": "falc",
+   "text": "But look up. A diving falcon can pass 300. That's as fast as a bullet train.",
+   "start": 9.568,
+   "end": 14.78
+  },
+  {
+   "id": "mite",
+   "text": "And for its size? This tiny mite runs 300 times its own length every second. For you, that would be 2,000 kilometres an hour.",
+   "start": 15.18,
+   "end": 24.012
+  },
+  {
+   "id": "loop",
+   "text": "So who's the real champion? Race again.",
+   "start": 24.412,
+   "end": 26.853
+  }
+ ]
+}

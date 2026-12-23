@@ -38,6 +38,10 @@ def two(m,c2,scale=4,axis=None,lo=.4,hi=.6,detail=5,stretch=(1,1,1)):
     o=nt.nodes.new("ShaderNodeTexCoord");mp=nt.nodes.new("ShaderNodeMapping");mp.inputs["Scale"].default_value=stretch;t=nt.nodes.new("ShaderNodeTexNoise");t.inputs["Scale"].default_value=scale;t.inputs["Detail"].default_value=detail
     r=nt.nodes.new("ShaderNodeValToRGB");r.color_ramp.elements[0].position=lo;r.color_ramp.elements[1].position=hi;r.color_ramp.elements[0].color=c1;r.color_ramp.elements[1].color=(*c2,1)
     L=nt.links.new;L(o.outputs["Object"],mp.inputs["Vector"]);L(mp.outputs["Vector"],t.inputs["Vector"]);L(t.outputs[0],r.inputs[0]);L(r.outputs[0],b.inputs["Base Color"]);return m
+def fire(n,scale=1.6):
+    """flame look: noise through a red-orange-yellow ramp; returns material, its mapping node, key Emission Strength and Alpha"""
+    m=glow(n,(1,.3,.03),0,0);nt=m.node_tree;L=nt.links.new;o=nt.nodes.new("ShaderNodeTexCoord");mp=nt.nodes.new("ShaderNodeMapping");t=nt.nodes.new("ShaderNodeTexNoise");t.inputs["Scale"].default_value=scale;t.inputs["Detail"].default_value=5;t.inputs["Distortion"].default_value=1.2;r=nt.nodes.new("ShaderNodeValToRGB");e=r.color_ramp
+    e.elements[0].position=.32;e.elements[0].color=(.55,.03,.0,1);e.elements[1].position=.72;e.elements[1].color=(1,.78,.25,1);q=e.elements.new(.52);q.color=(1,.22,.01,1);L(o.outputs["Object"],mp.inputs["Vector"]);L(mp.outputs["Vector"],t.inputs["Vector"]);L(t.outputs[0],r.inputs[0]);L(r.outputs[0],P(m)["Emission Color"]);return m,mp
 M=dict(brass=mat("brass",(.86,.55,.18),1,.22),steel=mat("steel",(.62,.65,.70),1,.24),chrome=mat("chrome",(.9,.92,.95),1,.06),copper=mat("copper",(.80,.36,.18),1,.25),gold=mat("gold",(1,.68,.22),1,.18),
  iron=mat("iron",(.20,.21,.23),1,.42),blue=mat("blue",(.03,.16,.52),.85,.32),dark=mat("dark",(.03,.035,.045),.6,.38),black=mat("black",(.012,.012,.015),0,.35),red=mat("red",(.75,.06,.04),.3,.3),white=mat("white",(.85,.86,.88),0,.35),
  glass=glass("glass"),rubber=mat("rubber",(.02,.02,.02),0,.6))

@@ -1,5 +1,5 @@
 {
- "duration": 28.462,
+ "duration": 28.705,
  "lines": [
   {
    "id": "hook",
@@ -33,21 +33,21 @@
   },
   {
    "id": "num",
-   "text": "Five pins, ten heights each. That's 100,000 different keys.",
+   "text": "Five pins, ten heights each. That's up to 100,000 different keys.",
    "start": 19.191,
-   "end": 23.343
+   "end": 23.586
   },
   {
    "id": "old",
    "text": "And the idea is about 4,000 years old.",
-   "start": 23.743,
-   "end": 26.424
+   "start": 23.986,
+   "end": 26.667
   },
   {
    "id": "loop",
    "text": "So don't lose your zigzag.",
-   "start": 26.824,
-   "end": 28.112
+   "start": 27.067,
+   "end": 28.355
   }
  ]
 }

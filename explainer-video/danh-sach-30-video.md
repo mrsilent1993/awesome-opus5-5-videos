@@ -53,14 +53,14 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 15 | 43 | Nhảy cao trên các hành tinh (ĐÃ XONG) | Jump. How high do you get? | Trên sao chổi: bay luôn không xuống | Vũ trụ |
 | 15 | 44 | Sét (ĐÃ XONG) | Lightning is only as wide as your thumb. | Nóng gấp 5 lần mặt Mặt Trời | Bầu trời |
 | 15 | 45 | Krakatoa (ĐÃ XONG) | The loudest sound in recorded history. | Nghe được cách 4.800 km | Biển, đất liền |
-| 16 | 46 | Cát và sao | Which is more: sand or stars? | Khoảng 10 ngôi sao cho mỗi hạt cát | Bãi biển, vũ trụ |
-| 16 | 47 | Đi bộ lên Mặt Trăng | What if you walked to the Moon? | 8,8 năm không nghỉ | Vũ trụ |
+| 16 | 46 | Cát và sao (ĐÃ XONG) | Which is more: sand or stars? | Khoảng 10 ngôi sao cho mỗi hạt cát | Bãi biển, vũ trụ |
+| 16 | 47 | Đi bộ lên Mặt Trăng (ĐÃ XONG) | What if you walked to the Moon? | 8,8 năm không nghỉ | Vũ trụ |
 | 16 | 48 | Lịch sử Trái Đất trong 24 giờ | Squeeze Earth's whole history into one day. | Loài người: 6 giây cuối | So sánh thời gian |
-| 17 | 49 | Giọt mưa không có không khí | What if there was no air to slow the rain? | Rơi 700 km/h | Bầu trời |
-| 17 | 50 | Cá voi xanh | The biggest animal we know of. Ever. | Tim đập 2 nhịp mỗi phút | Biển |
-| 17 | 51 | Núi cao nhất không phải Everest | Everest is not the tallest mountain on Earth. | Mauna Kea hơn 10.000 m tính từ đáy biển | Biển, mặt đất |
-| 18 | 52 | Vành đai Sao Thổ mỏng cỡ nào | Saturn's rings look huge. | Dày khoảng 10 m | Vũ trụ |
-| 18 | 53 | Vì sao phi hành gia lơ lửng | Why do astronauts float? | Trọng lực vẫn còn 90% | Vũ trụ |
+| 17 | 49 | Giọt mưa không có không khí (ĐÃ XONG) | What if there was no air to slow the rain? | Rơi 700 km/h | Bầu trời |
+| 17 | 50 | Cá voi xanh (ĐÃ XONG) | The biggest animal we know of. Ever. | Tim đập 2 nhịp mỗi phút | Biển |
+| 17 | 51 | Núi cao nhất không phải Everest (ĐÃ XONG) | Everest is not the tallest mountain on Earth. | Mauna Kea hơn 10.000 m tính từ đáy biển | Biển, mặt đất |
+| 18 | 52 | Vành đai Sao Thổ mỏng cỡ nào (ĐÃ XONG) | Saturn's rings look huge. | Dày khoảng 10 m | Vũ trụ |
+| 18 | 53 | Vì sao phi hành gia lơ lửng (ĐÃ XONG) | Why do astronauts float? | Trọng lực vẫn còn 90% | Vũ trụ |
 | 18 | 54 | Đồng xu rơi từ nhà chọc trời | Drop a penny off a skyscraper. | Không chết ai, chỉ khoảng 40 km/h | Thành phố |
 | 19 | 55 | Mặt Trời giảm cân | The Sun is losing weight. | Hơn 4 triệu tấn mỗi giây | Vũ trụ |
 | 19 | 56 | Đạn đại bác bay vòng quanh Trái Đất | Fire a cannonball fast enough. | 28.000 km/h thì thành vệ tinh | Vũ trụ |

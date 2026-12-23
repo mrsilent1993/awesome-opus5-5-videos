@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This banana is radioactive.",
+   0.4
+  ],
+  [
+   "atom",
+   "It's the potassium. About fifteen atoms break apart inside it, every second.",
+   0.4
+  ],
+  [
+   "safe",
+   "Is it dangerous? No. One flight across America gives you as much as 350 bananas.",
+   0.4
+  ],
+  [
+   "eat",
+   "To be in real danger, you'd have to eat about fifty million. At once.",
+   0.4
+  ],
+  [
+   "you",
+   "And you're radioactive too. About 8,000 atoms in you break apart, every second.",
+   0.4
+  ],
+  [
+   "loop",
+   "So relax. And eat the banana.",
+   0.35
+  ]
+ ]
+}

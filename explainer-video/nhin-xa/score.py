@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('nhin-xa','How far can we see','C',104,{'hook': ('quiet', [1, 4]), 'moon': ('move', [6, 4, 1]), 'sun': ('big', [4, 5]), 'star': ('move', [6, 4]), 'gal': ('big', [4, 1, 5]), 'and': ('big', [6, 4, 5]), 'edge': ('warm', [4, 1, 6, 5]), 'loop': ('quiet', [1])},**{'lead': 'violins', 'ost': 'harp', 'motif': [(1, 0), (1, 2), (1, 4), (1, 5), (2, 7), (2, 4)]})

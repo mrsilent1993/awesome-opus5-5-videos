@@ -87,5 +87,25 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 26 | 77 | Kim tự tháp và Cleopatra (ĐÃ XONG) | Cleopatra lived closer to the Moon landing. | Lúc mới xây vẫn còn voi ma mút | Mặt đất |
 | 26 | 78 | Mặt Trăng hẹp hơn nước Úc (ĐÃ XONG) | The Moon is narrower than Australia. | Chen vừa 30 Trái Đất ở giữa | Vũ trụ |
 | 26 | 79 | Trái tim (ĐÃ XONG) | Your heart will beat two and a half billion times. | Đầy hơn 70 bể bơi Olympic | Cơ thể |
+| 27 | 80 | Quả chuối phóng xạ | This banana is radioactive. | Phải ăn 50 triệu quả mới nguy hiểm | Thu nhỏ |
+| 27 | 81 | Mặt Trăng gần như trạm ISS | What if the Moon was as close as the space station? | Trái Đất sẽ có vành đai | Vũ trụ |
+| 27 | 82 | Hai triệu rưỡi con kiến | For every person alive, there are 2.5 million ants. | Xếp hàng dài qua Sao Diêm Vương | Thu nhỏ |
+| 28 | 83 | Tấm bản đồ nói dối | This map is lying to you. | Châu Phi gấp 14 lần Greenland | So sánh |
+| 28 | 84 | Một phần mười tảng băng | You only see one tenth of this. | Tảng băng B-15 to bằng Jamaica | Biển |
+| 28 | 85 | Rác vũ trụ | A speck smaller than dust did this. | 1,2 triệu mảnh trên 1 cm | Vũ trụ |
+| 29 | 86 | Tháp Eiffel nặng bảy gam | Shrink the Eiffel Tower to ruler size. | Không khí quanh tháp nặng gần bằng tháp | Thành phố |
+| 29 | 87 | Gấu nước | This animal is half a millimetre long. | Đông lạnh 30 năm vẫn tỉnh lại | Thu nhỏ |
+| 29 | 88 | Hành tinh mưa thuỷ tinh | This beautiful blue planet would cut you to pieces. | Gió 7.000 km/giờ | Vũ trụ |
+| 30 | 89 | Cá mập có trước cây | Sharks are older than trees. | 450 triệu năm so với 385 triệu năm | Biển |
+| 30 | 90 | Hạt ma neutrino | A hundred trillion ghosts just flew through you. | Cả đời chỉ khoảng một hạt chạm vào người | Cơ thể |
+| 30 | 91 | Trường Thành nhìn từ vũ trụ | Can you see the Great Wall from space? | Như tìm sợi tóc cách 5 m | So sánh |
+| 31 | 92 | Chưa tới một nửa là người | Less than half of your cells are human. | 38 nghìn tỉ vi khuẩn chỉ nặng 200 g | Cơ thể |
+| 31 | 93 | Mười sáu lần bình minh | On this ship, the sun rises 16 times a day. | Một vòng Trái Đất 90 phút | Vũ trụ |
+| 31 | 94 | Chuồn chuồn khổng lồ | Dragonflies used to be this big. | Sải cánh 70 cm, trước cả khủng long | Mặt đất |
+| 32 | 95 | Mặt Trời gào thét | The Sun is screaming. You just can't hear it. | Tắt Mặt Trời, tiếng còn vang 14 năm | Vũ trụ |
+| 32 | 96 | Con chim bay cao nhất | This bird hit a plane. At 11,300 metres. | Cao hơn Everest hơn 2 km | Bầu trời |
+| 32 | 97 | Ánh nắng 170.000 năm tuổi | The sunlight on your face is about 170,000 years old. | Ra khỏi Mặt Trời rồi chỉ mất 8 phút | Vũ trụ |
+| 33 | 98 | Yellowstone | Under this pretty pool sleeps a giant volcano. | Lần phun lớn nhất gấp 2.000 lần St. Helens | Lòng đất |
+| 33 | 99 | Ta nhìn được bao xa | How far can we see? | 46 tỉ năm ánh sáng mọi hướng | Vũ trụ |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

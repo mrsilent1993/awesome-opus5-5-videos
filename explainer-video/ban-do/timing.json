@@ -1,0 +1,47 @@
+{
+ "duration": 22.088,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This map is lying to you.",
+   "start": 0.15,
+   "end": 1.42
+  },
+  {
+   "id": "grn",
+   "text": "Here, Greenland looks as big as Africa. But Africa is really fourteen times bigger.",
+   "start": 1.82,
+   "end": 6.821
+  },
+  {
+   "id": "why",
+   "text": "You can't make a ball flat without stretching it.",
+   "start": 7.221,
+   "end": 9.458
+  },
+  {
+   "id": "pole",
+   "text": "And the closer to the poles, the bigger things look.",
+   "start": 9.858,
+   "end": 12.397
+  },
+  {
+   "id": "move",
+   "text": "So slide Greenland down to the equator, and watch it shrink.",
+   "start": 12.797,
+   "end": 16.304
+  },
+  {
+   "id": "use",
+   "text": "Then why do we use it? It keeps directions right. Sailors loved that.",
+   "start": 16.704,
+   "end": 20.441
+  },
+  {
+   "id": "loop",
+   "text": "So look again.",
+   "start": 20.841,
+   "end": 21.738
+  }
+ ]
+}

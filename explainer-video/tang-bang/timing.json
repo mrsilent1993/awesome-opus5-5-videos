@@ -1,0 +1,41 @@
+{
+ "duration": 22.428,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You only see a tenth of this iceberg.",
+   "start": 0.15,
+   "end": 1.984
+  },
+  {
+   "id": "why",
+   "text": "Ice is just a little lighter than sea water. So about 90 percent stays under.",
+   "start": 2.384,
+   "end": 7.233
+  },
+  {
+   "id": "big",
+   "text": "The biggest one satellites ever measured was as big as Jamaica.",
+   "start": 7.633,
+   "end": 11.474
+  },
+  {
+   "id": "old",
+   "text": "And its ice fell as snow, thousands of years ago.",
+   "start": 11.874,
+   "end": 14.773
+  },
+  {
+   "id": "flip",
+   "text": "Sometimes, an iceberg suddenly flips over. And shows its blue belly.",
+   "start": 15.172,
+   "end": 19.183
+  },
+  {
+   "id": "loop",
+   "text": "So keep your distance. Most of it is hiding.",
+   "start": 19.583,
+   "end": 22.078
+  }
+ ]
+}

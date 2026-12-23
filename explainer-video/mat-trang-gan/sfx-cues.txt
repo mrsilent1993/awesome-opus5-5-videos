@@ -1,0 +1,17 @@
+  0.24s  riser-2s-soft  -4 dB
+  1.68s  impact-heavy-soft  -3 dB
+  2.91s  whoosh-fast-soft  -1 dB
+  3.60s  cinematic-drum-big  -6 dB
+  6.42s  whoosh-medium-soft  -1 dB
+  6.59s  whoosh-slow-hard  -4 dB
+  8.56s  whoosh-slow-hard  -5 dB
+ 11.09s  whoosh-fast-soft  -1 dB
+ 12.08s  whoosh-slow-hard  -2 dB
+ 13.04s  bass-rumble-long  -5 dB
+ 14.59s  whoosh-medium-soft  -1 dB
+ 16.96s  impact-heavy-hard  -1 dB
+ 17.01s  bass-rumble-short  -4 dB
+ 18.04s  whoosh-fast-soft  -1 dB
+ 19.12s  notification-success-sparkle  -6 dB
+ 20.86s  whoosh-medium-soft  -1 dB
+ 22.16s  whoosh-slow-hard  -5 dB

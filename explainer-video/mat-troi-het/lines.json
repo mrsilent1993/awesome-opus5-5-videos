@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "The Sun is screaming. You just can't hear it.",
+   0.4
+  ],
+  [
+   "why",
+   "Sound needs air. And space is almost empty.",
+   0.4
+  ],
+  [
+   "loud",
+   "But fill space with air, and the Sun would sound like a chainsaw. All day long.",
+   0.4
+  ],
+  [
+   "cell",
+   "The noise comes from bubbles of hot gas. Each one is bigger than France.",
+   0.4
+  ],
+  [
+   "late",
+   "Now turn off the Sun. It gets dark in eight minutes. But the scream goes on for 14 more years.",
+   0.4
+  ],
+  [
+   "loop",
+   "So enjoy the silence.",
+   0.35
+  ]
+ ]
+}

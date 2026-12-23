@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Count your cells. Less than half of them are human.",
+   0.4
+  ],
+  [
+   "num",
+   "You have about 30 trillion human cells. And about 38 trillion bacteria.",
+   0.4
+  ],
+  [
+   "wei",
+   "But they're tiny. All of them together weigh about 200 grams.",
+   0.4
+  ],
+  [
+   "gut",
+   "Almost all of them live in your gut. They help you digest food, and make vitamins.",
+   0.4
+  ],
+  [
+   "wc",
+   "And every time you go to the toilet, you become a little more human.",
+   0.4
+  ],
+  [
+   "loop",
+   "But tomorrow, they're back.",
+   0.35
+  ]
+ ]
+}

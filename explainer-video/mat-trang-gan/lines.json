@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "What if the Moon were as close as the space station?",
+   0.4
+  ],
+  [
+   "big",
+   "It would cover more than half of the sky, from side to side.",
+   0.4
+  ],
+  [
+   "lap",
+   "It would circle us in about two hours. And block the Sun, again and again.",
+   0.4
+  ],
+  [
+   "tide",
+   "Its gravity would drag the ocean over whole continents.",
+   0.4
+  ],
+  [
+   "brk",
+   "But it wouldn't last. This close, the Earth would pull it apart.",
+   0.4
+  ],
+  [
+   "ring",
+   "And for a while, we'd have rings. Like Saturn.",
+   0.4
+  ],
+  [
+   "loop",
+   "Luckily, it's almost a thousand times farther away.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "duration": 24.227,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if the Moon were as close as the space station?",
+   "start": 0.15,
+   "end": 2.632
+  },
+  {
+   "id": "big",
+   "text": "It would cover more than half of the sky, from side to side.",
+   "start": 3.032,
+   "end": 6.145
+  },
+  {
+   "id": "lap",
+   "text": "It would circle us in about two hours. And block the Sun, again and again.",
+   "start": 6.545,
+   "end": 10.81
+  },
+  {
+   "id": "tide",
+   "text": "Its gravity would drag the ocean over whole continents.",
+   "start": 11.21,
+   "end": 14.314
+  },
+  {
+   "id": "brk",
+   "text": "But it wouldn't last. This close, the Earth would pull it apart.",
+   "start": 14.714,
+   "end": 17.765
+  },
+  {
+   "id": "ring",
+   "text": "And for a while, we'd have rings. Like Saturn.",
+   "start": 18.165,
+   "end": 20.584
+  },
+  {
+   "id": "loop",
+   "text": "Luckily, it's almost a thousand times farther away.",
+   "start": 20.984,
+   "end": 23.877
+  }
+ ]
+}

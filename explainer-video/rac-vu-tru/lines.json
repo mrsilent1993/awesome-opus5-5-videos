@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "A speck smaller than dust did this to a space station window.",
+   0.4
+  ],
+  [
+   "fast",
+   "Up there, junk flies at 28,000 kilometres an hour. That's eight times faster than a rifle bullet.",
+   0.4
+  ],
+  [
+   "bolt",
+   "So a piece one centimetre wide can hit like a hand grenade.",
+   0.4
+  ],
+  [
+   "num",
+   "And there are over a million of those.",
+   0.4
+  ],
+  [
+   "dod",
+   "We can only track the big ones. If one comes too close, the whole station moves.",
+   0.4
+  ],
+  [
+   "burn",
+   "The lowest pieces slowly fall, and burn up.",
+   0.4
+  ],
+  [
+   "loop",
+   "So that shooting star? Maybe it was trash.",
+   0.35
+  ]
+ ]
+}

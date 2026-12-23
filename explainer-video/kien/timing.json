@@ -1,0 +1,41 @@
+{
+ "duration": 22.891,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "For every person alive, there are about two and a half million ants.",
+   "start": 0.15,
+   "end": 3.828
+  },
+  {
+   "id": "num",
+   "text": "That's 20 quadrillion. A two, and sixteen zeros.",
+   "start": 4.228,
+   "end": 7.463
+  },
+  {
+   "id": "wei",
+   "text": "Together, they weigh more than every wild bird and wild mammal put together.",
+   "start": 7.863,
+   "end": 12.091
+  },
+  {
+   "id": "car",
+   "text": "One ant can lift about twenty times its own weight. For you, that's a car.",
+   "start": 12.491,
+   "end": 16.733
+  },
+  {
+   "id": "row",
+   "text": "And if you put them in one long line, it would go far beyond Pluto.",
+   "start": 17.133,
+   "end": 21.022
+  },
+  {
+   "id": "loop",
+   "text": "So, where are yours?",
+   "start": 21.422,
+   "end": 22.541
+  }
+ ]
+}

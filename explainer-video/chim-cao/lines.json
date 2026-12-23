@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This bird hit a plane. At 11,300 metres.",
+   0.4
+  ],
+  [
+   "who",
+   "It was a vulture, over Africa, in 1973. The plane landed safely.",
+   0.4
+  ],
+  [
+   "ev",
+   "That's higher than Mount Everest. By more than two kilometres.",
+   0.4
+  ],
+  [
+   "air",
+   "Up there, the air is so thin, you would pass out in about a minute.",
+   0.4
+  ],
+  [
+   "blood",
+   "But this bird has special blood. It grabs oxygen, even from thin air.",
+   0.4
+  ],
+  [
+   "goose",
+   "And some geese fly over the Himalayas. Flapping all the way.",
+   0.4
+  ],
+  [
+   "loop",
+   "So on your next flight, look outside.",
+   0.35
+  ]
+ ]
+}

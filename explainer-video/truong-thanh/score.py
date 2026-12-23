@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('truong-thanh',"The wall you can't see",'Am',108,{'hook': ('warm', [1, 6]), 'long': ('big', [1, 4, 5]), 'wide': ('quiet', [6, 4]), 'hair': ('move', [1, 6, 5]), 'col': ('warm', [4, 1]), 'see': ('big', [4, 5, 1]), 'loop': ('quiet', [6, 1])},**{'lead': 'flute', 'ost': 'harp', 'motif': [(2, 0), (1, 1), (1, 2), (2, 4), (1, 2), (1, 0)]})

@@ -1,0 +1,47 @@
+{
+ "duration": 30.719,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Sharks are older than trees.",
+   "start": 0.15,
+   "end": 1.758
+  },
+  {
+   "id": "num",
+   "text": "The first sharks came about 450 million years ago. The first real trees? About 385.",
+   "start": 2.158,
+   "end": 9.241
+  },
+  {
+   "id": "bare",
+   "text": "Back then, the land was almost empty. No forests. No flowers.",
+   "start": 9.641,
+   "end": 13.689
+  },
+  {
+   "id": "ext",
+   "text": "Since then, sharks have survived five mass extinctions. Even the one that killed the dinosaurs.",
+   "start": 14.089,
+   "end": 19.753
+  },
+  {
+   "id": "teeth",
+   "text": "And they never run out of teeth. Some lose thousands in one life.",
+   "start": 20.153,
+   "end": 23.834
+  },
+  {
+   "id": "ring",
+   "text": "They may even be older than Saturn's rings. Scientists still argue.",
+   "start": 24.234,
+   "end": 28.142
+  },
+  {
+   "id": "loop",
+   "text": "So first this. Then the trees.",
+   "start": 28.542,
+   "end": 30.369
+  }
+ ]
+}

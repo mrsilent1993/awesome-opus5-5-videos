@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Under this pretty pool sleeps a giant volcano.",
+   0.4
+  ],
+  [
+   "size",
+   "It's Yellowstone. The crater is so big, you can stand in it and not notice.",
+   0.4
+  ],
+  [
+   "big",
+   "Its biggest eruption was about 2,000 times bigger than Mount Saint Helens.",
+   0.4
+  ],
+  [
+   "ash",
+   "Ash fell on half of the USA.",
+   0.4
+  ],
+  [
+   "mag",
+   "But under it, most of the rock is solid. Not liquid.",
+   0.4
+  ],
+  [
+   "odd",
+   "The chance of another one this year? About one in 730,000.",
+   0.4
+  ],
+  [
+   "loop",
+   "So enjoy the view. But don't touch the water.",
+   0.35
+  ]
+ ]
+}

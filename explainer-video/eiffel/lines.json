@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Shrink the Eiffel Tower to the size of a ruler. How much does it weigh?",
+   0.4
+  ],
+  [
+   "seven",
+   "Just seven grams. About as much as a pencil.",
+   0.4
+  ],
+  [
+   "real",
+   "The real one has 7,300 tonnes of iron. That sounds heavy.",
+   0.4
+  ],
+  [
+   "air",
+   "But put it in a box. The air in that box weighs almost as much.",
+   0.4
+  ],
+  [
+   "melt",
+   "And if you melted it, the iron would cover its base only six centimetres deep.",
+   0.4
+  ],
+  [
+   "why",
+   "That's the secret. It's mostly holes.",
+   0.4
+  ],
+  [
+   "loop",
+   "Big, strong, and light as air.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "duration": 24.407,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "On this ship, the Sun rises sixteen times a day.",
+   "start": 0.15,
+   "end": 2.945
+  },
+  {
+   "id": "lap",
+   "text": "The space station goes around the Earth in just 90 minutes.",
+   "start": 3.345,
+   "end": 6.632
+  },
+  {
+   "id": "day",
+   "text": "So you get about 45 minutes of day. Then about 45 of night. Again, and again.",
+   "start": 7.032,
+   "end": 12.636
+  },
+  {
+   "id": "size",
+   "text": "It's as big as a football field.",
+   "start": 13.036,
+   "end": 14.757
+  },
+  {
+   "id": "see",
+   "text": "And you can see it from your garden. Like a bright star, crossing the sky.",
+   "start": 15.157,
+   "end": 18.956
+  },
+  {
+   "id": "cup",
+   "text": "The crew lives by a clock. Not by the Sun.",
+   "start": 19.356,
+   "end": 21.976
+  },
+  {
+   "id": "loop",
+   "text": "And here comes another sunrise.",
+   "start": 22.376,
+   "end": 24.057
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "How far can we see?",
+   0.4
+  ],
+  [
+   "moon",
+   "Fly with light. After one second, you're almost at the Moon.",
+   0.4
+  ],
+  [
+   "sun",
+   "Eight minutes? The Sun.",
+   0.4
+  ],
+  [
+   "star",
+   "Four years? The next star.",
+   0.4
+  ],
+  [
+   "gal",
+   "100,000 years? You cross our galaxy.",
+   0.4
+  ],
+  [
+   "and",
+   "Two and a half million? The next big galaxy.",
+   0.4
+  ],
+  [
+   "edge",
+   "And the edge of what we can see? 46 billion light years. In every direction.",
+   0.4
+  ],
+  [
+   "loop",
+   "And right in the middle is you.",
+   0.35
+  ]
+ ]
+}

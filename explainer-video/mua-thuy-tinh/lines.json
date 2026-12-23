@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This beautiful blue planet would cut you to pieces.",
+   0.4
+  ],
+  [
+   "far",
+   "It's 63 light years away. And it looks like a calm ocean.",
+   0.4
+  ],
+  [
+   "no",
+   "But there is no ocean. The blue comes from tiny bits of glass in the air.",
+   0.4
+  ],
+  [
+   "wind",
+   "The wind blows at 7,000 kilometres an hour. Almost six times the speed of sound.",
+   0.4
+  ],
+  [
+   "rain",
+   "So if it rains glass there, it rains sideways.",
+   0.4
+  ],
+  [
+   "hot",
+   "And it's around a thousand degrees.",
+   0.4
+  ],
+  [
+   "loop",
+   "So let's enjoy it from here.",
+   0.35
+  ]
+ ]
+}

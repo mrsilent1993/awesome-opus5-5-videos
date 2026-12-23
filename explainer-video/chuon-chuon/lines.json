@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Dragonflies used to be this big.",
+   0.4
+  ],
+  [
+   "size",
+   "Its wings were about 70 centimetres across. Like a pigeon's.",
+   0.4
+  ],
+  [
+   "old",
+   "It lived 300 million years ago. Before the dinosaurs. And before any bird.",
+   0.4
+  ],
+  [
+   "air",
+   "Why so big? Maybe it was the air. It probably had much more oxygen.",
+   0.4
+  ],
+  [
+   "tube",
+   "Insects breathe through tiny tubes. More oxygen can feed a bigger body.",
+   0.4
+  ],
+  [
+   "leg",
+   "And on the ground? A millipede, longer than you.",
+   0.4
+  ],
+  [
+   "loop",
+   "So if one lands on you, be happy it's small.",
+   0.35
+  ]
+ ]
+}

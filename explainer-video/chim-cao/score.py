@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('chim-cao','Eleven thousand metres','E',116,{'hook': ('big', [1, 6]), 'who': ('move', [4, 1, 5]), 'ev': ('big', [1, 6, 4, 5]), 'air': ('dark', [6, 4]), 'blood': ('move', [4, 1, 5]), 'goose': ('warm', [6, 4, 5]), 'loop': ('quiet', [1])},**{'lead': 'violins', 'ost': 'harp', 'motif': [(2, 0), (1, 2), (1, 4), (1, 5), (1, 4), (2, 2)]})

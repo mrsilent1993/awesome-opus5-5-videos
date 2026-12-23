@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "The sunlight on your face is about 170,000 years old.",
+   0.4
+  ],
+  [
+   "core",
+   "It was born in the middle of the Sun. At 15 million degrees.",
+   0.4
+  ],
+  [
+   "bump",
+   "But it got stuck. After less than a millimetre, it hit something, and bounced.",
+   0.4
+  ],
+  [
+   "walk",
+   "Left. Right. Back. Again, and again, for 170,000 years.",
+   0.4
+  ],
+  [
+   "ice",
+   "Mammoths came and went. Ice ages came and went.",
+   0.4
+  ],
+  [
+   "out",
+   "Then it got out. And it reached you in eight minutes.",
+   0.4
+  ],
+  [
+   "loop",
+   "All that way, just to warm your face.",
+   0.35
+  ]
+ ]
+}

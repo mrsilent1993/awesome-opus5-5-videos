@@ -1,0 +1,41 @@
+{
+ "duration": 23.826,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The Sun is screaming. You just can't hear it.",
+   "start": 0.15,
+   "end": 2.465
+  },
+  {
+   "id": "why",
+   "text": "Sound needs air. And space is almost empty.",
+   "start": 2.865,
+   "end": 5.767
+  },
+  {
+   "id": "loud",
+   "text": "But fill space with air, and the Sun would sound like a chainsaw. All day long.",
+   "start": 6.167,
+   "end": 10.553
+  },
+  {
+   "id": "cell",
+   "text": "The noise comes from bubbles of hot gas. Each one is bigger than France.",
+   "start": 10.953,
+   "end": 15.136
+  },
+  {
+   "id": "late",
+   "text": "Now turn off the Sun. It gets dark in eight minutes. But the scream goes on for 14 more years.",
+   "start": 15.536,
+   "end": 21.701
+  },
+  {
+   "id": "loop",
+   "text": "So enjoy the silence.",
+   "start": 22.101,
+   "end": 23.476
+  }
+ ]
+}

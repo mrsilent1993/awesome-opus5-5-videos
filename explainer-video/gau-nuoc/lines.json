@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This animal is half a millimetre long. And very hard to kill.",
+   0.4
+  ],
+  [
+   "who",
+   "It's a water bear. It may live in the moss near you.",
+   0.4
+  ],
+  [
+   "dry",
+   "When it dries out, it curls into a tiny ball, and almost stops living.",
+   0.4
+  ],
+  [
+   "ice",
+   "One was frozen for thirty years. It woke up, and laid eggs.",
+   0.4
+  ],
+  [
+   "spa",
+   "Some spent ten days in open space. Many survived.",
+   0.4
+  ],
+  [
+   "moon",
+   "And in 2019, a lander full of them crashed on the Moon.",
+   0.4
+  ],
+  [
+   "loop",
+   "Are they still there? Nobody has checked.",
+   0.35
+  ]
+ ]
+}

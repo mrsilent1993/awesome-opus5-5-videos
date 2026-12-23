@@ -1,0 +1,41 @@
+{
+ "duration": 23.691,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Count your cells. Less than half of them are human.",
+   "start": 0.15,
+   "end": 2.986
+  },
+  {
+   "id": "num",
+   "text": "You have about 30 trillion human cells. And about 38 trillion bacteria.",
+   "start": 3.386,
+   "end": 8.242
+  },
+  {
+   "id": "wei",
+   "text": "But they're tiny. All of them together weigh about 200 grams.",
+   "start": 8.642,
+   "end": 12.492
+  },
+  {
+   "id": "gut",
+   "text": "Almost all of them live in your gut. They help you digest food, and make vitamins.",
+   "start": 12.892,
+   "end": 17.737
+  },
+  {
+   "id": "wc",
+   "text": "And every time you go to the toilet, you become a little more human.",
+   "start": 18.137,
+   "end": 21.671
+  },
+  {
+   "id": "loop",
+   "text": "But tomorrow, they're back.",
+   "start": 22.071,
+   "end": 23.341
+  }
+ ]
+}

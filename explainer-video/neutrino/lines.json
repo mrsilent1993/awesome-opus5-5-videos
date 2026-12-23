@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "A hundred trillion ghosts just flew through you.",
+   0.4
+  ],
+  [
+   "who",
+   "They're called neutrinos. Most of them come from the Sun.",
+   0.4
+  ],
+  [
+   "night",
+   "And at night? They come up through the floor. The whole Earth can't stop them.",
+   0.4
+  ],
+  [
+   "lead",
+   "One could fly through a light year of solid lead before it hits anything.",
+   0.4
+  ],
+  [
+   "ice",
+   "To catch a few, scientists use a cubic kilometre of ice at the South Pole.",
+   0.4
+  ],
+  [
+   "life",
+   "In your whole life, about one will ever hit you.",
+   0.4
+  ],
+  [
+   "loop",
+   "And here come a hundred trillion more.",
+   0.35
+  ]
+ ]
+}

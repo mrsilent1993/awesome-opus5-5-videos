@@ -1,0 +1,47 @@
+{
+ "duration": 23.25,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Can you see the Great Wall from space? No.",
+   "start": 0.15,
+   "end": 2.603
+  },
+  {
+   "id": "long",
+   "text": "It's very long. Over 21,000 kilometres, with every piece.",
+   "start": 3.003,
+   "end": 7.024
+  },
+  {
+   "id": "wide",
+   "text": "But it's only about six metres wide. Like a small road.",
+   "start": 7.424,
+   "end": 10.754
+  },
+  {
+   "id": "hair",
+   "text": "From the space station, that's like spotting a single hair from five metres away.",
+   "start": 11.154,
+   "end": 15.505
+  },
+  {
+   "id": "col",
+   "text": "And it's the same colour as the hills.",
+   "start": 15.905,
+   "end": 17.728
+  },
+  {
+   "id": "see",
+   "text": "So what can you see? City lights. Easily.",
+   "start": 18.128,
+   "end": 20.403
+  },
+  {
+   "id": "loop",
+   "text": "This myth is older than space travel.",
+   "start": 20.803,
+   "end": 22.9
+  }
+ ]
+}

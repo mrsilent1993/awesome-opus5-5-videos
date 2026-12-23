@@ -71,9 +71,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 20 | 61 | Bao nhiêu bóng bay nhấc được bạn (ĐÃ XONG) | How many balloons would it take to lift you? | Khoảng 7.000 quả; cả ngôi nhà 10 triệu | Bầu trời |
 | 21 | 62 | Xáo bộ bài (ĐÃ XONG) | That order has never existed before. | Nhiều hơn số nguyên tử của Trái Đất | So sánh |
 | 21 | 63 | Đua các loài nhanh nhất (ĐÃ XONG) | Race the fastest animals on Earth. | Con ve bé xíu: 300 thân mỗi giây | Mặt đất |
-| 21 | 64 | Triệu, tỷ, nghìn tỷ giây | A million seconds is eleven days. | Một nghìn tỷ giây: gần 32.000 năm | So sánh thời gian |
-| 22 | 65 | Hố đen M87 | This black hole is bigger than all our planets' orbits. | 38 tỷ km | Vũ trụ |
-| 22 | 66 | Sao Kim | On this planet, a day is longer than a year. | Mặt trời mọc ở hướng tây | Vũ trụ |
+| 21 | 64 | Triệu, tỷ, nghìn tỷ giây (ĐÃ XONG) | A million seconds is eleven days. | Một nghìn tỷ giây: gần 32.000 năm | So sánh thời gian |
+| 22 | 65 | Hố đen M87 (ĐÃ XONG) | This black hole is bigger than all our planets' orbits. | 38 tỷ km | Vũ trụ |
+| 22 | 66 | Sao Kim (ĐÃ XONG) | On this planet, a day is longer than a year. | Mặt trời mọc ở hướng tây | Vũ trụ |
 | 22 | 67 | Bạch tuộc | Three hearts, and blue blood. | Phần lớn tế bào não nằm ở tay | Biển |
 | 23 | 68 | Cây cao nhất | The tallest tree started as a seed this small. | 116 m, cao hơn tượng Nữ thần Tự do | Mặt đất |
 | 23 | 69 | Mặt Trời tắt | What if the Sun went out, right now? | 8 phút đầu không ai biết | Vũ trụ |

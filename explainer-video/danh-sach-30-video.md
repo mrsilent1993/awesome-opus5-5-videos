@@ -63,9 +63,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 18 | 53 | Vì sao phi hành gia lơ lửng (ĐÃ XONG) | Why do astronauts float? | Trọng lực vẫn còn 90% | Vũ trụ |
 | 18 | 54 | Đồng xu rơi từ nhà chọc trời (ĐÃ XONG) | Drop a penny off a skyscraper. | Không chết ai, chỉ khoảng 40 km/h | Thành phố |
 | 19 | 55 | Mặt Trời giảm cân (ĐÃ XONG) | The Sun is losing weight. | Hơn 4 triệu tấn mỗi giây | Vũ trụ |
-| 19 | 56 | Đạn đại bác bay vòng quanh Trái Đất | Fire a cannonball fast enough. | 28.000 km/h thì thành vệ tinh | Vũ trụ |
-| 19 | 57 | Cả thế giới cùng nhảy | What if everyone jumped at once? | Trái Đất gần như không nhúc nhích | So sánh |
-| 20 | 58 | Mây nặng bao nhiêu | How heavy is a cloud? | Khoảng 500 tấn, bằng 100 con voi | Bầu trời |
-| 20 | 59 | Mặt Trăng đang đi xa | The Moon is leaving us. | 3,8 cm mỗi năm | Vũ trụ |
+| 19 | 56 | Đạn đại bác bay vòng quanh Trái Đất (ĐÃ XONG) | Fire a cannonball fast enough. | 28.000 km/h thì thành vệ tinh | Vũ trụ |
+| 19 | 57 | Cả thế giới cùng nhảy (ĐÃ XONG) | What if everyone jumped at once? | Trái Đất gần như không nhúc nhích | So sánh |
+| 20 | 58 | Mây nặng bao nhiêu (ĐÃ XONG) | How heavy is a cloud? | Khoảng 500 tấn, bằng 100 con voi | Bầu trời |
+| 20 | 59 | Mặt Trăng đang đi xa (ĐÃ XONG) | The Moon is leaving us. | 3,8 cm mỗi năm | Vũ trụ |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

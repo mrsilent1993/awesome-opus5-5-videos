@@ -166,8 +166,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 53 | 156 | Bẻ khớp | That crack is not your bones. | Tiếng bong bóng, không phải xương | Cơ thể |
 | 53 | 157 | Không tự cù được (ĐÃ XONG) | Tickle yourself. Go on. You can't. | Cần một con robot | Cơ thể |
 | 53 | 158 | Không thấy mắt mình đảo (ĐÃ XONG) | Look in a mirror. You will never see your own eyes move. | Não giấu khoảng trống ba lần mỗi giây | Cơ thể |
-| 54 | 159 | Ruột trải ra | Your gut, spread out flat, could cover a tennis court. | Nửa sân cầu lông, không phải sân tennis | Cơ thể |
-| 54 | 160 | Một sợi tóc | One hair can hold about 100 grams. | Cả đầu tóc: hai con voi (trên giấy) | Cơ thể |
+| 54 | 159 | Ruột trải ra (ĐÃ XONG) | Your gut, spread out flat, could cover a tennis court. | Nửa sân cầu lông, không phải sân tennis | Cơ thể |
+| 54 | 160 | Một sợi tóc (ĐÃ XONG) | One hair can hold about 100 grams. | Cả đầu tóc: hai con voi (trên giấy) | Cơ thể |
 | 54 | 161 | Thứ cứng nhất trong người | The hardest thing in your body is not bone. | Men răng, không mọc lại | Cơ thể |
 | 55 | 162 | Vân tay trước khi sinh | You got these before you were born. | Cùng kiểu toán với sọc ngựa vằn | Cơ thể |
 | 55 | 163 | Luôn thấy mũi mình | You can see your nose. Right now. | Não giấu nó đi | Cơ thể |

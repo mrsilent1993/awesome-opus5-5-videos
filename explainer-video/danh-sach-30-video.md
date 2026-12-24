@@ -159,9 +159,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 50 | 149 | Một vòng cơ thể trong một phút (ĐÃ XONG) | This cell is about to run around your whole body. In one minute. | Hồng cầu gấp mình để chui qua | Cơ thể |
 | 51 | 150 | Gan cắt nửa vẫn to lại (ĐÃ XONG) | Cut half of this away, and it grows back. | Một lá gan thành hai | Cơ thể |
 | 51 | 151 | Cay không phải vị (ĐÃ XONG) | Spicy is not a taste. It's pain. | Ớt mở khoá chuông báo cháy | Cơ thể |
-| 51 | 152 | Hắt hơi chậm hơn lời đồn | A sneeze flies at 100 miles an hour. Right? | 10 dặm/giờ, nhưng bay xa 8 m | Cơ thể |
+| 51 | 152 | Hắt hơi chậm hơn lời đồn (ĐÃ XONG) | A sneeze flies at 100 miles an hour. Right? | 10 dặm/giờ, nhưng bay xa 8 m | Cơ thể |
 | 52 | 153 | Da nhăn khi ngâm nước (ĐÃ XONG) | Your fingers don't wrinkle because they soak up water. | Lốp đi mưa của bàn tay | Cơ thể |
-| 52 | 154 | Bản đồ lưỡi là sai | This map of your tongue is wrong. | Chỗ nào cũng nếm được mọi vị | Cơ thể |
+| 52 | 154 | Bản đồ lưỡi là sai (ĐÃ XONG) | This map of your tongue is wrong. | Chỗ nào cũng nếm được mọi vị | Cơ thể |
 | 52 | 155 | Giọng thu âm là giọng thật (ĐÃ XONG) | That voice on the recording? That's really you. | Xương sọ thêm phần trầm | Cơ thể |
 | 53 | 156 | Bẻ khớp | That crack is not your bones. | Tiếng bong bóng, không phải xương | Cơ thể |
 | 53 | 157 | Không tự cù được (ĐÃ XONG) | Tickle yourself. Go on. You can't. | Cần một con robot | Cơ thể |

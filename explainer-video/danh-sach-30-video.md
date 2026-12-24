@@ -107,7 +107,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 32 | 97 | Ánh nắng 170.000 năm tuổi (ĐÃ XONG) | The sunlight on your face is about 170,000 years old. | Ra khỏi Mặt Trời rồi chỉ mất 8 phút | Vũ trụ |
 | 33 | 98 | Yellowstone (ĐÃ XONG) | Under this pretty pool sleeps a giant volcano. | Lần phun lớn nhất gấp 2.000 lần St. Helens | Lòng đất |
 | 33 | 99 | Ta nhìn được bao xa (ĐÃ XONG) | How far can we see? | 46 tỉ năm ánh sáng mọi hướng | Vũ trụ |
-| 34 | 100 | Âm thoa trong đồng hồ (Blender) | Inside this watch is a tiny tuning fork. | Rung 32.768 lần mỗi giây, lệch nửa giây một ngày | Máy móc |
+| 34 | 100 | Âm thoa trong đồng hồ (Blender) (ĐÃ XONG) | Inside this watch is a tiny tuning fork. | Rung 32.768 lần mỗi giây, lệch nửa giây một ngày | Máy móc |
 | 34 | 101 | Động cơ nổ 100 lần mỗi giây (Blender) (ĐÃ XONG) | On the highway, your engine explodes a hundred times a second. | Lửa hơn 2.000 độ mà pít tông không chảy | Máy móc |
 | 34 | 102 | Đường zigzag giữ căn nhà (Blender) | This tiny metal zigzag guards your whole house. | Ý tưởng đã khoảng 4.000 năm tuổi | Máy móc |
 | 35 | 103 | Sợi dây nóng hơn dung nham (Blender) (ĐÃ XONG) | This tiny wire is hotter than lava. | Một bóng đèn sáng từ năm 1901 | Máy móc |

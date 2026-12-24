@@ -130,8 +130,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 40 | 120 | Nhạn bay hai cực (ĐÃ XONG) | This bird weighs less than a phone. | Cả đời bay bằng 3 lần đi về Mặt Trăng | Bầu trời |
 | 41 | 121 | Tim chim ruồi (ĐÃ XONG) | This bird's heart can beat 1,200 times a minute. | Đêm tim chỉ còn khoảng 50 nhịp | Thu nhỏ |
 | 41 | 122 | Gõ kiến không đau đầu (ĐÃ XONG) | This bird hits its head thousands of times a day. | Sọ là búa cứng, bí mật ở kích thước | Thu nhỏ |
-| 41 | 123 | Khu rừng một cây | This forest is one single tree. | 47.000 thân, một bộ rễ | Lòng đất |
-| 42 | 124 | Sứa bất tử | This animal can become a baby again. | Bị thương thì quay về tuổi thơ | Biển sâu |
+| 41 | 123 | Khu rừng một cây (ĐÃ XONG) | This forest is one single tree. | 47.000 thân, một bộ rễ | Lòng đất |
+| 42 | 124 | Sứa bất tử (ĐÃ XONG) | This animal can become a baby again. | Bị thương thì quay về tuổi thơ | Biển sâu |
 | 42 | 125 | Ve sầu 17 năm | These insects can count to seventeen. | Số nguyên tố giúp né kẻ thù | Lòng đất |
 | 42 | 126 | Bay trên Titan | There's a world where you could fly. | Đeo cánh là bay, mưa khí hoá lỏng | Vũ trụ |
 | 43 | 127 | Biển trên Europa | This little moon has more water than Earth. | Biển sâu 100 km dưới băng | Vũ trụ |

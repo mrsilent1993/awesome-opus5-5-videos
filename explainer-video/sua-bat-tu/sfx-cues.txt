@@ -1,0 +1,17 @@
+  1.44s  notification-success-warm  -8 dB
+  2.45s  whoosh-fast-soft  -1 dB
+  2.82s  pop-medium-bubble  -5 dB
+  5.58s  whoosh-medium-soft  -1 dB
+  7.76s  transform-deflate  -3 dB
+  8.84s  whoosh-fast-soft  -1 dB
+ 11.04s  pop-large-bubble  -2 dB
+ 12.36s  whoosh-medium-soft  -1 dB
+ 12.98s  pop-small-bubble  -2 dB
+ 13.18s  pop-small-bubble  -2 dB
+ 13.38s  pop-medium-bubble  -2 dB
+ 14.41s  whoosh-fast-soft  -1 dB
+ 16.40s  whoosh-medium-soft  -2 dB
+ 17.70s  whoosh-medium-soft  -1 dB
+ 19.33s  impact-heavy-soft  -3 dB
+ 20.48s  whoosh-fast-soft  -1 dB
+ 21.84s  digital-power-up  -7 dB

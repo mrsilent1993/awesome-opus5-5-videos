@@ -154,7 +154,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 49 | 144 | Bốn triệu tế bào mỗi giây (ĐÃ XONG) | One second. You just made four million new cells. | 330 tỉ tế bào chỉ nặng 80 g | Cơ thể |
 | 49 | 145 | Bàn tay toàn tế bào chết (ĐÃ XONG) | Look at your hand. Everything you see is dead. | Khoảng một tháng thay hết lớp ngoài | Cơ thể |
 | 49 | 146 | Nổi da gà là bộ lông (ĐÃ XONG) | Goosebumps are your fur standing up. | Mất lông, vẫn còn công tắc | Cơ thể |
-| 50 | 147 | Não chạy bằng 20 watt | Your brain runs on less power than an old light bulb. | 2% cân nặng, 20% năng lượng | Cơ thể |
+| 50 | 147 | Não chạy bằng 20 watt (ĐÃ XONG) | Your brain runs on less power than an old light bulb. | 2% cân nặng, 20% năng lượng | Cơ thể |
 | 50 | 148 | Mắt nhìn lộn ngược (ĐÃ XONG) | Right now, you're seeing upside down. | Đeo kính đảo hình vẫn đạp xe được | Cơ thể |
 | 50 | 149 | Một vòng cơ thể trong một phút (ĐÃ XONG) | This cell is about to run around your whole body. In one minute. | Hồng cầu gấp mình để chui qua | Cơ thể |
 | 51 | 150 | Gan cắt nửa vẫn to lại (ĐÃ XONG) | Cut half of this away, and it grows back. | Một lá gan thành hai | Cơ thể |

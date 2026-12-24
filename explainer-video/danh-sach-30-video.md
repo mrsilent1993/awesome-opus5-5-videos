@@ -121,10 +121,10 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 37 | 111 | Đồng hồ GPS (ĐÃ XONG) | Up here, time runs faster. | Không chỉnh thì bản đồ sai 10 km mỗi ngày | Vũ trụ |
 | 38 | 112 | Giọt hắc ín (ĐÃ XONG) | This looks like a rock. But it's a liquid. | Gần một thế kỷ rơi chín giọt, chưa ai thấy | Thu nhỏ |
 | 38 | 113 | Vỏ sò trên Everest (ĐÃ XONG) | There are sea creatures on top of Mount Everest. | Đỉnh núi từng là đáy biển | Lòng đất |
-| 38 | 114 | Sa mạc nuôi rừng | The Amazon is fed by a desert. | Phốt pho từ một cái hồ đã chết | Bầu trời |
+| 38 | 114 | Sa mạc nuôi rừng (ĐÃ XONG) | The Amazon is fed by a desert. | Phốt pho từ một cái hồ đã chết | Bầu trời |
 | 39 | 115 | Địa Trung Hải cạn (ĐÃ XONG) | The Mediterranean was once mostly empty. | Nước tràn vào bằng hàng trăm sông Amazon | Biển sâu |
 | 39 | 116 | Titanic đang bị ăn (ĐÃ XONG) | Something is eating the Titanic. | Loài vi khuẩn mang tên con tàu | Biển sâu |
-| 39 | 117 | Cá mập 400 tuổi | This shark was born before the United States. | 150 tuổi mới trưởng thành | Biển sâu |
+| 39 | 117 | Cá mập 400 tuổi (ĐÃ XONG) | This shark was born before the United States. | 150 tuổi mới trưởng thành | Biển sâu |
 | 40 | 118 | Nín thở 3 giờ 42 phút (ĐÃ XONG) | This whale held its breath for 3 hours and 42 minutes. | Thách người xem nín thở theo | Biển sâu |
 | 40 | 119 | Cú đấm tôm tít (ĐÃ XONG) | This shrimp throws one of the fastest punches on Earth. | Nước bị xé, loé sáng | Biển sâu |
 | 40 | 120 | Nhạn bay hai cực (ĐÃ XONG) | This bird weighs less than a phone. | Cả đời bay bằng 3 lần đi về Mặt Trăng | Bầu trời |

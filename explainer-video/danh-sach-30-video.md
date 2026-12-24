@@ -144,8 +144,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 45 | 134 | Lá phổi trải ra (ĐÃ XONG) | Unfold your lungs, and they'd cover a whole apartment. | 480 triệu bong bóng | Thu nhỏ |
 | 46 | 135 | Bạn đang phát sáng (ĐÃ XONG) | You are glowing. Right now. | Sáng nhất khoảng 4 giờ chiều | Cơ thể |
 | 46 | 136 | Thở ra mỡ (ĐÃ XONG) | When you lose fat, where does it go? | 10 kg mỡ thì hơn 8 kg thở ra ngoài | Cơ thể |
-| 46 | 137 | Ngón tay như con rối | Your fingers have no muscles to move them. | Cơ nằm ở cẳng tay | Cơ thể |
-| 47 | 138 | Cơn đau đến muộn | Stub your toe, and the pain arrives late. | Xúc giác như xe đua, đau âm ỉ thì đi bộ | Cơ thể |
+| 46 | 137 | Ngón tay như con rối (ĐÃ XONG) | Your fingers have no muscles to move them. | Cơ nằm ở cẳng tay | Cơ thể |
+| 47 | 138 | Cơn đau đến muộn (ĐÃ XONG) | Stub your toe, and the pain arrives late. | Xúc giác như xe đua, đau âm ỉ thì đi bộ | Cơ thể |
 | 47 | 139 | Con số sai về mạch máu | You've heard this one. And it's probably wrong. | Không phải 100.000 km | Cơ thể |
 | 47 | 140 | Bồn tắm mỗi ngày | Every day, your kidneys fill a bathtub. | Thận lọc 180 lít | Cơ thể |
 | 48 | 141 | Phần cơ thể tự thở | One part of you breathes straight from the air. | Giác mạc không có mạch máu | Cơ thể |

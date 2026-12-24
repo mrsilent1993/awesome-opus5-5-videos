@@ -1,0 +1,87 @@
+X:1
+T:The day the sea came back
+M:4/4
+L:1/8
+Q:1/4=110
+K:Am
+V:LD inst=violins role=melody gain=0.95
+[M:12/8] !mark:hook! !mf! a2e'a'e''2c''2 f'2c''f''  |
+[M:23/8] !mark:dry! z23 |
+[M:6/8] !mark:burst! !f! a2e'a'e''2  |
+[M:21/8] !mark:flood! !f! f'2c''f'' d'2a'd'' a2e'a' e'2b'e'' f'2c''f''c'''  |
+[M:9/8] !mark:fill! !mf! d'2a'd'' e'2b'e''b''  |
+[M:13/8] !mark:proof! !mf! f'2c''f''c'''2a''2 d'2a'd''a''  |
+[M:9/8] !mark:loop! !mp! a2e'a'e''2c''2a  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=harp gain=0.75
+[M:12/8] !mf! Acecaece fac'a  |
+[M:23/8] z23 |
+[M:6/8] !f! Acecae  |
+[M:21/8] !f! fac'a dfaf Acec egbg fac'af'  |
+[M:9/8] !mf! dfaf egbge'  |
+[M:13/8] !mf! fac'af'c'ac' dfafd'  |
+[M:9/8] z9 |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:12/8] z12 |
+[M:23/8] z23 |
+[M:6/8] z6 |
+[M:21/8] z21 |
+[M:9/8] !mf! D2A2 E2B2z  |
+[M:13/8] z13 |
+[M:9/8] z9 |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:12/8] !mf! [A,CE]8 [FAc]4  |
+[M:23/8] !mf! [FAc]8 [DFA]8 [EGB]7  |
+[M:6/8] !f! [A,CE]6  |
+[M:21/8] !f! [FAc]4 [DFA]4 [A,CE]4 [EGB]4 [FAc]5  |
+[M:9/8] !mf! [DFA]4 [EGB]5  |
+[M:13/8] !mf! [FAc]8 [DFA]5  |
+[M:9/8] !mp! [A,CE]9  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:12/8] z12 |
+[M:23/8] !mf! [fac']8 [dfa]8 [egb]7  |
+[M:6/8] z6 |
+[M:21/8] z21 |
+[M:9/8] z9 |
+[M:13/8] z13 |
+[M:9/8] z9 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:12/8] !mf! A,8 F4  |
+[M:23/8] !mf! F8 D8 E7  |
+[M:6/8] !f! A,6  |
+[M:21/8] !f! F4 D4 A,4 E4 F5  |
+[M:9/8] z9 |
+[M:13/8] !mf! F8 D5  |
+[M:9/8] z9 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:12/8] !mf! e'' z a'' z c''' z a'' z c''' z f''' z  |
+[M:23/8] z23 |
+[M:6/8] z6 |
+[M:21/8] z21 |
+[M:9/8] z9 |
+[M:13/8] !mf! c''' z f''' z a''' z f''' z a'' z d''' z z  |
+[M:9/8] !mp! e'' z a'' z c''' z a'' z z  |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:12/8] !mf! A,,8 F,4  |
+[M:23/8] !mf! F,8 D,8 E,7  |
+[M:6/8] !f! A,,6  |
+[M:21/8] !f! F,4 D,4 A,,4 E,4 F,5  |
+[M:9/8] !mf! D,4 E,5  |
+[M:13/8] !mf! F,8 D,5  |
+[M:9/8] !mp! A,,9  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:12/8] z12 |
+[M:23/8] !mf! C,,8 C,,8 C,,7  |
+[M:6/8] !f! C,,4C,,2  |
+[M:21/8] !f! C,,4 C,,4 C,,4 C,,4 C,,4C,,1  |
+[M:9/8] !mf! C,,4 C,,5  |
+[M:13/8] z13 |
+[M:9/8] z9 |
+[M:8/8] z8 |

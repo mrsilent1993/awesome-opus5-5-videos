@@ -1,0 +1,16 @@
+  0.35s  whoosh-slow-hard  -5 dB
+  2.32s  cinematic-drum-big  -8 dB
+  2.96s  whoosh-fast-soft  -1 dB
+  4.88s  whoosh-medium-soft  -2 dB
+  6.24s  notification-success-sparkle  -9 dB
+  7.85s  whoosh-medium-soft  -1 dB
+  9.65s  data-number-land  -4 dB
+ 13.65s  whoosh-fast-soft  -1 dB
+ 14.48s  pop-medium-bubble  -5 dB
+ 16.40s  whoosh-medium-soft  -3 dB
+ 17.53s  whoosh-medium-soft  -1 dB
+ 20.23s  notification-success-sparkle  -9 dB
+ 21.11s  whoosh-fast-soft  -1 dB
+ 22.08s  bass-rumble-long  -9 dB
+ 25.48s  whoosh-medium-soft  -1 dB
+ 27.12s  cinematic-drum-big  -8 dB

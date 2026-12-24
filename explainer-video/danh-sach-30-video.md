@@ -151,7 +151,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 48 | 141 | Phần cơ thể tự thở (ĐÃ XONG) | One part of you breathes straight from the air. | Giác mạc không có mạch máu | Cơ thể |
 | 48 | 142 | Buổi sáng bạn cao hơn (ĐÃ XONG) | You were taller this morning. | Lên vũ trụ cao thêm 5 cm | Cơ thể |
 | 48 | 143 | Tai nghe được cả bề rộng nguyên tử (ĐÃ XONG) | Your ear can feel something smaller than an atom. | Lông trong tai không mọc lại | Cơ thể |
-| 49 | 144 | Bốn triệu tế bào mỗi giây | One second. You just made four million new cells. | 330 tỉ tế bào chỉ nặng 80 g | Cơ thể |
+| 49 | 144 | Bốn triệu tế bào mỗi giây (ĐÃ XONG) | One second. You just made four million new cells. | 330 tỉ tế bào chỉ nặng 80 g | Cơ thể |
 | 49 | 145 | Bàn tay toàn tế bào chết (ĐÃ XONG) | Look at your hand. Everything you see is dead. | Khoảng một tháng thay hết lớp ngoài | Cơ thể |
 | 49 | 146 | Nổi da gà là bộ lông (ĐÃ XONG) | Goosebumps are your fur standing up. | Mất lông, vẫn còn công tắc | Cơ thể |
 | 50 | 147 | Não chạy bằng 20 watt | Your brain runs on less power than an old light bulb. | 2% cân nặng, 20% năng lượng | Cơ thể |
@@ -171,6 +171,6 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 54 | 161 | Thứ cứng nhất trong người (ĐÃ XONG) | The hardest thing in your body is not bone. | Men răng, không mọc lại | Cơ thể |
 | 55 | 162 | Vân tay trước khi sinh | You got these before you were born. | Cùng kiểu toán với sọc ngựa vằn | Cơ thể |
 | 55 | 163 | Luôn thấy mũi mình (ĐÃ XONG) | You can see your nose. Right now. | Não giấu nó đi | Cơ thể |
-| 55 | 164 | Máu không bao giờ xanh | Your blood is never blue. | Cua móng ngựa thì xanh thật | Cơ thể |
+| 55 | 164 | Máu không bao giờ xanh (ĐÃ XONG) | Your blood is never blue. | Cua móng ngựa thì xanh thật | Cơ thể |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

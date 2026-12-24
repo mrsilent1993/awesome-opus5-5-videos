@@ -11,7 +11,7 @@ V:LD inst=violins role=melody gain=0.95
 [M:9/8] !mark:bone! !mf! d''a'f'a' e''b'g'b'e'  |
 [M:20/8] !mark:weigh! !mp! f''c''a'c''f'c''3 f''c''a'c''f'c''3 f''c''a'c''  |
 [M:12/8] !mark:gut! !mf! d''a'f'a'd'a'3 a'e'c'e'  |
-[M:16/8] !mark:loop! !f! a'e'c'e'ae'3 f''c''a'c''f'c''3  |
+[M:18/8] !mark:loop! !f! a'e'c'e'ae'3 f''c''a'c''f'c''3 a'e'  |
 [M:8/8] !mark:end! z8 |
 V:OS inst=marimba gain=0.75
 [M:15/8] !mf! Acecaece fac'af'c'a  |
@@ -20,7 +20,7 @@ V:OS inst=marimba gain=0.75
 [M:9/8] !mf! dfaf egbge'  |
 [M:20/8] z20 |
 [M:12/8] !mf! dfafd'afa Acec  |
-[M:16/8] !f! Acecaece fac'af'c'ac'  |
+[M:18/8] !f! Acecaece fac'af'c'ac' Ac  |
 [M:8/8] z8 |
 V:PZ inst=pizz gain=1.1
 [M:15/8] !mf! A,2E2A,2E2 F2c2F2z  |
@@ -29,7 +29,7 @@ V:PZ inst=pizz gain=1.1
 [M:9/8] !mf! D2A2 E2B2z  |
 [M:20/8] z20 |
 [M:12/8] z12 |
-[M:16/8] z16 |
+[M:18/8] z18 |
 [M:8/8] z8 |
 V:ST inst=strings gain=0.75
 [M:15/8] !mf! [A,CE]8 [FAc]7  |
@@ -38,7 +38,7 @@ V:ST inst=strings gain=0.75
 [M:9/8] !mf! [DFA]4 [EGB]5  |
 [M:20/8] !mp! [FAc]8 [FAc]8 [FAc]4  |
 [M:12/8] !mf! [DFA]8 [A,CE]4  |
-[M:16/8] !f! [A,CE]8 [FAc]8  |
+[M:18/8] !f! [A,CE]8 [FAc]8 [A,CE]2  |
 [M:8/8] z8 |
 V:TR inst=trem gain=0.6
 [M:15/8] z15 |
@@ -47,7 +47,7 @@ V:TR inst=trem gain=0.6
 [M:9/8] z9 |
 [M:20/8] z20 |
 [M:12/8] z12 |
-[M:16/8] z16 |
+[M:18/8] z18 |
 [M:8/8] z8 |
 V:HN inst=horns gain=0.8
 [M:15/8] z15 |
@@ -56,7 +56,7 @@ V:HN inst=horns gain=0.8
 [M:9/8] z9 |
 [M:20/8] z20 |
 [M:12/8] !mf! D8 A,4  |
-[M:16/8] !f! A,8 F8  |
+[M:18/8] !f! A,8 F8 A,2  |
 [M:8/8] z8 |
 V:GL inst=glock gain=0.4
 [M:15/8] z15 |
@@ -65,7 +65,7 @@ V:GL inst=glock gain=0.4
 [M:9/8] z9 |
 [M:20/8] !mp! c''' z f''' z a''' z f''' z c''' z f''' z a''' z f''' z c''' z f''' z  |
 [M:12/8] !mf! a'' z d''' z f''' z d''' z e'' z a'' z  |
-[M:16/8] z16 |
+[M:18/8] z18 |
 [M:8/8] z8 |
 V:BS inst=basses gain=1.1
 [M:15/8] !mf! A,,8 F,7  |
@@ -74,7 +74,7 @@ V:BS inst=basses gain=1.1
 [M:9/8] !mf! D,4 E,5  |
 [M:20/8] !mp! F,8 F,8 F,4  |
 [M:12/8] !mf! D,8 A,,4  |
-[M:16/8] !f! A,,8 F,8  |
+[M:18/8] !f! A,,8 F,8 A,,2  |
 [M:8/8] z8 |
 V:TK inst=drums kit=cinematic gain=0.13
 [M:15/8] !mf! C,,8 C,,7  |
@@ -83,5 +83,5 @@ V:TK inst=drums kit=cinematic gain=0.13
 [M:9/8] !mf! C,,4 C,,5  |
 [M:20/8] z20 |
 [M:12/8] z12 |
-[M:16/8] !f! C,,4C,,4 C,,4C,,4  |
+[M:18/8] !f! C,,4C,,4 C,,4C,,4 C,,2  |
 [M:8/8] z8 |

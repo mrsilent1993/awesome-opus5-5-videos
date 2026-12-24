@@ -116,11 +116,11 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 36 | 106 | Điểm mù trong mắt (ĐÃ XONG) | There's a hole in what you see. | Người xem tự thử được, lỗ rộng bằng 10 Trăng tròn | Thu nhỏ |
 | 36 | 107 | Hoàng hôn ma (ĐÃ XONG) | This Sun isn't really there. | Khi thấy Mặt Trời chạm biển thì nó đã lặn | Bầu trời |
 | 36 | 108 | Chạy nhanh hơn hoàng hôn (ĐÃ XONG) | Can you outrun a sunset? | Cách cực 20 km chỉ cần đi bộ | Bầu trời |
-| 37 | 109 | Đập Hoover nguội 125 năm | Left alone, this dam would need 125 years to cool down. | Hơn 900 km ống nước lạnh giấu bên trong | Máy móc |
-| 37 | 110 | Tàu leo đồi ở Panama | Every day, giant ships climb over a hill. | Không có máy bơm, 80 bể bơi mỗi chuyến | Máy móc |
-| 37 | 111 | Đồng hồ GPS | Up here, time runs faster. | Không chỉnh thì bản đồ sai 10 km mỗi ngày | Vũ trụ |
-| 38 | 112 | Giọt hắc ín | This looks like a rock. But it's a liquid. | Gần một thế kỷ rơi chín giọt, chưa ai thấy | Thu nhỏ |
-| 38 | 113 | Vỏ sò trên Everest | There are sea creatures on top of Mount Everest. | Đỉnh núi từng là đáy biển | Lòng đất |
+| 37 | 109 | Đập Hoover nguội 125 năm (ĐÃ XONG) | Left alone, this dam would need 125 years to cool down. | Hơn 900 km ống nước lạnh giấu bên trong | Máy móc |
+| 37 | 110 | Tàu leo đồi ở Panama (ĐÃ XONG) | Every day, giant ships climb over a hill. | Không có máy bơm, 80 bể bơi mỗi chuyến | Máy móc |
+| 37 | 111 | Đồng hồ GPS (ĐÃ XONG) | Up here, time runs faster. | Không chỉnh thì bản đồ sai 10 km mỗi ngày | Vũ trụ |
+| 38 | 112 | Giọt hắc ín (ĐÃ XONG) | This looks like a rock. But it's a liquid. | Gần một thế kỷ rơi chín giọt, chưa ai thấy | Thu nhỏ |
+| 38 | 113 | Vỏ sò trên Everest (ĐÃ XONG) | There are sea creatures on top of Mount Everest. | Đỉnh núi từng là đáy biển | Lòng đất |
 | 38 | 114 | Sa mạc nuôi rừng | The Amazon is fed by a desert. | Phốt pho từ một cái hồ đã chết | Bầu trời |
 | 39 | 115 | Địa Trung Hải cạn | The Mediterranean was once mostly empty. | Nước tràn vào bằng hàng trăm sông Amazon | Biển sâu |
 | 39 | 116 | Titanic đang bị ăn | Something is eating the Titanic. | Loài vi khuẩn mang tên con tàu | Biển sâu |

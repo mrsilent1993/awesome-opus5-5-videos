@@ -150,7 +150,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 47 | 140 | Bồn tắm mỗi ngày (ĐÃ XONG) | Every day, your kidneys fill a bathtub. | Thận lọc 180 lít | Cơ thể |
 | 48 | 141 | Phần cơ thể tự thở (ĐÃ XONG) | One part of you breathes straight from the air. | Giác mạc không có mạch máu | Cơ thể |
 | 48 | 142 | Buổi sáng bạn cao hơn | You were taller this morning. | Lên vũ trụ cao thêm 5 cm | Cơ thể |
-| 48 | 143 | Tai nghe được cả bề rộng nguyên tử | Your ear can feel something smaller than an atom. | Lông trong tai không mọc lại | Cơ thể |
+| 48 | 143 | Tai nghe được cả bề rộng nguyên tử (ĐÃ XONG) | Your ear can feel something smaller than an atom. | Lông trong tai không mọc lại | Cơ thể |
 | 49 | 144 | Bốn triệu tế bào mỗi giây | One second. You just made four million new cells. | 330 tỉ tế bào chỉ nặng 80 g | Cơ thể |
 | 49 | 145 | Bàn tay toàn tế bào chết | Look at your hand. Everything you see is dead. | Khoảng một tháng thay hết lớp ngoài | Cơ thể |
 | 49 | 146 | Nổi da gà là bộ lông | Goosebumps are your fur standing up. | Mất lông, vẫn còn công tắc | Cơ thể |

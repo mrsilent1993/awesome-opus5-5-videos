@@ -1,0 +1,87 @@
+X:1
+T:Taller
+M:4/4
+L:1/8
+Q:1/4=104
+K:C
+V:LD inst=violins role=melody gain=0.95
+[M:6/8] !mark:hook! !mf! cegc fa  |
+[M:6/8] !mark:num! !mp! dfadfd'  |
+[M:9/8] !mark:disc! !mf! ac'e'a fac'fa  |
+[M:7/8] !mark:day! z7 |
+[M:9/8] !mark:night! !mf! fac'f cegce  |
+[M:17/8] !mark:space! !f! ac'e'a fac'f gbd'g ac'e'ac'  |
+[M:7/8] !mark:loop! !mf! cegcec'g  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=marimba gain=0.75
+[M:6/8] !mf! CEGE FA  |
+[M:6/8] z6 |
+[M:9/8] !mf! Acec FAcAf  |
+[M:7/8] z7 |
+[M:9/8] !mf! FAcA CEGEc  |
+[M:17/8] !f! Acec FAcA GBdB Aceca  |
+[M:7/8] !mf! CEGEcGE  |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:6/8] !mf! C,2G,2 F,2  |
+[M:6/8] z6 |
+[M:9/8] !mf! A,2E2 F,2C2z  |
+[M:7/8] z7 |
+[M:9/8] z9 |
+[M:17/8] z17 |
+[M:7/8] !mf! C,2G,2C,2z  |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:6/8] !mf! [C,E,G,]4 [F,A,C]2  |
+[M:6/8] !mp! [D,F,A,]6  |
+[M:9/8] !mf! [A,CE]4 [F,A,C]5  |
+[M:7/8] !mf! [D,F,A,]4 [G,B,D]3  |
+[M:9/8] !mf! [F,A,C]4 [C,E,G,]5  |
+[M:17/8] !f! [A,CE]4 [F,A,C]4 [G,B,D]4 [A,CE]5  |
+[M:7/8] !mf! [C,E,G,]7  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:6/8] z6 |
+[M:6/8] z6 |
+[M:9/8] z9 |
+[M:7/8] !mf! [DFA]4 [GBd]3  |
+[M:9/8] z9 |
+[M:17/8] z17 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:6/8] z6 |
+[M:6/8] z6 |
+[M:9/8] z9 |
+[M:7/8] !mf! D,4 G,3  |
+[M:9/8] !mf! F,4 C,5  |
+[M:17/8] !f! A,4 F,4 G,4 A,5  |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:6/8] z6 |
+[M:6/8] !mp! a' z d'' z f'' z  |
+[M:9/8] z9 |
+[M:7/8] z7 |
+[M:9/8] !mf! c'' z f'' z g' z c'' z z  |
+[M:17/8] z17 |
+[M:7/8] z7 |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:6/8] !mf! C,,4 F,,2  |
+[M:6/8] !mp! D,,6  |
+[M:9/8] !mf! A,,4 F,,5  |
+[M:7/8] !mf! D,,4 G,,3  |
+[M:9/8] !mf! F,,4 C,,5  |
+[M:17/8] !f! A,,4 F,,4 G,,4 A,,5  |
+[M:7/8] !mf! C,,7  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:6/8] !mf! C,,4 C,,2  |
+[M:6/8] z6 |
+[M:9/8] !mf! C,,4 C,,5  |
+[M:7/8] !mf! C,,4 C,,3  |
+[M:9/8] z9 |
+[M:17/8] !f! C,,4 C,,4 C,,4 C,,4C,,1  |
+[M:7/8] !mf! C,,7  |
+[M:8/8] z8 |

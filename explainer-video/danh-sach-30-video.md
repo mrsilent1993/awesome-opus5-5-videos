@@ -163,13 +163,13 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 52 | 153 | Da nhăn khi ngâm nước (ĐÃ XONG) | Your fingers don't wrinkle because they soak up water. | Lốp đi mưa của bàn tay | Cơ thể |
 | 52 | 154 | Bản đồ lưỡi là sai (ĐÃ XONG) | This map of your tongue is wrong. | Chỗ nào cũng nếm được mọi vị | Cơ thể |
 | 52 | 155 | Giọng thu âm là giọng thật (ĐÃ XONG) | That voice on the recording? That's really you. | Xương sọ thêm phần trầm | Cơ thể |
-| 53 | 156 | Bẻ khớp | That crack is not your bones. | Tiếng bong bóng, không phải xương | Cơ thể |
+| 53 | 156 | Bẻ khớp (ĐÃ XONG) | That crack is not your bones. | Tiếng bong bóng, không phải xương | Cơ thể |
 | 53 | 157 | Không tự cù được (ĐÃ XONG) | Tickle yourself. Go on. You can't. | Cần một con robot | Cơ thể |
 | 53 | 158 | Không thấy mắt mình đảo (ĐÃ XONG) | Look in a mirror. You will never see your own eyes move. | Não giấu khoảng trống ba lần mỗi giây | Cơ thể |
 | 54 | 159 | Ruột trải ra (ĐÃ XONG) | Your gut, spread out flat, could cover a tennis court. | Nửa sân cầu lông, không phải sân tennis | Cơ thể |
 | 54 | 160 | Một sợi tóc (ĐÃ XONG) | One hair can hold about 100 grams. | Cả đầu tóc: hai con voi (trên giấy) | Cơ thể |
 | 54 | 161 | Thứ cứng nhất trong người (ĐÃ XONG) | The hardest thing in your body is not bone. | Men răng, không mọc lại | Cơ thể |
-| 55 | 162 | Vân tay trước khi sinh | You got these before you were born. | Cùng kiểu toán với sọc ngựa vằn | Cơ thể |
+| 55 | 162 | Vân tay trước khi sinh (ĐÃ XONG) | You got these before you were born. | Cùng kiểu toán với sọc ngựa vằn | Cơ thể |
 | 55 | 163 | Luôn thấy mũi mình (ĐÃ XONG) | You can see your nose. Right now. | Não giấu nó đi | Cơ thể |
 | 55 | 164 | Máu không bao giờ xanh (ĐÃ XONG) | Your blood is never blue. | Cua móng ngựa thì xanh thật | Cơ thể |
 

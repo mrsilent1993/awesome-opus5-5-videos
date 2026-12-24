@@ -1,5 +1,5 @@
 {
- "duration": 21.879,
+ "duration": 22.18,
  "lines": [
   {
    "id": "hook",
@@ -39,9 +39,9 @@
   },
   {
    "id": "loop",
-   "text": "Since this video started? A hundred million new pieces of you.",
+   "text": "Since this video started? More than eighty million new pieces of you.",
    "start": 18.001,
-   "end": 21.529
+   "end": 21.83
   }
  ]
 }

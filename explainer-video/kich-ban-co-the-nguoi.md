@@ -128,6 +128,6 @@ Nguồn: [MIT News, màng nhĩ rung chưa tới bề rộng nguyên tử](https:
 | Nhà máy | They're built *inside your bones.* | Chúng được làm bên trong xương. | Bổ đôi xương, tuỷ đỏ như nhà máy |
 | Bất ngờ | And all of them together weigh about *80 grams.* Less than *a deck of cards.* | Tất cả cộng lại chỉ khoảng 80 gam, nhẹ hơn một bộ bài. | Cân: bộ bài nặng hơn |
 | Phần còn lại | Your gut gets *a new lining* every few days. | Ruột thay lớp lót mới sau vài ngày. | Lớp tế bào ruột đẩy nhau lên |
-| Lặp | Since this video started? *A hundred million* new pieces of you. | Từ đầu video tới giờ? Một trăm triệu mảnh mới của bạn. | Bộ đếm dừng, về lại nhịp đồng hồ |
+| Lặp | Since this video started? *More than eighty million* new pieces of you. | Từ đầu video tới giờ? Hơn tám mươi triệu mảnh mới của bạn. | Bộ đếm dừng, về lại nhịp đồng hồ |
 
-Nguồn: [Sender & Milo 2021, Nature Medicine](https://www.gwern.net/doc/biology/2021-sender.pdf), [Scientific American](https://www.scientificamerican.com/article/our-bodies-replace-billions-of-cells-every-day/). 330 tỉ chia 86.400 giây ≈ 3,8 triệu; 26 giây ≈ 100 triệu (tự tính). Bộ bài khoảng 90–100 g, chưa tra.
+Nguồn: [Sender & Milo 2021, Nature Medicine](https://www.gwern.net/doc/biology/2021-sender.pdf), [Scientific American](https://www.scientificamerican.com/article/our-bodies-replace-billions-of-cells-every-day/). 330 tỉ chia 86.400 giây ≈ 3,8 triệu; 22 giây ≈ 84 triệu (tự tính). Bộ bài khoảng 90–100 g, chưa tra.

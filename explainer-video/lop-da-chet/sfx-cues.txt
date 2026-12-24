@@ -1,0 +1,16 @@
+  2.22s  bass-rumble-long  -8 dB
+  2.86s  whoosh-fast-soft  -1 dB
+  4.54s  pop-medium-bubble  -4 dB
+  5.89s  whoosh-medium-soft  -1 dB
+  8.06s  riser-1s-soft  -3 dB
+  8.97s  whoosh-fast-soft  -1 dB
+  9.58s  impact-heavy-soft  -6 dB
+ 10.88s  data-number-land  -6 dB
+ 13.45s  whoosh-medium-soft  -1 dB
+ 14.70s  data-number-land  -6 dB
+ 15.31s  whoosh-fast-soft  -1 dB
+ 15.66s  whoosh-slow-hard  -6 dB
+ 16.46s  pop-small-bubble  -2 dB
+ 17.26s  pop-small-bubble  -2 dB
+ 18.14s  whoosh-medium-soft  -1 dB
+ 19.74s  notification-success-warm  -9 dB

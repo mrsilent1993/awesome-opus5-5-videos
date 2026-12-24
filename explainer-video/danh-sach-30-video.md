@@ -113,8 +113,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 35 | 103 | Sợi dây nóng hơn dung nham (Blender) (ĐÃ XONG) | This tiny wire is hotter than lava. | Một bóng đèn sáng từ năm 1901 | Máy móc |
 | 35 | 104 | Cánh tay bay trên gương (Blender) (ĐÃ XONG) | This arm is flying over a spinning mirror. | Bay cao 5 nanômét, dấu vân tay thành quả núi | Máy móc |
 | 35 | 105 | Tàu hoả có phần chạy lùi (ĐÃ XONG) | Part of every moving train is going backwards. | Gờ bánh thấp hơn ray quay ngược chiều | Máy móc |
-| 36 | 106 | Điểm mù trong mắt | There's a hole in what you see. | Người xem tự thử được, lỗ rộng bằng 10 Trăng tròn | Thu nhỏ |
-| 36 | 107 | Hoàng hôn ma | This Sun isn't really there. | Khi thấy Mặt Trời chạm biển thì nó đã lặn | Bầu trời |
+| 36 | 106 | Điểm mù trong mắt (ĐÃ XONG) | There's a hole in what you see. | Người xem tự thử được, lỗ rộng bằng 10 Trăng tròn | Thu nhỏ |
+| 36 | 107 | Hoàng hôn ma (ĐÃ XONG) | This Sun isn't really there. | Khi thấy Mặt Trời chạm biển thì nó đã lặn | Bầu trời |
 | 36 | 108 | Chạy nhanh hơn hoàng hôn (ĐÃ XONG) | Can you outrun a sunset? | Cách cực 20 km chỉ cần đi bộ | Bầu trời |
 | 37 | 109 | Đập Hoover nguội 125 năm | Left alone, this dam would need 125 years to cool down. | Hơn 900 km ống nước lạnh giấu bên trong | Máy móc |
 | 37 | 110 | Tàu leo đồi ở Panama | Every day, giant ships climb over a hill. | Không có máy bơm, 80 bể bơi mỗi chuyến | Máy móc |

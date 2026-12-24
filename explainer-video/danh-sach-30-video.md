@@ -170,7 +170,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 54 | 160 | Một sợi tóc (ĐÃ XONG) | One hair can hold about 100 grams. | Cả đầu tóc: hai con voi (trên giấy) | Cơ thể |
 | 54 | 161 | Thứ cứng nhất trong người (ĐÃ XONG) | The hardest thing in your body is not bone. | Men răng, không mọc lại | Cơ thể |
 | 55 | 162 | Vân tay trước khi sinh | You got these before you were born. | Cùng kiểu toán với sọc ngựa vằn | Cơ thể |
-| 55 | 163 | Luôn thấy mũi mình | You can see your nose. Right now. | Não giấu nó đi | Cơ thể |
+| 55 | 163 | Luôn thấy mũi mình (ĐÃ XONG) | You can see your nose. Right now. | Não giấu nó đi | Cơ thể |
 | 55 | 164 | Máu không bao giờ xanh | Your blood is never blue. | Cua móng ngựa thì xanh thật | Cơ thể |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

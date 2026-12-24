@@ -17,11 +17,12 @@ while J["gq"] or J["cq"] or J["live"]:
         f,k,parts=e;s=sh(f"sh {S}/kst.sh status {U}/{k}")
         if "COMPLETE" in s or "ERROR" in s or "CANCEL" in s:
             d=f"{S}/gout/{k}";os.makedirs(d,exist_ok=True)
-            for _ in range(6):
+            for _ in range(3):
                 sh(f"sh {S}/kst.sh output {U}/{k} -p {d}");T=glob.glob(d+"/*.tar")
                 if T:break
-                time.sleep(60)
+                time.sleep(120)
             if f in J.setdefault("fin",[]):J["live"].remove(e);continue
+            if not T:say("no files yet, will retry",k);continue   # usually rate limit 429: keep the job and try again next round
             for t in T:tarfile.open(t).extractall(f"{f}/out/f",filter="data")
             n=len(glob.glob(f"{f}/out/f/0*.jpg"));say("DONE",k,n,"frames",s.strip()[-40:]);J["live"].remove(e);J["got"][f]=J["got"].get(f,0)+1
             if J["got"][f]>=parts:J["fin"].append(f);open(S+"/g.xong","a").write(f"{f} {n}\n")
@@ -33,5 +34,5 @@ while J["gq"] or J["cq"] or J["live"]:
         f,i=J["cq"][0]
         if not push(f,f"cpu-{f}-{i}","cpu",dict(C,start=i)):nx=time.time()+300;break
         J["live"].append([f,f"cpu-{f}-{i}",5]);J["cq"].pop(0);J["gq"]=[g for g in J["gq"] if g!=f];time.sleep(3)
-    json.dump(J,open(P,"w"));time.sleep(60)
+    json.dump(J,open(P,"w"));time.sleep(240)   # polling faster gets 429 from Kaggle
 say("ALL DONE")

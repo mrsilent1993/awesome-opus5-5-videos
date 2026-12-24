@@ -132,9 +132,9 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 41 | 122 | Gõ kiến không đau đầu (ĐÃ XONG) | This bird hits its head thousands of times a day. | Sọ là búa cứng, bí mật ở kích thước | Thu nhỏ |
 | 41 | 123 | Khu rừng một cây (ĐÃ XONG) | This forest is one single tree. | 47.000 thân, một bộ rễ | Lòng đất |
 | 42 | 124 | Sứa bất tử (ĐÃ XONG) | This animal can become a baby again. | Bị thương thì quay về tuổi thơ | Biển sâu |
-| 42 | 125 | Ve sầu 17 năm | These insects can count to seventeen. | Số nguyên tố giúp né kẻ thù | Lòng đất |
-| 42 | 126 | Bay trên Titan | There's a world where you could fly. | Đeo cánh là bay, mưa khí hoá lỏng | Vũ trụ |
-| 43 | 127 | Biển trên Europa | This little moon has more water than Earth. | Biển sâu 100 km dưới băng | Vũ trụ |
+| 42 | 125 | Ve sầu 17 năm (ĐÃ XONG) | These insects can count to seventeen. | Số nguyên tố giúp né kẻ thù | Lòng đất |
+| 42 | 126 | Bay trên Titan (ĐÃ XONG) | There's a world where you could fly. | Đeo cánh là bay, mưa khí hoá lỏng | Vũ trụ |
+| 43 | 127 | Biển trên Europa (ĐÃ XONG) | This little moon has more water than Earth. | Biển sâu 100 km dưới băng | Vũ trụ |
 | 43 | 128 | Đêm 42 năm | On this planet, a night can last 42 years. | 42 tuổi mới thấy bình minh đầu tiên | Vũ trụ |
 | 43 | 129 | Sao từ | This star could wipe your credit card from halfway to the Moon. | Kéo nguyên tử thành cây kim | Vũ trụ |
 | 44 | 130 | Hai thiên hà va nhau | Two galaxies may crash. And you wouldn't feel a thing. | Khả năng chỉ còn 50/50 | Vũ trụ |

@@ -1,0 +1,17 @@
+  1.52s  data-number-land  -5 dB
+  2.33s  whoosh-fast-soft  -1 dB
+  2.60s  bass-rumble-long  -10 dB
+  5.12s  data-number-land  -5 dB
+  5.85s  whoosh-medium-soft  -1 dB
+  7.92s  whoosh-slow-hard  -3 dB
+  8.48s  bass-rumble-long  -7 dB
+ 11.06s  whoosh-fast-soft  -1 dB
+ 12.24s  digital-power-down  -10 dB
+ 13.92s  pop-medium-bubble  -4 dB
+ 14.49s  whoosh-medium-soft  -1 dB
+ 15.92s  data-number-land  -5 dB
+ 16.32s  notification-success-sparkle  -10 dB
+ 19.89s  whoosh-fast-soft  -1 dB
+ 21.20s  whoosh-medium-soft  -4 dB
+ 21.78s  whoosh-medium-soft  -1 dB
+ 22.72s  riser-1s-soft  -5 dB

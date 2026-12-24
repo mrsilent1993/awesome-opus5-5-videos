@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Two galaxies may crash. And you wouldn't feel a thing.",
+   0.4
+  ],
+  [
+   "who",
+   "This is ours. And that's Andromeda. A trillion stars, coming our way.",
+   0.4
+  ],
+  [
+   "gap",
+   "But stars are tiny. Make the Sun a ping pong ball. The next star is 1,100 kilometres away.",
+   0.4
+  ],
+  [
+   "pass",
+   "So the galaxies pass through each other like two clouds.",
+   0.4
+  ],
+  [
+   "odds",
+   "And will they? New numbers say it's about fifty-fifty.",
+   0.4
+  ],
+  [
+   "time",
+   "If it happens, it's still billions of years away.",
+   0.4
+  ],
+  [
+   "loop",
+   "So relax. And look up.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "As a baby, you had more bones than you do now.",
+   0.4
+  ],
+  [
+   "num",
+   "Almost 300. An adult has only 206.",
+   0.4
+  ],
+  [
+   "where",
+   "You didn't lose them. They grew together.",
+   0.4
+  ],
+  [
+   "skull",
+   "Your skull came in pieces. So it could squeeze when you were born.",
+   0.4
+  ],
+  [
+   "ear",
+   "The smallest bone is in your ear. It's like a grain of rice.",
+   0.4
+  ],
+  [
+   "new",
+   "And your skeleton keeps rebuilding itself. About ten percent every year.",
+   0.4
+  ],
+  [
+   "loop",
+   "So your bones are younger than you.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This shrimp throws one of the fastest punches on Earth.",
+   0.4
+  ],
+  [
+   "how",
+   "Its arm is a spring. It locks. It loads. And it lets go.",
+   0.4
+  ],
+  [
+   "speed",
+   "80 kilometres an hour. Underwater.",
+   0.4
+  ],
+  [
+   "blink",
+   "You could blink once, and miss thirty punches.",
+   0.4
+  ],
+  [
+   "bub",
+   "It's so fast, the water tears apart. Bubbles collapse, with a flash of heat and light.",
+   0.4
+  ],
+  [
+   "force",
+   "It hits with thousands of times its own weight.",
+   0.4
+  ],
+  [
+   "loop",
+   "So please, don't tap on the glass.",
+   0.35
+  ]
+ ]
+}

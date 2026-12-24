@@ -1,0 +1,53 @@
+{
+ "duration": 28.088,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "There's a hole in what you see. And I can prove it.",
+   "start": 0.15,
+   "end": 2.755
+  },
+  {
+   "id": "do",
+   "text": "Close your left eye. Stare at the cross with your right. Don't look away.",
+   "start": 3.155,
+   "end": 6.888
+  },
+  {
+   "id": "near",
+   "text": "Now bring your phone slowly closer.",
+   "start": 7.588,
+   "end": 9.347
+  },
+  {
+   "id": "gone",
+   "text": "There. The dot just disappeared.",
+   "start": 12.547,
+   "end": 14.208
+  },
+  {
+   "id": "why",
+   "text": "That's where a cable leaves your eye. A million wires to your brain. And nothing there that can see.",
+   "start": 14.608,
+   "end": 20.107
+  },
+  {
+   "id": "fill",
+   "text": "So your brain paints over the hole. It guesses.",
+   "start": 20.507,
+   "end": 23.135
+  },
+  {
+   "id": "size",
+   "text": "And the hole is as wide as ten full Moons.",
+   "start": 23.535,
+   "end": 25.871
+  },
+  {
+   "id": "loop",
+   "text": "You've had it your whole life.",
+   "start": 26.271,
+   "end": 27.738
+  }
+ ]
+}

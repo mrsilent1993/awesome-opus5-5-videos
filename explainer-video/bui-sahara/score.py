@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('bui-sahara','The desert that feeds a forest','D',106,{'hook': ('warm', [1, 4]), 'wind': ('big', [6, 4, 5]), 'fly': ('move', [4, 1, 5]), 'why': ('quiet', [6, 4]), 'lose': ('move', [1, 4, 5]), 'lake': ('warm', [6, 4, 5]), 'loop': ('quiet', [1])},**{'lead': 'flute', 'ost': 'marimba', 'motif': [(2, 0), (1, 2), (1, 4), (2, 5), (2, 2)]})

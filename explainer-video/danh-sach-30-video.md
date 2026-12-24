@@ -112,5 +112,35 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 34 | 102 | Đường zigzag giữ căn nhà (Blender) (ĐÃ XONG) | This tiny metal zigzag guards your whole house. | Ý tưởng đã khoảng 4.000 năm tuổi | Máy móc |
 | 35 | 103 | Sợi dây nóng hơn dung nham (Blender) (ĐÃ XONG) | This tiny wire is hotter than lava. | Một bóng đèn sáng từ năm 1901 | Máy móc |
 | 35 | 104 | Cánh tay bay trên gương (Blender) (ĐÃ XONG) | This arm is flying over a spinning mirror. | Bay cao 5 nanômét, dấu vân tay thành quả núi | Máy móc |
+| 35 | 105 | Tàu hoả có phần chạy lùi (ĐÃ XONG) | Part of every moving train is going backwards. | Gờ bánh thấp hơn ray quay ngược chiều | Máy móc |
+| 36 | 106 | Điểm mù trong mắt | There's a hole in what you see. | Người xem tự thử được, lỗ rộng bằng 10 Trăng tròn | Thu nhỏ |
+| 36 | 107 | Hoàng hôn ma | This Sun isn't really there. | Khi thấy Mặt Trời chạm biển thì nó đã lặn | Bầu trời |
+| 36 | 108 | Chạy nhanh hơn hoàng hôn (ĐÃ XONG) | Can you outrun a sunset? | Cách cực 20 km chỉ cần đi bộ | Bầu trời |
+| 37 | 109 | Đập Hoover nguội 125 năm | Left alone, this dam would need 125 years to cool down. | Hơn 900 km ống nước lạnh giấu bên trong | Máy móc |
+| 37 | 110 | Tàu leo đồi ở Panama | Every day, giant ships climb over a hill. | Không có máy bơm, 80 bể bơi mỗi chuyến | Máy móc |
+| 37 | 111 | Đồng hồ GPS | Up here, time runs faster. | Không chỉnh thì bản đồ sai 10 km mỗi ngày | Vũ trụ |
+| 38 | 112 | Giọt hắc ín | This looks like a rock. But it's a liquid. | Gần một thế kỷ rơi chín giọt, chưa ai thấy | Thu nhỏ |
+| 38 | 113 | Vỏ sò trên Everest | There are sea creatures on top of Mount Everest. | Đỉnh núi từng là đáy biển | Lòng đất |
+| 38 | 114 | Sa mạc nuôi rừng | The Amazon is fed by a desert. | Phốt pho từ một cái hồ đã chết | Bầu trời |
+| 39 | 115 | Địa Trung Hải cạn | The Mediterranean was once mostly empty. | Nước tràn vào bằng hàng trăm sông Amazon | Biển sâu |
+| 39 | 116 | Titanic đang bị ăn | Something is eating the Titanic. | Loài vi khuẩn mang tên con tàu | Biển sâu |
+| 39 | 117 | Cá mập 400 tuổi | This shark was born before the United States. | 150 tuổi mới trưởng thành | Biển sâu |
+| 40 | 118 | Nín thở 3 giờ 42 phút | This whale held its breath for 3 hours and 42 minutes. | Thách người xem nín thở theo | Biển sâu |
+| 40 | 119 | Cú đấm tôm tít | This shrimp throws one of the fastest punches on Earth. | Nước bị xé, loé sáng | Biển sâu |
+| 40 | 120 | Nhạn bay hai cực | This bird weighs less than a phone. | Cả đời bay bằng 3 lần đi về Mặt Trăng | Bầu trời |
+| 41 | 121 | Tim chim ruồi | This bird's heart can beat 1,200 times a minute. | Đêm tim chỉ còn khoảng 50 nhịp | Thu nhỏ |
+| 41 | 122 | Gõ kiến không đau đầu | This bird hits its head thousands of times a day. | Sọ là búa cứng, bí mật ở kích thước | Thu nhỏ |
+| 41 | 123 | Khu rừng một cây | This forest is one single tree. | 47.000 thân, một bộ rễ | Lòng đất |
+| 42 | 124 | Sứa bất tử | This animal can become a baby again. | Bị thương thì quay về tuổi thơ | Biển sâu |
+| 42 | 125 | Ve sầu 17 năm | These insects can count to seventeen. | Số nguyên tố giúp né kẻ thù | Lòng đất |
+| 42 | 126 | Bay trên Titan | There's a world where you could fly. | Đeo cánh là bay, mưa khí hoá lỏng | Vũ trụ |
+| 43 | 127 | Biển trên Europa | This little moon has more water than Earth. | Biển sâu 100 km dưới băng | Vũ trụ |
+| 43 | 128 | Đêm 42 năm | On this planet, a night can last 42 years. | 42 tuổi mới thấy bình minh đầu tiên | Vũ trụ |
+| 43 | 129 | Sao từ | This star could wipe your credit card from halfway to the Moon. | Kéo nguyên tử thành cây kim | Vũ trụ |
+| 44 | 130 | Hai thiên hà va nhau | Two galaxies may crash. And you wouldn't feel a thing. | Khả năng chỉ còn 50/50 | Vũ trụ |
+| 44 | 131 | Năm 372 ngày | Dinosaurs had 372 days in a year. | Con sò ghi nhật ký mỗi ngày một vạch | Lòng đất |
+| 44 | 132 | Trẻ con nhiều xương hơn | As a baby, you had more bones than you do now. | Gần 300 còn 206 | Thu nhỏ |
+| 45 | 133 | Dạ dày tự tiêu hoá | Your stomach could digest itself. | Lớp nhầy mỏng hơn thẻ tín dụng | Thu nhỏ |
+| 45 | 134 | Lá phổi trải ra | Unfold your lungs, and they'd cover a whole apartment. | 480 triệu bong bóng | Thu nhỏ |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('diem-mu','The hole you never see','Am',108,{'hook': ('quiet', [1, 6]), 'do': ('quiet', [4]), 'near': ('quiet', [4, 5]), 'gone': ('big', [1]), 'why': ('move', [6, 4, 1, 5]), 'fill': ('warm', [4, 1]), 'size': ('big', [6, 4, 5]), 'loop': ('quiet', [1])},**{'lead': 'flute', 'ost': 'glock', 'motif': [(2, 0), (1, 2), (1, 1), (2, 4), (2, 2)]})

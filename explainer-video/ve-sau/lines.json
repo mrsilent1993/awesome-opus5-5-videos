@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "These insects can count to seventeen.",
+   0.4
+  ],
+  [
+   "wait",
+   "They live underground, in the dark, for 17 years.",
+   0.4
+  ],
+  [
+   "out",
+   "Then, one warm evening, they all come out. More than a million, on one football field.",
+   0.4
+  ],
+  [
+   "eat",
+   "Birds eat, and eat, and can't finish. That's the plan.",
+   0.4
+  ],
+  [
+   "prime",
+   "And 17 is a prime number. So it's hard for an enemy to keep the same rhythm.",
+   0.4
+  ],
+  [
+   "die",
+   "A few weeks later, they're gone.",
+   0.4
+  ],
+  [
+   "loop",
+   "See you in 17 years.",
+   0.35
+  ]
+ ]
+}

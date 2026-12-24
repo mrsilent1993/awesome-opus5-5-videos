@@ -1,0 +1,41 @@
+{
+ "duration": 28.595,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Up here, time runs faster.",
+   "start": 0.15,
+   "end": 1.657
+  },
+  {
+   "id": "why",
+   "text": "These are GPS satellites. So high up, gravity is weaker. And weak gravity means faster time.",
+   "start": 2.057,
+   "end": 8.387
+  },
+  {
+   "id": "num",
+   "text": "Every day, their clocks gain 38 millionths of a second.",
+   "start": 8.787,
+   "end": 12.1
+  },
+  {
+   "id": "err",
+   "text": "Sounds like nothing. But your phone finds you by timing their signals. In one day, your map would be wrong by ten kilometres.",
+   "start": 12.5,
+   "end": 19.793
+  },
+  {
+   "id": "fix",
+   "text": "So engineers made the clocks tick slow, on purpose. Wrong on Earth. Right in space.",
+   "start": 20.193,
+   "end": 25.428
+  },
+  {
+   "id": "loop",
+   "text": "So Einstein helped you find that pizza place.",
+   "start": 25.828,
+   "end": 28.245
+  }
+ ]
+}

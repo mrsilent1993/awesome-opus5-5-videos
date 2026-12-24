@@ -1,0 +1,47 @@
+{
+ "duration": 24.155,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This forest is one single tree.",
+   "start": 0.15,
+   "end": 2.088
+  },
+  {
+   "id": "num",
+   "text": "47,000 trunks. One root.",
+   "start": 2.488,
+   "end": 4.875
+  },
+  {
+   "id": "heavy",
+   "text": "It weighs about 6,000 tons. Like 40 blue whales.",
+   "start": 5.275,
+   "end": 8.935
+  },
+  {
+   "id": "gold",
+   "text": "In autumn, it turns gold. All of it.",
+   "start": 9.335,
+   "end": 11.42
+  },
+  {
+   "id": "age",
+   "text": "And it's been growing for thousands of years. Probably since the ice age.",
+   "start": 11.82,
+   "end": 16.114
+  },
+  {
+   "id": "risk",
+   "text": "But now, deer eat the young shoots. So the old trunks fall, and few new ones grow.",
+   "start": 16.514,
+   "end": 21.153
+  },
+  {
+   "id": "loop",
+   "text": "So walk softly. You're inside a tree.",
+   "start": 21.553,
+   "end": 23.805
+  }
+ ]
+}

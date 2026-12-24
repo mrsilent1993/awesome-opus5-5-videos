@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('tom-tit','The fastest punch','Em',136,{'hook': ('move', [1, 6]), 'how': ('quiet', [1, 4]), 'speed': ('big', [6, 4]), 'blink': ('move', [1, 5]), 'bub': ('big', [6, 4, 5]), 'force': ('big', [4, 5, 1]), 'loop': ('move', [1])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(1, 0), (1, 1), (1, 3), (1, 1), (1, 5), (1, 3), (2, 0)]})

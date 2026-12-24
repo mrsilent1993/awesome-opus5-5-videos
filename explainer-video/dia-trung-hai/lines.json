@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "The Mediterranean was once mostly empty.",
+   0.4
+  ],
+  [
+   "dry",
+   "Six million years ago, its door to the ocean closed. The sea dried up, and left a desert of salt.",
+   0.4
+  ],
+  [
+   "burst",
+   "Then, the wall broke.",
+   0.4
+  ],
+  [
+   "flood",
+   "The Atlantic poured in. At its peak, maybe hundreds of Amazon rivers at once.",
+   0.4
+  ],
+  [
+   "fill",
+   "It may have filled up in just a few years.",
+   0.4
+  ],
+  [
+   "proof",
+   "The flood left a scar on the sea floor. It's still there.",
+   0.4
+  ],
+  [
+   "loop",
+   "And today, people swim on top of it.",
+   0.35
+  ]
+ ]
+}

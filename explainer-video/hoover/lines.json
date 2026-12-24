@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Left alone, this dam would need 125 years to cool down.",
+   0.4
+  ],
+  [
+   "why",
+   "Concrete heats itself up as it hardens. And this is enough for a road across America.",
+   0.4
+  ],
+  [
+   "crack",
+   "Hot inside, cool outside. It would crack.",
+   0.4
+  ],
+  [
+   "cut",
+   "So they poured it in blocks. Like a giant toy tower.",
+   0.4
+  ],
+  [
+   "pipe",
+   "And they hid pipes inside. Over 900 kilometres of them, full of cold water.",
+   0.4
+  ],
+  [
+   "done",
+   "The water carried the heat away. By 1935, it was done.",
+   0.4
+  ],
+  [
+   "loop",
+   "And the pipes? They're still in there.",
+   0.35
+  ]
+ ]
+}

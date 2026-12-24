@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Unfold your lungs, and they'd cover a whole apartment.",
+   0.4
+  ],
+  [
+   "how",
+   "Inside are about 480 million tiny bubbles. Each one is like a grain of sand.",
+   0.4
+  ],
+  [
+   "wall",
+   "The walls are a hundred times thinner than a hair. So air slips into your blood.",
+   0.4
+  ],
+  [
+   "heart",
+   "And all your blood comes through here, about once a minute.",
+   0.4
+  ],
+  [
+   "left",
+   "Your left lung is smaller. It makes room for your heart.",
+   0.4
+  ],
+  [
+   "day",
+   "You breathe 20,000 times a day, and never think about it.",
+   0.4
+  ],
+  [
+   "loop",
+   "Well. Now you do.",
+   0.35
+  ]
+ ]
+}

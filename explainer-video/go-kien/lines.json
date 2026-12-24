@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This bird hits its head thousands of times a day. Why no headache?",
+   0.4
+  ],
+  [
+   "hard",
+   "Each hit stops it harder than a terrible car crash.",
+   0.4
+  ],
+  [
+   "myth",
+   "People thought its skull was a cushion. It's not. It's a stiff hammer.",
+   0.4
+  ],
+  [
+   "size",
+   "The secret is size. Its brain is 700 times smaller than yours. And small things survive big shocks.",
+   0.4
+  ],
+  [
+   "ant",
+   "That's why an ant can fall from a skyscraper, and walk away.",
+   0.4
+  ],
+  [
+   "tong",
+   "And its tongue? It wraps around its skull.",
+   0.4
+  ],
+  [
+   "loop",
+   "Knock knock.",
+   0.35
+  ]
+ ]
+}

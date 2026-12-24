@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Every day, giant ships climb over a hill.",
+   0.4
+  ],
+  [
+   "how",
+   "A ship sails into a box of water. The doors close. And the water rises.",
+   0.4
+  ],
+  [
+   "step",
+   "One step. Two. Three. Now it's 26 metres above the sea.",
+   0.4
+  ],
+  [
+   "pump",
+   "And there's not one pump. It's rain water, flowing downhill.",
+   0.4
+  ],
+  [
+   "water",
+   "But one crossing can use 200 million litres. That's 80 Olympic pools.",
+   0.4
+  ],
+  [
+   "save",
+   "It saves a trip around South America. More than 12,000 kilometres.",
+   0.4
+  ],
+  [
+   "loop",
+   "And then? All the way back down.",
+   0.35
+  ]
+ ]
+}

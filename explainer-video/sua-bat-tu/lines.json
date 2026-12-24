@@ -1,0 +1,46 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This animal can become a baby again.",
+   0.4
+  ],
+  [
+   "who",
+   "It's a jellyfish. Smaller than your little fingernail.",
+   0.4
+  ],
+  [
+   "how",
+   "When it's hurt, or starving, it melts into a blob.",
+   0.4
+  ],
+  [
+   "back",
+   "In about a day, the blob turns into its childhood form.",
+   0.4
+  ],
+  [
+   "again",
+   "And then, it grows up. Again.",
+   0.4
+  ],
+  [
+   "like",
+   "It's like a butterfly, turning back into a caterpillar.",
+   0.4
+  ],
+  [
+   "eat",
+   "So it could live forever. If nobody eats it.",
+   0.4
+  ],
+  [
+   "loop",
+   "And if things go wrong? It just starts over.",
+   0.35
+  ]
+ ]
+}

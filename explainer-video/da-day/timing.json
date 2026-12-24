@@ -1,0 +1,47 @@
+{
+ "duration": 22.831,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your stomach could digest itself.",
+   "start": 0.15,
+   "end": 1.835
+  },
+  {
+   "id": "acid",
+   "text": "It's full of acid. Strong enough to eat into iron.",
+   "start": 2.235,
+   "end": 5.098
+  },
+  {
+   "id": "wall",
+   "text": "And all that protects you is a layer of slime. Thinner than a credit card.",
+   "start": 5.498,
+   "end": 9.631
+  },
+  {
+   "id": "cell",
+   "text": "You lose about half a million cells every minute.",
+   "start": 10.031,
+   "end": 12.464
+  },
+  {
+   "id": "new",
+   "text": "So every few days, you grow a new lining.",
+   "start": 12.864,
+   "end": 15.334
+  },
+  {
+   "id": "burn",
+   "text": "But your throat has no slime coat like that. So when acid climbs up, it burns.",
+   "start": 15.734,
+   "end": 20.687
+  },
+  {
+   "id": "loop",
+   "text": "So today, thank your slime.",
+   "start": 21.087,
+   "end": 22.481
+  }
+ ]
+}

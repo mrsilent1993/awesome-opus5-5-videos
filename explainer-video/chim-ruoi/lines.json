@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This bird's heart can beat 1,200 times a minute.",
+   0.4
+  ],
+  [
+   "wing",
+   "Its wings flap up to 80 times a second. That's the hum.",
+   0.4
+  ],
+  [
+   "back",
+   "It can stop in the air. And even fly backwards.",
+   0.4
+  ],
+  [
+   "eat",
+   "But it's always almost starving. At your size, you'd need a can of cola every minute.",
+   0.4
+  ],
+  [
+   "night",
+   "So how does it sleep? It almost shuts down. Its heart slows to about 50.",
+   0.4
+  ],
+  [
+   "cold",
+   "Its body goes cold. It looks dead.",
+   0.4
+  ],
+  [
+   "loop",
+   "And at sunrise, it starts again.",
+   0.35
+  ]
+ ]
+}

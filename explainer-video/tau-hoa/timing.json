@@ -1,0 +1,47 @@
+{
+ "duration": 28.296,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Part of every moving train is going backwards.",
+   "start": 0.15,
+   "end": 2.737
+  },
+  {
+   "id": "why",
+   "text": "Watch one point on the wheel. When it touches the rail, it stops dead.",
+   "start": 3.137,
+   "end": 6.919
+  },
+  {
+   "id": "top",
+   "text": "And the top of the wheel? It moves twice as fast as the train.",
+   "start": 7.319,
+   "end": 10.77
+  },
+  {
+   "id": "rim",
+   "text": "But a train wheel has a lip, that hangs below the rail. So its lowest part swings backwards.",
+   "start": 11.17,
+   "end": 16.769
+  },
+  {
+   "id": "path",
+   "text": "Follow it, and it draws a little loop.",
+   "start": 17.169,
+   "end": 19.076
+  },
+  {
+   "id": "car",
+   "text": "Even in your car, at full speed, the bottom of the tyre is standing still.",
+   "start": 19.476,
+   "end": 23.757
+  },
+  {
+   "id": "loop",
+   "text": "And the faster the train goes forward, the faster that part goes back.",
+   "start": 24.157,
+   "end": 27.946
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('panama','Ships climb a hill','C',116,{'hook': ('move', [1, 4]), 'how': ('warm', [6, 4, 1]), 'step': ('big', [4, 5, 6, 1]), 'pump': ('warm', [4, 1, 5]), 'water': ('big', [6, 4, 5]), 'save': ('move', [1, 5, 6, 4]), 'loop': ('move', [1, 4])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(1, 0), (1, 2), (1, 4), (1, 5), (2, 4), (2, 2)]})

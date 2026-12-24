@@ -1,0 +1,46 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "There's a hole in what you see. And I can prove it.",
+   0.4
+  ],
+  [
+   "do",
+   "Close your left eye. Stare at the cross with your right. Don't look away.",
+   0.7
+  ],
+  [
+   "near",
+   "Now bring your phone slowly closer.",
+   3.2
+  ],
+  [
+   "gone",
+   "There. The dot just disappeared.",
+   0.4
+  ],
+  [
+   "why",
+   "That's where a cable leaves your eye. A million wires to your brain. And nothing there that can see.",
+   0.4
+  ],
+  [
+   "fill",
+   "So your brain paints over the hole. It guesses.",
+   0.4
+  ],
+  [
+   "size",
+   "And the hole is as wide as ten full Moons.",
+   0.4
+  ],
+  [
+   "loop",
+   "You've had it your whole life.",
+   0.35
+  ]
+ ]
+}

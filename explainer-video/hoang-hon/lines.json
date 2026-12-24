@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This Sun isn't really there.",
+   0.4
+  ],
+  [
+   "real",
+   "When you see it touch the sea, it has already set.",
+   0.4
+  ],
+  [
+   "bend",
+   "The air bends its light over the edge of the world, and into your eyes.",
+   0.4
+  ],
+  [
+   "flat",
+   "That's also why the Sun looks squashed. The bottom is lifted more than the top.",
+   0.4
+  ],
+  [
+   "old",
+   "And that light left the Sun eight minutes ago.",
+   0.4
+  ],
+  [
+   "day",
+   "So every day, you get a few extra minutes of sunlight.",
+   0.4
+  ],
+  [
+   "loop",
+   "You're watching a ghost.",
+   0.35
+  ]
+ ]
+}

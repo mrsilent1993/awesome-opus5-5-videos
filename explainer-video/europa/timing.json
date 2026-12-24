@@ -1,0 +1,47 @@
+{
+ "duration": 24.315,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This little moon has more water than Earth.",
+   "start": 0.15,
+   "end": 2.487
+  },
+  {
+   "id": "size",
+   "text": "It's smaller than our Moon. But under the ice hides an ocean.",
+   "start": 2.887,
+   "end": 6.107
+  },
+  {
+   "id": "deep",
+   "text": "Maybe 100 kilometres deep. Our deepest trench is eleven.",
+   "start": 6.507,
+   "end": 10.265
+  },
+  {
+   "id": "num",
+   "text": "That's about twice the water of all our seas.",
+   "start": 10.665,
+   "end": 13.095
+  },
+  {
+   "id": "warm",
+   "text": "Why isn't it frozen? Jupiter squeezes it, again and again. And that makes heat.",
+   "start": 13.495,
+   "end": 18.271
+  },
+  {
+   "id": "go",
+   "text": "A NASA ship is on its way. It gets there in 2030.",
+   "start": 18.671,
+   "end": 22.49
+  },
+  {
+   "id": "loop",
+   "text": "So what's down there?",
+   "start": 22.89,
+   "end": 23.965
+  }
+ ]
+}

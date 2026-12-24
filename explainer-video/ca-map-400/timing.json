@@ -1,0 +1,47 @@
+{
+ "duration": 28.386,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This shark was born before the United States.",
+   "start": 0.15,
+   "end": 2.684
+  },
+  {
+   "id": "how",
+   "text": "Scientists read its age from its eyes. The middle of the lens never changes.",
+   "start": 3.084,
+   "end": 7.575
+  },
+  {
+   "id": "num",
+   "text": "The biggest one was about 390 years old. Give or take 120.",
+   "start": 7.975,
+   "end": 13.366
+  },
+  {
+   "id": "slow",
+   "text": "It grows less than a centimetre a year. And you could out-walk it.",
+   "start": 13.766,
+   "end": 17.248
+  },
+  {
+   "id": "mate",
+   "text": "It isn't even an adult until about 150.",
+   "start": 17.648,
+   "end": 20.826
+  },
+  {
+   "id": "cold",
+   "text": "Its secret may be the cold. It lives near freezing, in slow motion.",
+   "start": 21.226,
+   "end": 25.201
+  },
+  {
+   "id": "loop",
+   "text": "So one of them may still remember the pirates.",
+   "start": 25.601,
+   "end": 28.036
+  }
+ ]
+}

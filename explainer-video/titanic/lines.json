@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Something is eating the Titanic.",
+   0.4
+  ],
+  [
+   "what",
+   "It's alive. And it's too small to see.",
+   0.4
+  ],
+  [
+   "rust",
+   "Bacteria eat the iron, and leave rust, hanging like icicles.",
+   0.4
+  ],
+  [
+   "deep",
+   "And nothing stops them. It's pitch black, almost four kilometres down.",
+   0.4
+  ],
+  [
+   "new",
+   "In 2010, scientists found a new species in the rust. They named it after the ship.",
+   0.4
+  ],
+  [
+   "time",
+   "One day, only a red stain will be left.",
+   0.4
+  ],
+  [
+   "loop",
+   "A whole ship, one tiny bite at a time.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "duration": 28.086,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The Amazon is fed by a desert.",
+   "start": 0.15,
+   "end": 1.901
+  },
+  {
+   "id": "wind",
+   "text": "Every year, wind lifts 180 million tons of dust off the Sahara.",
+   "start": 2.301,
+   "end": 6.736
+  },
+  {
+   "id": "fly",
+   "text": "It crosses an ocean. And 28 million tons land on the rainforest.",
+   "start": 7.136,
+   "end": 11.677
+  },
+  {
+   "id": "why",
+   "text": "Hidden in it is phosphorus. It's plant food.",
+   "start": 12.077,
+   "end": 14.628
+  },
+  {
+   "id": "lose",
+   "text": "The rain washes away 22,000 tons of it a year. And the dust brings the same back.",
+   "start": 15.028,
+   "end": 20.554
+  },
+  {
+   "id": "lake",
+   "text": "Much of it comes from a dead lake. It's what's left of tiny creatures.",
+   "start": 20.954,
+   "end": 24.81
+  },
+  {
+   "id": "loop",
+   "text": "So a lake that died feeds a forest that lives.",
+   "start": 25.21,
+   "end": 27.736
+  }
+ ]
+}

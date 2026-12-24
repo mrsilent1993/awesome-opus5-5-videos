@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This star could wipe your credit card from halfway to the Moon.",
+   0.4
+  ],
+  [
+   "what",
+   "It's a magnetar. As small as a city. And heavier than the Sun.",
+   0.4
+  ],
+  [
+   "force",
+   "Next to a fridge magnet, it's about ten trillion times stronger.",
+   0.4
+  ],
+  [
+   "atom",
+   "Get too close, and it would stretch your atoms into needles.",
+   0.4
+  ],
+  [
+   "flare",
+   "In 2004, one cracked. The flash crossed half the galaxy. And it still shook our upper air.",
+   0.4
+  ],
+  [
+   "loop",
+   "The good news? There are none nearby.",
+   0.35
+  ]
+ ]
+}

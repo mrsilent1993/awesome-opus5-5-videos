@@ -1,0 +1,47 @@
+{
+ "duration": 24.73,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "There's a world where you could fly. With your own arms.",
+   "start": 0.15,
+   "end": 3.043
+  },
+  {
+   "id": "who",
+   "text": "It's Titan, a moon of Saturn. The air is thicker. And you'd weigh seven times less.",
+   "start": 3.443,
+   "end": 8.353
+  },
+  {
+   "id": "how",
+   "text": "So strap on wings. Run. And jump.",
+   "start": 8.753,
+   "end": 11.039
+  },
+  {
+   "id": "cold",
+   "text": "One problem. It's minus 179 degrees.",
+   "start": 11.439,
+   "end": 15.133
+  },
+  {
+   "id": "rain",
+   "text": "And the rain? Big, slow drops of liquid gas.",
+   "start": 15.533,
+   "end": 18.484
+  },
+  {
+   "id": "drone",
+   "text": "NASA is sending a flying robot there. It's called Dragonfly.",
+   "start": 18.884,
+   "end": 22.697
+  },
+  {
+   "id": "loop",
+   "text": "So, who's going next?",
+   "start": 23.097,
+   "end": 24.38
+  }
+ ]
+}

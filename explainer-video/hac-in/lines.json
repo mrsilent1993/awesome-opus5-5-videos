@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This looks like a rock. But it's a liquid.",
+   0.4
+  ],
+  [
+   "hit",
+   "Hit it, and it shatters. Leave it alone, and it flows.",
+   0.4
+  ],
+  [
+   "start",
+   "In 1930, a professor left some in a funnel. And waited.",
+   0.4
+  ],
+  [
+   "drop",
+   "The first drop took eight years.",
+   0.4
+  ],
+  [
+   "num",
+   "Almost a century later, only nine have fallen.",
+   0.4
+  ],
+  [
+   "see",
+   "And nobody ever saw one fall. Once, the camera broke. Once, someone went out for a drink.",
+   0.4
+  ],
+  [
+   "loop",
+   "Number ten is hanging right now. Don't blink.",
+   0.35
+  ]
+ ]
+}

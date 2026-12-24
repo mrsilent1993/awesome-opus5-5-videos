@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This whale held its breath for 3 hours and 42 minutes.",
+   0.4
+  ],
+  [
+   "you",
+   "Try it. Hold your breath until this video ends.",
+   0.4
+  ],
+  [
+   "how",
+   "It packs oxygen into its blood and muscles. Its lungs fold flat.",
+   0.4
+  ],
+  [
+   "dive",
+   "And it hunts squid in total darkness, up to 3 kilometres down.",
+   0.4
+  ],
+  [
+   "why",
+   "Why so long? Nobody knows. Maybe a great meal. Or maybe something scared it.",
+   0.4
+  ],
+  [
+   "rest",
+   "And after a few minutes at the surface, it can go again.",
+   0.4
+  ],
+  [
+   "loop",
+   "So? Breathe. How did you do?",
+   0.35
+  ]
+ ]
+}

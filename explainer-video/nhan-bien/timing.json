@@ -1,0 +1,47 @@
+{
+ "duration": 24.917,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This bird weighs less than a phone. And it flies from pole to pole.",
+   "start": 0.15,
+   "end": 3.908
+  },
+  {
+   "id": "map",
+   "text": "It follows the summer. To the Antarctic, and back.",
+   "start": 4.308,
+   "end": 7.07
+  },
+  {
+   "id": "num",
+   "text": "That's about 70,000 kilometres. Every year.",
+   "start": 7.47,
+   "end": 10.354
+  },
+  {
+   "id": "sun",
+   "text": "So it sees more daylight than almost any animal.",
+   "start": 10.754,
+   "end": 13.428
+  },
+  {
+   "id": "wind",
+   "text": "It doesn't fly straight. It rides the wind, in a giant S.",
+   "start": 13.828,
+   "end": 17.392
+  },
+  {
+   "id": "moon",
+   "text": "And it can live 30 years. That's like flying to the Moon and back. Three times.",
+   "start": 17.792,
+   "end": 22.317
+  },
+  {
+   "id": "loop",
+   "text": "And every summer, it comes back home.",
+   "start": 22.717,
+   "end": 24.567
+  }
+ ]
+}

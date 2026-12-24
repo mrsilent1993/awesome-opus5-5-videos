@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "There are sea creatures on top of Mount Everest.",
+   0.4
+  ],
+  [
+   "what",
+   "Look closely at the rock. Bits of shells. Sea lilies. Trilobites.",
+   0.4
+  ],
+  [
+   "then",
+   "450 million years ago, this was the bottom of a warm sea.",
+   0.4
+  ],
+  [
+   "push",
+   "Then India crashed into Asia. And the sea floor folded up, like a rug.",
+   0.4
+  ],
+  [
+   "up",
+   "It rose almost nine kilometres. And it's still rising.",
+   0.4
+  ],
+  [
+   "step",
+   "So climbers at the top of the world are standing on a sea floor.",
+   0.4
+  ],
+  [
+   "loop",
+   "The highest sea floor on Earth.",
+   0.35
+  ]
+ ]
+}

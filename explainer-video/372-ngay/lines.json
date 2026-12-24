@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Dinosaurs had 372 days in a year.",
+   0.4
+  ],
+  [
+   "why",
+   "The year wasn't longer. The days were shorter. 23 and a half hours.",
+   0.4
+  ],
+  [
+   "how",
+   "We know it from a clam. It grew one line a day, like a diary.",
+   0.4
+  ],
+  [
+   "moon",
+   "Blame the Moon. It pulls on the sea, and the sea slows down the Earth.",
+   0.4
+  ],
+  [
+   "slow",
+   "Every century, the day gets about 2 thousandths of a second longer.",
+   0.4
+  ],
+  [
+   "fut",
+   "In 200 million years, a day will have 25 hours.",
+   0.4
+  ],
+  [
+   "loop",
+   "Finally. More sleep.",
+   0.35
+  ]
+ ]
+}

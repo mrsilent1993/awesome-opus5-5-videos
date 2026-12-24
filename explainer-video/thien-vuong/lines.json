@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "On this planet, a night can last 42 years.",
+   0.4
+  ],
+  [
+   "tip",
+   "It's Uranus. It goes around the Sun lying on its side.",
+   0.4
+  ],
+  [
+   "why",
+   "Something as big as Earth may have knocked it over.",
+   0.4
+  ],
+  [
+   "pole",
+   "So at its pole, the Sun stays up for 42 years. Then it's gone, for 42 more.",
+   0.4
+  ],
+  [
+   "you",
+   "Born at sunset, you'd be 42 before your first sunrise.",
+   0.4
+  ],
+  [
+   "cold",
+   "And it gets down to minus 224 degrees.",
+   0.4
+  ],
+  [
+   "loop",
+   "So, good night.",
+   0.35
+  ]
+ ]
+}

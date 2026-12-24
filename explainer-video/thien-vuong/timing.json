@@ -1,0 +1,47 @@
+{
+ "duration": 23.879,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "On this planet, a night can last 42 years.",
+   "start": 0.15,
+   "end": 2.858
+  },
+  {
+   "id": "tip",
+   "text": "It's Uranus. It goes around the Sun lying on its side.",
+   "start": 3.258,
+   "end": 6.377
+  },
+  {
+   "id": "why",
+   "text": "Something as big as Earth may have knocked it over.",
+   "start": 6.777,
+   "end": 9.143
+  },
+  {
+   "id": "pole",
+   "text": "So at its pole, the Sun stays up for 42 years. Then it's gone, for 42 more.",
+   "start": 9.543,
+   "end": 14.793
+  },
+  {
+   "id": "you",
+   "text": "Born at sunset, you'd be 42 before your first sunrise.",
+   "start": 15.193,
+   "end": 18.717
+  },
+  {
+   "id": "cold",
+   "text": "And it gets down to minus 224 degrees.",
+   "start": 19.117,
+   "end": 22.234
+  },
+  {
+   "id": "loop",
+   "text": "So, good night.",
+   "start": 22.634,
+   "end": 23.529
+  }
+ ]
+}

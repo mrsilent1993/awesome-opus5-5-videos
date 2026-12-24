@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Can you outrun a sunset?",
+   0.4
+  ],
+  [
+   "eq",
+   "At the equator, the Earth spins at 1,670 kilometres an hour. A normal plane loses.",
+   0.4
+  ],
+  [
+   "jet",
+   "But Concorde could win. Its passengers could watch the Sun rise in the west.",
+   0.4
+  ],
+  [
+   "north",
+   "Now go north. The circle gets smaller. So the ground moves slower.",
+   0.4
+  ],
+  [
+   "walk",
+   "And 20 kilometres from the pole, you can just walk.",
+   0.4
+  ],
+  [
+   "loop",
+   "Keep walking, and the day never ends.",
+   0.35
+  ]
+ ]
+}

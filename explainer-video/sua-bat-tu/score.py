@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('sua-bat-tu','Start over','Em',98,{'hook': ('warm', [1, 6]), 'who': ('quiet', [4, 1]), 'how': ('dark', [6, 2, 5]), 'back': ('move', [4, 5]), 'again': ('big', [1, 4, 5]), 'like': ('warm', [6, 4]), 'eat': ('move', [4, 5]), 'loop': ('quiet', [1])},**{'lead': 'flute', 'ost': 'glock', 'motif': [(2, 0), (1, 2), (1, 4), (2, 2), (2, 0)]})

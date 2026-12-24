@@ -1,0 +1,17 @@
+  1.34s  props-splash  -6 dB
+  2.49s  whoosh-fast-soft  -1 dB
+  2.86s  data-number-land  -5 dB
+  6.44s  whoosh-medium-soft  -1 dB
+  7.58s  pop-medium-bubble  -2 dB
+  7.86s  pop-medium-bubble  -2 dB
+  8.12s  pop-medium-bubble  -2 dB
+  9.17s  whoosh-fast-soft  -1 dB
+ 10.14s  whoosh-slow-hard  -4 dB
+ 11.32s  whoosh-medium-soft  -1 dB
+ 11.98s  data-number-land  -5 dB
+ 14.16s  whoosh-fast-soft  -1 dB
+ 14.94s  riser-1s-soft  -3 dB
+ 15.58s  whoosh-slow-hard  -3 dB
+ 16.57s  whoosh-medium-soft  -1 dB
+ 17.98s  pop-small-bubble  -2 dB
+ 18.62s  notification-success-warm  -9 dB

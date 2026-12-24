@@ -1,0 +1,16 @@
+  0.78s  digital-radio  -6 dB
+  1.66s  notification-failure-low  -8 dB
+  2.91s  whoosh-fast-soft  -1 dB
+  3.82s  whoosh-slow-hard  -5 dB
+  5.84s  whoosh-medium-soft  -1 dB
+  7.42s  data-number-land  -6 dB
+  8.19s  whoosh-fast-soft  -1 dB
+  9.18s  whoosh-slow-hard  -4 dB
+  9.82s  whoosh-medium-soft  -1 dB
+ 10.78s  bass-rumble-long  -6 dB
+ 12.70s  bass-rumble-short  -6 dB
+ 13.80s  whoosh-fast-soft  -1 dB
+ 13.98s  pop-medium-bubble  -3 dB
+ 16.54s  digital-power-down  -9 dB
+ 17.22s  whoosh-medium-soft  -1 dB
+ 18.94s  notification-success-warm  -9 dB

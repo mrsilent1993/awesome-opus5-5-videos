@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "One second. You just made four million new cells.",
+   0.4
+  ],
+  [
+   "day",
+   "By tomorrow, that's 330 billion.",
+   0.4
+  ],
+  [
+   "blood",
+   "Most of them are blood.",
+   0.4
+  ],
+  [
+   "bone",
+   "They're built inside your bones.",
+   0.4
+  ],
+  [
+   "weigh",
+   "And all of them together weigh about 80 grams. Less than a deck of cards.",
+   0.4
+  ],
+  [
+   "gut",
+   "Your gut gets a new lining every few days.",
+   0.4
+  ],
+  [
+   "loop",
+   "Since this video started? A hundred million new pieces of you.",
+   0.35
+  ]
+ ]
+}

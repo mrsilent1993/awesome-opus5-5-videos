@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Your fingers have no muscles to move them.",
+   0.4
+  ],
+  [
+   "try",
+   "Try it. Hold your forearm. Now wiggle your fingers.",
+   0.9
+  ],
+  [
+   "feel",
+   "Feel that? That's the engine.",
+   0.4
+  ],
+  [
+   "cord",
+   "Long cords run through your wrist, and pull each finger. Like a puppet.",
+   0.4
+  ],
+  [
+   "palm",
+   "More muscles hide in your palm.",
+   0.4
+  ],
+  [
+   "thin",
+   "So your fingers stay thin, and fast.",
+   0.4
+  ],
+  [
+   "loop",
+   "You just scrolled with your arm.",
+   0.35
+  ]
+ ]
+}

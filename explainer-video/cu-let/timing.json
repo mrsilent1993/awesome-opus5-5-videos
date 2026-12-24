@@ -1,0 +1,41 @@
+{
+ "duration": 20.513,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Tickle yourself. Go on. You can't.",
+   "start": 0.15,
+   "end": 2.113
+  },
+  {
+   "id": "why",
+   "text": "Your brain sees it coming.",
+   "start": 2.513,
+   "end": 3.843
+  },
+  {
+   "id": "guess",
+   "text": "Before your hand even lands, it has guessed the feeling. And turned it down.",
+   "start": 4.243,
+   "end": 8.294
+  },
+  {
+   "id": "robot",
+   "text": "So scientists built a tickling robot. You move here. It strokes you there.",
+   "start": 8.694,
+   "end": 12.975
+  },
+  {
+   "id": "delay",
+   "text": "No delay? Boring. Add a fifth of a second, and it tickles.",
+   "start": 13.375,
+   "end": 16.839
+  },
+  {
+   "id": "loop",
+   "text": "So you can tickle yourself. You just need a robot.",
+   "start": 17.239,
+   "end": 20.163
+  }
+ ]
+}

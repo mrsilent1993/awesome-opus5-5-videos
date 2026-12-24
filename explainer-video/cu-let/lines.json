@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Tickle yourself. Go on. You can't.",
+   0.4
+  ],
+  [
+   "why",
+   "Your brain sees it coming.",
+   0.4
+  ],
+  [
+   "guess",
+   "Before your hand even lands, it has guessed the feeling. And turned it down.",
+   0.4
+  ],
+  [
+   "robot",
+   "So scientists built a tickling robot. You move here. It strokes you there.",
+   0.4
+  ],
+  [
+   "delay",
+   "No delay? Boring. Add a fifth of a second, and it tickles.",
+   0.4
+  ],
+  [
+   "loop",
+   "So you can tickle yourself. You just need a robot.",
+   0.35
+  ]
+ ]
+}

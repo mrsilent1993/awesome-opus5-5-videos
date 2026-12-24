@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "When you lose fat, where does it go?",
+   0.4
+  ],
+  [
+   "not",
+   "Not into muscle. And it doesn't just turn into heat.",
+   0.4
+  ],
+  [
+   "out",
+   "You breathe it out.",
+   0.4
+  ],
+  [
+   "num",
+   "Lose ten kilos of fat. More than eight leave as gas, from your lungs.",
+   0.4
+  ],
+  [
+   "water",
+   "The rest becomes water.",
+   0.4
+  ],
+  [
+   "fast",
+   "So just breathe faster? Nope. You have to move.",
+   0.4
+  ],
+  [
+   "loop",
+   "Your fat ends up in thin air.",
+   0.35
+  ]
+ ]
+}

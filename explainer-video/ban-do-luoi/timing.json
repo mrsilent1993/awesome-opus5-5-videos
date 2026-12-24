@@ -1,0 +1,47 @@
+{
+ "duration": 21.233,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This map of your tongue is wrong.",
+   "start": 0.15,
+   "end": 1.675
+  },
+  {
+   "id": "map",
+   "text": "Sweet at the front. Bitter at the back. You learned it in school.",
+   "start": 2.075,
+   "end": 5.09
+  },
+  {
+   "id": "test",
+   "text": "So put sugar on the back. Still sweet.",
+   "start": 5.49,
+   "end": 7.602
+  },
+  {
+   "id": "all",
+   "text": "Every part can taste everything.",
+   "start": 8.002,
+   "end": 9.64
+  },
+  {
+   "id": "old",
+   "text": "It started with a study from 1901. He found tiny differences.",
+   "start": 10.04,
+   "end": 14.582
+  },
+  {
+   "id": "draw",
+   "text": "Then a book drew them like borders. And everyone copied it.",
+   "start": 14.982,
+   "end": 18.093
+  },
+  {
+   "id": "loop",
+   "text": "For a hundred years, nobody licked the sugar.",
+   "start": 18.493,
+   "end": 20.883
+  }
+ ]
+}

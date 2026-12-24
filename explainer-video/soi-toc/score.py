@@ -1,0 +1,2 @@
+import sys;sys.path.insert(0,"_chung");from nhanh import nhanh
+nhanh('soi-toc','Two elephants','D',122,{'hook': ('move', [1, 4]), 'apple': ('quiet', [6]), 'head': ('move', [4, 2]), 'sum': ('big', [1, 4, 5]), 'skin': ('dark', [2]), 'steel': ('move', [6, 5]), 'rope': ('quiet', [4]), 'loop': ('warm', [1])},**{'lead': 'violins', 'ost': 'marimba', 'motif': [(1, 3), (1, 2), (1, 1), (1, 2), (1, 0), (3, 2)]})

@@ -1,0 +1,47 @@
+{
+ "duration": 20.863,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your blood is never blue.",
+   "start": 0.15,
+   "end": 1.526
+  },
+  {
+   "id": "see",
+   "text": "But your veins look blue. So what's going on?",
+   "start": 1.926,
+   "end": 4.565
+  },
+  {
+   "id": "red",
+   "text": "With oxygen, it's bright red. Without it, dark red.",
+   "start": 4.965,
+   "end": 8.024
+  },
+  {
+   "id": "light",
+   "text": "It's a trick of the light. Red light goes deep, and gets swallowed.",
+   "start": 8.424,
+   "end": 12.016
+  },
+  {
+   "id": "blue",
+   "text": "Blue light bounces back. And that's what you see.",
+   "start": 12.416,
+   "end": 15.011
+  },
+  {
+   "id": "crab",
+   "text": "But some animals really do bleed blue. Like this crab.",
+   "start": 15.41,
+   "end": 18.656
+  },
+  {
+   "id": "loop",
+   "text": "You? Red. All the way through.",
+   "start": 19.056,
+   "end": 20.513
+  }
+ ]
+}

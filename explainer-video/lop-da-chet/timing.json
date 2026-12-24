@@ -1,0 +1,47 @@
+{
+ "duration": 21.032,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Look at your hand. Everything you see is dead.",
+   "start": 0.15,
+   "end": 2.583
+  },
+  {
+   "id": "top",
+   "text": "The top of your skin is a wall of dead cells.",
+   "start": 2.983,
+   "end": 5.608
+  },
+  {
+   "id": "born",
+   "text": "They're born deep below. Then they get pushed up.",
+   "start": 6.008,
+   "end": 8.694
+  },
+  {
+   "id": "flat",
+   "text": "On the way, they flatten, and fill with armour. The same stuff as your nails.",
+   "start": 9.094,
+   "end": 13.167
+  },
+  {
+   "id": "month",
+   "text": "The trip takes about a month.",
+   "start": 13.567,
+   "end": 15.034
+  },
+  {
+   "id": "off",
+   "text": "Then they fall off. Every hour. Every day.",
+   "start": 15.434,
+   "end": 17.856
+  },
+  {
+   "id": "loop",
+   "text": "So this hand? You didn't have it last month.",
+   "start": 18.256,
+   "end": 20.682
+  }
+ ]
+}

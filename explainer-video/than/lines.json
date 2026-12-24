@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Every day, your kidneys fill a bathtub.",
+   0.4
+  ],
+  [
+   "num",
+   "About 180 litres of liquid, squeezed out of your blood.",
+   0.4
+  ],
+  [
+   "five",
+   "But you only have about five litres of blood.",
+   0.4
+  ],
+  [
+   "again",
+   "So they clean it, again and again.",
+   0.4
+  ],
+  [
+   "filt",
+   "Each one has about a million tiny filters.",
+   0.4
+  ],
+  [
+   "back",
+   "And almost all of it goes back into you.",
+   0.4
+  ],
+  [
+   "loop",
+   "The last litre or two? You know where that goes.",
+   0.35
+  ]
+ ]
+}

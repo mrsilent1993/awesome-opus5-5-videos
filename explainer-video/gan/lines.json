@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Cut half of this away, and it grows back.",
+   0.4
+  ],
+  [
+   "what",
+   "It's your liver. And that's how you can give one to someone.",
+   0.4
+  ],
+  [
+   "give",
+   "Surgeons take a piece. Now two people have half a liver.",
+   0.4
+  ],
+  [
+   "grow",
+   "And both halves start growing.",
+   0.4
+  ],
+  [
+   "time",
+   "In about two months, they're almost full size.",
+   0.4
+  ],
+  [
+   "old",
+   "But the missing piece doesn't come back. What's left just gets bigger.",
+   0.4
+  ],
+  [
+   "loop",
+   "So one liver can become two.",
+   0.35
+  ]
+ ]
+}

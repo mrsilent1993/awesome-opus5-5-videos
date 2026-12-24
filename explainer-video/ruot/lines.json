@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Your gut, spread out flat, could cover a tennis court.",
+   0.4
+  ],
+  [
+   "no",
+   "Wrong. Scientists measured it.",
+   0.4
+  ],
+  [
+   "half",
+   "It's half a badminton court.",
+   0.4
+  ],
+  [
+   "fold",
+   "Still, how does that fit inside you?",
+   0.4
+  ],
+  [
+   "villi",
+   "It folds. And the folds have tiny fingers. And the fingers have fingers.",
+   0.4
+  ],
+  [
+   "food",
+   "Every one of them is grabbing food.",
+   0.4
+  ],
+  [
+   "loop",
+   "So it's a studio flat. Folded up in your belly.",
+   0.35
+  ]
+ ]
+}

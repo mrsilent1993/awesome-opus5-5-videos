@@ -1,0 +1,47 @@
+{
+ "duration": 16.806,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "One part of you breathes straight from the air.",
+   "start": 0.15,
+   "end": 2.222
+  },
+  {
+   "id": "what",
+   "text": "It's the clear window of your eye.",
+   "start": 2.622,
+   "end": 4.265
+  },
+  {
+   "id": "none",
+   "text": "It has no blood vessels. None.",
+   "start": 4.665,
+   "end": 6.58
+  },
+  {
+   "id": "why",
+   "text": "Blood would block your view.",
+   "start": 6.98,
+   "end": 8.251
+  },
+  {
+   "id": "tear",
+   "text": "So oxygen melts into your tears, and soaks right in.",
+   "start": 8.651,
+   "end": 11.77
+  },
+  {
+   "id": "sleep",
+   "text": "And when you sleep? Your eyelids help feed it.",
+   "start": 12.17,
+   "end": 14.544
+  },
+  {
+   "id": "loop",
+   "text": "So go on. Give it some air.",
+   "start": 14.944,
+   "end": 16.456
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Your blood is never blue.",
+   0.4
+  ],
+  [
+   "see",
+   "But your veins look blue. So what's going on?",
+   0.4
+  ],
+  [
+   "red",
+   "With oxygen, it's bright red. Without it, dark red.",
+   0.4
+  ],
+  [
+   "light",
+   "It's a trick of the light. Red light goes deep, and gets swallowed.",
+   0.4
+  ],
+  [
+   "blue",
+   "Blue light bounces back. And that's what you see.",
+   0.4
+  ],
+  [
+   "crab",
+   "But some animals really do bleed blue. Like this crab.",
+   0.4
+  ],
+  [
+   "loop",
+   "You? Red. All the way through.",
+   0.35
+  ]
+ ]
+}

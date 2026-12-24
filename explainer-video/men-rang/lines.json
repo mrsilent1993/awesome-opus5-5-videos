@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "The hardest thing in your body is not bone.",
+   0.4
+  ],
+  [
+   "what",
+   "It's the shell on your teeth. Enamel.",
+   0.4
+  ],
+  [
+   "rock",
+   "It's about 96 percent mineral. Basically, you chew with rocks.",
+   0.4
+  ],
+  [
+   "cells",
+   "Special cells built it. Then the tooth came up, and they died.",
+   0.4
+  ],
+  [
+   "never",
+   "So you can never grow it back.",
+   0.4
+  ],
+  [
+   "acid",
+   "And acid melts it. From sugar, and tiny bacteria.",
+   0.4
+  ],
+  [
+   "loop",
+   "You get one set of armour. So, brush it.",
+   0.35
+  ]
+ ]
+}

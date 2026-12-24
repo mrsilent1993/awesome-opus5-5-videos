@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "This cell is about to run around your whole body. In one minute.",
+   0.4
+  ],
+  [
+   "go",
+   "The heart fires it out. It carries oxygen.",
+   0.4
+  ],
+  [
+   "thin",
+   "Then the road gets too narrow. Narrower than the cell.",
+   0.4
+  ],
+  [
+   "fold",
+   "So it folds, and squeezes through.",
+   0.4
+  ],
+  [
+   "gave",
+   "To make room for oxygen, it threw away its own nucleus. So it can't repair itself.",
+   0.4
+  ],
+  [
+   "life",
+   "It lasts about 120 days.",
+   0.4
+  ],
+  [
+   "loop",
+   "That's more than 150,000 laps. And here comes another one.",
+   0.35
+  ]
+ ]
+}

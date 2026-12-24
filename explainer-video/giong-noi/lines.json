@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "That voice on the recording? That's really you.",
+   0.4
+  ],
+  [
+   "hate",
+   "And the voice in your head? Only you ever hear it.",
+   0.4
+  ],
+  [
+   "two",
+   "When you speak, sound takes two roads.",
+   0.4
+  ],
+  [
+   "air",
+   "One goes through the air.",
+   0.4
+  ],
+  [
+   "bone",
+   "The other goes through your skull. And bone carries the deep notes.",
+   0.4
+  ],
+  [
+   "mic",
+   "A microphone only gets the air. So you sound thinner.",
+   0.4
+  ],
+  [
+   "loop",
+   "Sorry. Everyone else already knows.",
+   0.35
+  ]
+ ]
+}

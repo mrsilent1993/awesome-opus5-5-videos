@@ -1,0 +1,47 @@
+{
+ "duration": 19.745,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your brain runs on less power than an old light bulb.",
+   "start": 0.15,
+   "end": 2.898
+  },
+  {
+   "id": "watt",
+   "text": "About 20 watts.",
+   "start": 3.298,
+   "end": 4.43
+  },
+  {
+   "id": "cell",
+   "text": "That runs 86 billion nerve cells.",
+   "start": 4.83,
+   "end": 7.128
+  },
+  {
+   "id": "greedy",
+   "text": "But for its size, it's greedy. Just 2 percent of your weight. It burns 20 percent of your energy.",
+   "start": 7.528,
+   "end": 13.253
+  },
+  {
+   "id": "rest",
+   "text": "Even when you do nothing at all.",
+   "start": 13.653,
+   "end": 15.265
+  },
+  {
+   "id": "food",
+   "text": "That's about four bananas a day.",
+   "start": 15.665,
+   "end": 17.38
+  },
+  {
+   "id": "loop",
+   "text": "And you just spent some on this video.",
+   "start": 17.78,
+   "end": 19.395
+  }
+ ]
+}

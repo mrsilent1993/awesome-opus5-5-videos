@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "You got these before you were born.",
+   0.4
+  ],
+  [
+   "when",
+   "Around week 13, tiny ridges start on your fingertips.",
+   0.4
+  ],
+  [
+   "wave",
+   "They spread in waves, from three places.",
+   0.4
+  ],
+  [
+   "meet",
+   "And where the waves meet, you get your pattern.",
+   0.4
+  ],
+  [
+   "zebra",
+   "It's the same kind of maths as a zebra's stripes.",
+   0.4
+  ],
+  [
+   "twin",
+   "Every tiny bump changes it. So even identical twins don't match.",
+   0.4
+  ],
+  [
+   "loop",
+   "By week 17, it's done. And it's yours for life.",
+   0.35
+  ]
+ ]
+}

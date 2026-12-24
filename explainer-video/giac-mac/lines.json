@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "One part of you breathes straight from the air.",
+   0.4
+  ],
+  [
+   "what",
+   "It's the clear window of your eye.",
+   0.4
+  ],
+  [
+   "none",
+   "It has no blood vessels. None.",
+   0.4
+  ],
+  [
+   "why",
+   "Blood would block your view.",
+   0.4
+  ],
+  [
+   "tear",
+   "So oxygen melts into your tears, and soaks right in.",
+   0.4
+  ],
+  [
+   "sleep",
+   "And when you sleep? Your eyelids help feed it.",
+   0.4
+  ],
+  [
+   "loop",
+   "So go on. Give it some air.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "You were taller this morning.",
+   0.4
+  ],
+  [
+   "num",
+   "By about a centimetre.",
+   0.4
+  ],
+  [
+   "disc",
+   "Between your bones are soft, wet cushions.",
+   0.4
+  ],
+  [
+   "day",
+   "All day, gravity squeezes them.",
+   0.4
+  ],
+  [
+   "night",
+   "At night, they drink water, and swell again.",
+   0.4
+  ],
+  [
+   "space",
+   "In space, astronauts can grow up to 3 percent. That's five centimetres.",
+   0.4
+  ],
+  [
+   "loop",
+   "So measure yourself at breakfast.",
+   0.35
+  ]
+ ]
+}

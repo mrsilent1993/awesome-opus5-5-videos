@@ -1,0 +1,47 @@
+{
+ "duration": 19.687,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That voice on the recording? That's really you.",
+   "start": 0.15,
+   "end": 2.627
+  },
+  {
+   "id": "hate",
+   "text": "And the voice in your head? Only you ever hear it.",
+   "start": 3.027,
+   "end": 5.562
+  },
+  {
+   "id": "two",
+   "text": "When you speak, sound takes two roads.",
+   "start": 5.962,
+   "end": 7.913
+  },
+  {
+   "id": "air",
+   "text": "One goes through the air.",
+   "start": 8.313,
+   "end": 9.536
+  },
+  {
+   "id": "bone",
+   "text": "The other goes through your skull. And bone carries the deep notes.",
+   "start": 9.936,
+   "end": 13.516
+  },
+  {
+   "id": "mic",
+   "text": "A microphone only gets the air. So you sound thinner.",
+   "start": 13.916,
+   "end": 16.941
+  },
+  {
+   "id": "loop",
+   "text": "Sorry. Everyone else already knows.",
+   "start": 17.341,
+   "end": 19.337
+  }
+ ]
+}

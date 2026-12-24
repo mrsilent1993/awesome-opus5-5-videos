@@ -1,0 +1,11 @@
+import"../_chung/co-the.js";
+const N=[],mk=(f,v=[0,0,0,6,0,.05])=>{const s=sc(["#1a3a8a","#5a8ad0","#f0d8c0"],{box:6,i:2.7,env:.8});const u=f(s);N.push([s,v,u])};
+mk(s=>head(s),[0,-.2,0,5,0,.03]);mk(s=>{const h=head(s);h.mouth(1,0);h.blink(.8);h.rotation.y=.6;return h},[0,-.2,0,5,0,.03]);
+mk(s=>{const h=hand(s);h.pose([.1,.1,.1,.1,.1])},[0,.2,0,6,0,.03]);mk(s=>{const h=hand(s);h.pose([.3,.3,.45,.6,.7]);h.rotation.y=PI-.5},[0,.2,0,6,0,.03]);
+mk(s=>{const h=hand(s,{mat:glass(0xffb090,.28),bones:1,bm:bnM()});h.pose([.1,.1,.4,.1,.1])},[0,-.6,0,8,0,.03]);
+mk(s=>brain(s),[0,-.1,0,3.4,-.7,.25]);mk(s=>skinB(s).hair(0,i=>i/4),[0,-.6,0,7,0,.06]);mk(s=>spine(s,5),[0,1.7,0,6,-.6,.1]);
+mk(s=>tongue(s),[0,0,0,4,.1,.8]);mk(s=>{kidney(s,{s:1}).position.x=-1.6;kidney(s,{s:-1}).position.x=1.6},[0,-.4,0,7,0,.05]);mk(s=>{liver(s,-1,.05);liver(s,.05,1).position.x=.6},[0,0,0,5,0.2,.1]);
+mk(s=>{tooth(s).position.x=-1;tooth(s,{cut:1}).position.x=1},[0,-.5,0,6,0,.15]);mk(s=>{const g=cochlea(s);g.position.x=1.0;ossic(s).position.set(-1,.6,0)},[0,0,0,5,0,.1]);
+mk(s=>{const b=new T.Mesh(rbcG(),rbM());b.rotation.x=.9;s.add(b)},[0,0,0,4,0,.1]);
+ren.localClippingEnabled=true;window.NN=N.length;
+F.run((t,tl)=>{const[s,v]=N[Math.min(N.length-1,Math.floor(t+.01))];go(s,0,v)});

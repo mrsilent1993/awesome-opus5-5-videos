@@ -1,0 +1,47 @@
+{
+ "duration": 18.934,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your ear can feel something smaller than an atom.",
+   "start": 0.15,
+   "end": 2.567
+  },
+  {
+   "id": "drum",
+   "text": "The quietest sound you can hear moves your eardrum by less than one atom.",
+   "start": 2.967,
+   "end": 6.857
+  },
+  {
+   "id": "bones",
+   "text": "Three tiny bones pass it on.",
+   "start": 7.257,
+   "end": 8.859
+  },
+  {
+   "id": "snail",
+   "text": "Into a snail, full of liquid, and thousands of tiny hairs.",
+   "start": 9.259,
+   "end": 12.718
+  },
+  {
+   "id": "loud",
+   "text": "But loud noise can flatten them.",
+   "start": 13.118,
+   "end": 14.791
+  },
+  {
+   "id": "never",
+   "text": "And they never grow back.",
+   "start": 15.191,
+   "end": 16.432
+  },
+  {
+   "id": "loop",
+   "text": "So maybe, turn this down a little.",
+   "start": 16.832,
+   "end": 18.584
+  }
+ ]
+}

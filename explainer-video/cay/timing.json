@@ -1,0 +1,47 @@
+{
+ "duration": 23.056,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Spicy is not a taste. It's pain.",
+   "start": 0.15,
+   "end": 2.267
+  },
+  {
+   "id": "door",
+   "text": "Your tongue has alarms for burning heat. They go off at about 43 degrees.",
+   "start": 2.667,
+   "end": 7.326
+  },
+  {
+   "id": "trick",
+   "text": "Chilli picks the lock.",
+   "start": 7.726,
+   "end": 8.906
+  },
+  {
+   "id": "fire",
+   "text": "So your brain hears fire. And you sweat. But nothing is hot.",
+   "start": 9.306,
+   "end": 12.599
+  },
+  {
+   "id": "mint",
+   "text": "Mint does the same, with your cold alarm.",
+   "start": 12.999,
+   "end": 15.255
+  },
+  {
+   "id": "bird",
+   "text": "And birds? Their alarm ignores chilli. So they eat it like candy.",
+   "start": 15.655,
+   "end": 19.623
+  },
+  {
+   "id": "loop",
+   "text": "Your mouth is not on fire. It just thinks so.",
+   "start": 20.023,
+   "end": 22.706
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "duration": 20.481,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "One hair can hold about 100 grams.",
+   "start": 0.15,
+   "end": 2.73
+  },
+  {
+   "id": "apple",
+   "text": "That's a small apple.",
+   "start": 3.13,
+   "end": 4.305
+  },
+  {
+   "id": "head",
+   "text": "And you have about 100,000 of them.",
+   "start": 4.705,
+   "end": 6.981
+  },
+  {
+   "id": "sum",
+   "text": "So on paper, your hair could lift two elephants.",
+   "start": 7.381,
+   "end": 10.159
+  },
+  {
+   "id": "skin",
+   "text": "Your scalp would not agree.",
+   "start": 10.559,
+   "end": 11.961
+  },
+  {
+   "id": "steel",
+   "text": "But gram for gram, hair is about as strong as steel.",
+   "start": 12.361,
+   "end": 15.257
+  },
+  {
+   "id": "rope",
+   "text": "It stretches, too. So it bends before it breaks.",
+   "start": 15.657,
+   "end": 18.487
+  },
+  {
+   "id": "loop",
+   "text": "And you leave it in the shower.",
+   "start": 18.887,
+   "end": 20.131
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "duration": 19.517,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your gut, spread out flat, could cover a tennis court.",
+   "start": 0.15,
+   "end": 2.875
+  },
+  {
+   "id": "no",
+   "text": "Wrong. Scientists measured it.",
+   "start": 3.275,
+   "end": 4.853
+  },
+  {
+   "id": "half",
+   "text": "It's half a badminton court.",
+   "start": 5.253,
+   "end": 6.678
+  },
+  {
+   "id": "fold",
+   "text": "Still, how does that fit inside you?",
+   "start": 7.078,
+   "end": 8.828
+  },
+  {
+   "id": "villi",
+   "text": "It folds. And the folds have tiny fingers. And the fingers have fingers.",
+   "start": 9.228,
+   "end": 13.699
+  },
+  {
+   "id": "food",
+   "text": "Every one of them is grabbing food.",
+   "start": 14.099,
+   "end": 15.982
+  },
+  {
+   "id": "loop",
+   "text": "So it's a studio flat. Folded up in your belly.",
+   "start": 16.382,
+   "end": 19.167
+  }
+ ]
+}

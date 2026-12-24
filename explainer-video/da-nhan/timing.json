@@ -1,0 +1,47 @@
+{
+ "duration": 20.423,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your fingers don't wrinkle because they soak up water.",
+   "start": 0.15,
+   "end": 2.914
+  },
+  {
+   "id": "nerve",
+   "text": "Your nerves do it. On purpose.",
+   "start": 3.314,
+   "end": 4.98
+  },
+  {
+   "id": "how",
+   "text": "They shrink the blood vessels inside. And the skin gets pulled in.",
+   "start": 5.38,
+   "end": 9.104
+  },
+  {
+   "id": "proof",
+   "text": "Cut the nerve, and the finger stays smooth.",
+   "start": 9.504,
+   "end": 11.462
+  },
+  {
+   "id": "why",
+   "text": "But why? Look at a tyre.",
+   "start": 11.861,
+   "end": 13.172
+  },
+  {
+   "id": "grip",
+   "text": "In one test, wrinkled fingers moved wet marbles 12 percent faster.",
+   "start": 13.572,
+   "end": 17.774
+  },
+  {
+   "id": "loop",
+   "text": "So your hands come with rain tyres.",
+   "start": 18.174,
+   "end": 20.073
+  }
+ ]
+}

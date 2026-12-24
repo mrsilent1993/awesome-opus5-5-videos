@@ -1,0 +1,47 @@
+{
+ "duration": 20.796,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A sneeze flies at 100 miles an hour. Right?",
+   "start": 0.15,
+   "end": 3.036
+  },
+  {
+   "id": "no",
+   "text": "Scientists filmed it. They measured about ten.",
+   "start": 3.436,
+   "end": 6.035
+  },
+  {
+   "id": "jog",
+   "text": "So you could outrun it on a bicycle.",
+   "start": 6.435,
+   "end": 8.446
+  },
+  {
+   "id": "but",
+   "text": "But here's the bad news.",
+   "start": 8.846,
+   "end": 10.221
+  },
+  {
+   "id": "cloud",
+   "text": "A sneeze is a warm, wet cloud. And the cloud carries the drops.",
+   "start": 10.621,
+   "end": 14.759
+  },
+  {
+   "id": "far",
+   "text": "Up to eight metres. That's across a whole room.",
+   "start": 15.159,
+   "end": 17.745
+  },
+  {
+   "id": "loop",
+   "text": "So it's slow. But it's coming. Cover up.",
+   "start": 18.145,
+   "end": 20.446
+  }
+ ]
+}

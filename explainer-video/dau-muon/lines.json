@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Stub your toe, and the pain arrives late.",
+   0.4
+  ],
+  [
+   "race",
+   "Three signals race to your brain.",
+   0.4
+  ],
+  [
+   "touch",
+   "Touch wins. It's as fast as a race car.",
+   0.4
+  ],
+  [
+   "sharp",
+   "Then comes sharp pain.",
+   0.4
+  ],
+  [
+   "slow",
+   "And the deep, throbbing one? It walks.",
+   0.4
+  ],
+  [
+   "know",
+   "So there's a moment when you know, this is going to hurt.",
+   0.4
+  ],
+  [
+   "loop",
+   "Three. Two. One. Ow.",
+   0.35
+  ]
+ ]
+}

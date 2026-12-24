@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Look in a mirror. You will never see your own eyes move.",
+   0.4
+  ],
+  [
+   "try",
+   "Look at your left eye. Now your right. Nothing moved.",
+   0.9
+  ],
+  [
+   "friend",
+   "But ask a friend. They'll see it every time.",
+   0.4
+  ],
+  [
+   "blur",
+   "Each jump should be a blur. So your brain turns it down.",
+   0.4
+  ],
+  [
+   "three",
+   "And it happens about three times every second.",
+   0.4
+  ],
+  [
+   "fill",
+   "Then your brain hides the gap.",
+   0.4
+  ],
+  [
+   "loop",
+   "So you miss little bits of your life. You just never notice.",
+   0.35
+  ]
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "A sneeze flies at 100 miles an hour. Right?",
+   0.4
+  ],
+  [
+   "no",
+   "Scientists filmed it. They measured about ten.",
+   0.4
+  ],
+  [
+   "jog",
+   "So you could outrun it on a bicycle.",
+   0.4
+  ],
+  [
+   "but",
+   "But here's the bad news.",
+   0.4
+  ],
+  [
+   "cloud",
+   "A sneeze is a warm, wet cloud. And the cloud carries the drops.",
+   0.4
+  ],
+  [
+   "far",
+   "Up to eight metres. That's across a whole room.",
+   0.4
+  ],
+  [
+   "loop",
+   "So it's slow. But it's coming. Cover up.",
+   0.35
+  ]
+ ]
+}

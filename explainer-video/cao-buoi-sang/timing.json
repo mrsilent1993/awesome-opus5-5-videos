@@ -1,0 +1,47 @@
+{
+ "duration": 17.749,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You were taller this morning.",
+   "start": 0.15,
+   "end": 1.441
+  },
+  {
+   "id": "num",
+   "text": "By about a centimetre.",
+   "start": 1.841,
+   "end": 3.036
+  },
+  {
+   "id": "disc",
+   "text": "Between your bones are soft, wet cushions.",
+   "start": 3.436,
+   "end": 5.681
+  },
+  {
+   "id": "day",
+   "text": "All day, gravity squeezes them.",
+   "start": 6.081,
+   "end": 7.829
+  },
+  {
+   "id": "night",
+   "text": "At night, they drink water, and swell again.",
+   "start": 8.229,
+   "end": 10.359
+  },
+  {
+   "id": "space",
+   "text": "In space, astronauts can grow up to 3 percent. That's five centimetres.",
+   "start": 10.759,
+   "end": 15.25
+  },
+  {
+   "id": "loop",
+   "text": "So measure yourself at breakfast.",
+   "start": 15.65,
+   "end": 17.399
+  }
+ ]
+}

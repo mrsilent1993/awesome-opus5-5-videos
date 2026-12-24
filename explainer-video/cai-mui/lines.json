@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "You can see your nose. Right now.",
+   0.4
+  ],
+  [
+   "always",
+   "It's always there. Your brain just hides it.",
+   0.4
+  ],
+  [
+   "try",
+   "Close one eye. There it is.",
+   0.9
+  ],
+  [
+   "why",
+   "It never moves. It never changes. So your brain says, not important.",
+   0.4
+  ],
+  [
+   "else",
+   "It does the same with your clothes, and your own blinks.",
+   0.4
+  ],
+  [
+   "good",
+   "If it didn't, you'd go crazy.",
+   0.4
+  ],
+  [
+   "loop",
+   "Sorry. Now you'll see it all day.",
+   0.35
+  ]
+ ]
+}

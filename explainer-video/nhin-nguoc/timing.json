@@ -1,0 +1,47 @@
+{
+ "duration": 19.828,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Right now, you're seeing upside down.",
+   "start": 0.15,
+   "end": 1.963
+  },
+  {
+   "id": "lens",
+   "text": "Light bends through your eye. And the picture lands the wrong way up.",
+   "start": 2.363,
+   "end": 6.069
+  },
+  {
+   "id": "brain",
+   "text": "Your brain just knows what it means.",
+   "start": 6.469,
+   "end": 8.432
+  },
+  {
+   "id": "test",
+   "text": "So scientists wore goggles that flipped everything.",
+   "start": 8.832,
+   "end": 11.46
+  },
+  {
+   "id": "bad",
+   "text": "At first, they could barely walk.",
+   "start": 11.86,
+   "end": 13.525
+  },
+  {
+   "id": "good",
+   "text": "But after a week or more, they could ride a bicycle.",
+   "start": 13.925,
+   "end": 16.706
+  },
+  {
+   "id": "loop",
+   "text": "So which way is really up? Ask your brain.",
+   "start": 17.106,
+   "end": 19.478
+  }
+ ]
+}

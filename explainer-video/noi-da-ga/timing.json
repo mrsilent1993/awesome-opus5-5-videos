@@ -1,0 +1,47 @@
+{
+ "duration": 21.384,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Goosebumps are your fur standing up.",
+   "start": 0.15,
+   "end": 1.957
+  },
+  {
+   "id": "musc",
+   "text": "Every hair has its own tiny muscle.",
+   "start": 2.357,
+   "end": 4.288
+  },
+  {
+   "id": "pull",
+   "text": "You get cold. It pulls. And the hair stands up.",
+   "start": 4.688,
+   "end": 7.495
+  },
+  {
+   "id": "fur",
+   "text": "For a furry animal, that's a thicker coat. Or a way to look bigger.",
+   "start": 7.895,
+   "end": 11.432
+  },
+  {
+   "id": "lost",
+   "text": "We lost the fur. We kept the switch.",
+   "start": 11.832,
+   "end": 13.858
+  },
+  {
+   "id": "job",
+   "text": "But it may still have a job. In mice, it helps new hair grow.",
+   "start": 14.258,
+   "end": 17.769
+  },
+  {
+   "id": "loop",
+   "text": "So next time a song gives you chills, that's your fur.",
+   "start": 18.169,
+   "end": 21.034
+  }
+ ]
+}

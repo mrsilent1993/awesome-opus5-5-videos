@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Look at your hand. Everything you see is dead.",
+   0.4
+  ],
+  [
+   "top",
+   "The top of your skin is a wall of dead cells.",
+   0.4
+  ],
+  [
+   "born",
+   "They're born deep below. Then they get pushed up.",
+   0.4
+  ],
+  [
+   "flat",
+   "On the way, they flatten, and fill with armour. The same stuff as your nails.",
+   0.4
+  ],
+  [
+   "month",
+   "The trip takes about a month.",
+   0.4
+  ],
+  [
+   "off",
+   "Then they fall off. Every hour. Every day.",
+   0.4
+  ],
+  [
+   "loop",
+   "So this hand? You didn't have it last month.",
+   0.35
+  ]
+ ]
+}

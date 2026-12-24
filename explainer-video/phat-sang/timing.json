@@ -1,0 +1,41 @@
+{
+ "duration": 19.849,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You are glowing. Right now.",
+   "start": 0.15,
+   "end": 1.505
+  },
+  {
+   "id": "real",
+   "text": "Not heat. Real light.",
+   "start": 1.905,
+   "end": 3.317
+  },
+  {
+   "id": "weak",
+   "text": "But it's a thousand times too weak for your eyes.",
+   "start": 3.717,
+   "end": 6.233
+  },
+  {
+   "id": "cam",
+   "text": "In 2009, scientists put people in total darkness, with a super-sensitive camera.",
+   "start": 6.633,
+   "end": 12.463
+  },
+  {
+   "id": "face",
+   "text": "Your face shines the most. And you're brightest around 4 p.m.",
+   "start": 12.863,
+   "end": 16.569
+  },
+  {
+   "id": "loop",
+   "text": "So in the dark, you're never really in the dark.",
+   "start": 16.969,
+   "end": 19.499
+  }
+ ]
+}

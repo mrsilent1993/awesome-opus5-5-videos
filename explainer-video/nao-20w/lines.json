@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Your brain runs on less power than an old light bulb.",
+   0.4
+  ],
+  [
+   "watt",
+   "About 20 watts.",
+   0.4
+  ],
+  [
+   "cell",
+   "That runs 86 billion nerve cells.",
+   0.4
+  ],
+  [
+   "greedy",
+   "But for its size, it's greedy. Just 2 percent of your weight. It burns 20 percent of your energy.",
+   0.4
+  ],
+  [
+   "rest",
+   "Even when you do nothing at all.",
+   0.4
+  ],
+  [
+   "food",
+   "That's about four bananas a day.",
+   0.4
+  ],
+  [
+   "loop",
+   "And you just spent some on this video.",
+   0.35
+  ]
+ ]
+}

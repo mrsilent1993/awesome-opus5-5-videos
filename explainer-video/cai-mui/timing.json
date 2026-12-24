@@ -1,0 +1,47 @@
+{
+ "duration": 19.578,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You can see your nose. Right now.",
+   "start": 0.15,
+   "end": 1.952
+  },
+  {
+   "id": "always",
+   "text": "It's always there. Your brain just hides it.",
+   "start": 2.352,
+   "end": 4.749
+  },
+  {
+   "id": "try",
+   "text": "Close one eye. There it is.",
+   "start": 5.149,
+   "end": 6.763
+  },
+  {
+   "id": "why",
+   "text": "It never moves. It never changes. So your brain says, not important.",
+   "start": 7.663,
+   "end": 11.898
+  },
+  {
+   "id": "else",
+   "text": "It does the same with your clothes, and your own blinks.",
+   "start": 12.298,
+   "end": 15.046
+  },
+  {
+   "id": "good",
+   "text": "If it didn't, you'd go crazy.",
+   "start": 15.446,
+   "end": 17.128
+  },
+  {
+   "id": "loop",
+   "text": "Sorry. Now you'll see it all day.",
+   "start": 17.528,
+   "end": 19.228
+  }
+ ]
+}

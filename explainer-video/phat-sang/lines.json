@@ -1,0 +1,36 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "You are glowing. Right now.",
+   0.4
+  ],
+  [
+   "real",
+   "Not heat. Real light.",
+   0.4
+  ],
+  [
+   "weak",
+   "But it's a thousand times too weak for your eyes.",
+   0.4
+  ],
+  [
+   "cam",
+   "In 2009, scientists put people in total darkness, with a super-sensitive camera.",
+   0.4
+  ],
+  [
+   "face",
+   "Your face shines the most. And you're brightest around 4 p.m.",
+   0.4
+  ],
+  [
+   "loop",
+   "So in the dark, you're never really in the dark.",
+   0.35
+  ]
+ ]
+}

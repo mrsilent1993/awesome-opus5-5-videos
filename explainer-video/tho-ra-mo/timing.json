@@ -1,0 +1,47 @@
+{
+ "duration": 18.245,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "When you lose fat, where does it go?",
+   "start": 0.15,
+   "end": 1.712
+  },
+  {
+   "id": "not",
+   "text": "Not into muscle. And it doesn't just turn into heat.",
+   "start": 2.112,
+   "end": 4.945
+  },
+  {
+   "id": "out",
+   "text": "You breathe it out.",
+   "start": 5.345,
+   "end": 6.339
+  },
+  {
+   "id": "num",
+   "text": "Lose ten kilos of fat. More than eight leave as gas, from your lungs.",
+   "start": 6.739,
+   "end": 10.854
+  },
+  {
+   "id": "water",
+   "text": "The rest becomes water.",
+   "start": 11.254,
+   "end": 12.566
+  },
+  {
+   "id": "fast",
+   "text": "So just breathe faster? Nope. You have to move.",
+   "start": 12.966,
+   "end": 15.837
+  },
+  {
+   "id": "loop",
+   "text": "Your fat ends up in thin air.",
+   "start": 16.237,
+   "end": 17.895
+  }
+ ]
+}

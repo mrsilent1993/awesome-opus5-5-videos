@@ -1,0 +1,47 @@
+{
+ "duration": 21.015,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That crack is not your bones.",
+   "start": 0.15,
+   "end": 1.709
+  },
+  {
+   "id": "in",
+   "text": "Between them is a tiny pocket of slippery liquid.",
+   "start": 2.109,
+   "end": 4.908
+  },
+  {
+   "id": "pull",
+   "text": "Pull, and the space grows. Too fast for the liquid.",
+   "start": 5.308,
+   "end": 8.16
+  },
+  {
+   "id": "pop",
+   "text": "So a bubble appears. Pop.",
+   "start": 8.56,
+   "end": 10.157
+  },
+  {
+   "id": "wait",
+   "text": "Then it needs a little while before it can pop again.",
+   "start": 10.557,
+   "end": 13.016
+  },
+  {
+   "id": "man",
+   "text": "One doctor cracked just one hand, for decades. Then he compared them.",
+   "start": 13.416,
+   "end": 17.409
+  },
+  {
+   "id": "loop",
+   "text": "No arthritis. In either hand. So, relax.",
+   "start": 17.809,
+   "end": 20.665
+  }
+ ]
+}

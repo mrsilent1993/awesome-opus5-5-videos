@@ -1,0 +1,47 @@
+{
+ "duration": 22.481,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You got these before you were born.",
+   "start": 0.15,
+   "end": 1.837
+  },
+  {
+   "id": "when",
+   "text": "Around week 13, tiny ridges start on your fingertips.",
+   "start": 2.237,
+   "end": 5.673
+  },
+  {
+   "id": "wave",
+   "text": "They spread in waves, from three places.",
+   "start": 6.073,
+   "end": 8.173
+  },
+  {
+   "id": "meet",
+   "text": "And where the waves meet, you get your pattern.",
+   "start": 8.573,
+   "end": 10.766
+  },
+  {
+   "id": "zebra",
+   "text": "It's the same kind of maths as a zebra's stripes.",
+   "start": 11.166,
+   "end": 13.841
+  },
+  {
+   "id": "twin",
+   "text": "Every tiny bump changes it. So even identical twins don't match.",
+   "start": 14.241,
+   "end": 18.537
+  },
+  {
+   "id": "loop",
+   "text": "By week 17, it's done. And it's yours for life.",
+   "start": 18.937,
+   "end": 22.131
+  }
+ ]
+}

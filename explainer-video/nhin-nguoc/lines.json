@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "Right now, you're seeing upside down.",
+   0.4
+  ],
+  [
+   "lens",
+   "Light bends through your eye. And the picture lands the wrong way up.",
+   0.4
+  ],
+  [
+   "brain",
+   "Your brain just knows what it means.",
+   0.4
+  ],
+  [
+   "test",
+   "So scientists wore goggles that flipped everything.",
+   0.4
+  ],
+  [
+   "bad",
+   "At first, they could barely walk.",
+   0.4
+  ],
+  [
+   "good",
+   "But after a week or more, they could ride a bicycle.",
+   0.4
+  ],
+  [
+   "loop",
+   "So which way is really up? Ask your brain.",
+   0.35
+  ]
+ ]
+}

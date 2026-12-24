@@ -142,5 +142,35 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 44 | 132 | Trẻ con nhiều xương hơn (ĐÃ XONG) | As a baby, you had more bones than you do now. | Gần 300 còn 206 | Thu nhỏ |
 | 45 | 133 | Dạ dày tự tiêu hoá (ĐÃ XONG) | Your stomach could digest itself. | Lớp nhầy mỏng hơn thẻ tín dụng | Thu nhỏ |
 | 45 | 134 | Lá phổi trải ra (ĐÃ XONG) | Unfold your lungs, and they'd cover a whole apartment. | 480 triệu bong bóng | Thu nhỏ |
+| 46 | 135 | Bạn đang phát sáng (ĐÃ XONG) | You are glowing. Right now. | Sáng nhất khoảng 4 giờ chiều | Cơ thể |
+| 46 | 136 | Thở ra mỡ (ĐÃ XONG) | When you lose fat, where does it go? | 10 kg mỡ thì hơn 8 kg thở ra ngoài | Cơ thể |
+| 46 | 137 | Ngón tay như con rối | Your fingers have no muscles to move them. | Cơ nằm ở cẳng tay | Cơ thể |
+| 47 | 138 | Cơn đau đến muộn | Stub your toe, and the pain arrives late. | Xúc giác như xe đua, đau âm ỉ thì đi bộ | Cơ thể |
+| 47 | 139 | Con số sai về mạch máu | You've heard this one. And it's probably wrong. | Không phải 100.000 km | Cơ thể |
+| 47 | 140 | Bồn tắm mỗi ngày | Every day, your kidneys fill a bathtub. | Thận lọc 180 lít | Cơ thể |
+| 48 | 141 | Phần cơ thể tự thở | One part of you breathes straight from the air. | Giác mạc không có mạch máu | Cơ thể |
+| 48 | 142 | Buổi sáng bạn cao hơn | You were taller this morning. | Lên vũ trụ cao thêm 5 cm | Cơ thể |
+| 48 | 143 | Tai nghe được cả bề rộng nguyên tử | Your ear can feel something smaller than an atom. | Lông trong tai không mọc lại | Cơ thể |
+| 49 | 144 | Bốn triệu tế bào mỗi giây | One second. You just made four million new cells. | 330 tỉ tế bào chỉ nặng 80 g | Cơ thể |
+| 49 | 145 | Bàn tay toàn tế bào chết | Look at your hand. Everything you see is dead. | Khoảng một tháng thay hết lớp ngoài | Cơ thể |
+| 49 | 146 | Nổi da gà là bộ lông | Goosebumps are your fur standing up. | Mất lông, vẫn còn công tắc | Cơ thể |
+| 50 | 147 | Não chạy bằng 20 watt | Your brain runs on less power than an old light bulb. | 2% cân nặng, 20% năng lượng | Cơ thể |
+| 50 | 148 | Mắt nhìn lộn ngược | Right now, you're seeing upside down. | Đeo kính đảo hình vẫn đạp xe được | Cơ thể |
+| 50 | 149 | Một vòng cơ thể trong một phút | This cell is about to run around your whole body. In one minute. | Hồng cầu gấp mình để chui qua | Cơ thể |
+| 51 | 150 | Gan cắt nửa vẫn to lại | Cut half of this away, and it grows back. | Một lá gan thành hai | Cơ thể |
+| 51 | 151 | Cay không phải vị | Spicy is not a taste. It's pain. | Ớt mở khoá chuông báo cháy | Cơ thể |
+| 51 | 152 | Hắt hơi chậm hơn lời đồn | A sneeze flies at 100 miles an hour. Right? | 10 dặm/giờ, nhưng bay xa 8 m | Cơ thể |
+| 52 | 153 | Da nhăn khi ngâm nước | Your fingers don't wrinkle because they soak up water. | Lốp đi mưa của bàn tay | Cơ thể |
+| 52 | 154 | Bản đồ lưỡi là sai | This map of your tongue is wrong. | Chỗ nào cũng nếm được mọi vị | Cơ thể |
+| 52 | 155 | Giọng thu âm là giọng thật | That voice on the recording? That's really you. | Xương sọ thêm phần trầm | Cơ thể |
+| 53 | 156 | Bẻ khớp | That crack is not your bones. | Tiếng bong bóng, không phải xương | Cơ thể |
+| 53 | 157 | Không tự cù được | Tickle yourself. Go on. You can't. | Cần một con robot | Cơ thể |
+| 53 | 158 | Không thấy mắt mình đảo | Look in a mirror. You will never see your own eyes move. | Não giấu khoảng trống ba lần mỗi giây | Cơ thể |
+| 54 | 159 | Ruột trải ra | Your gut, spread out flat, could cover a tennis court. | Nửa sân cầu lông, không phải sân tennis | Cơ thể |
+| 54 | 160 | Một sợi tóc | One hair can hold about 100 grams. | Cả đầu tóc: hai con voi (trên giấy) | Cơ thể |
+| 54 | 161 | Thứ cứng nhất trong người | The hardest thing in your body is not bone. | Men răng, không mọc lại | Cơ thể |
+| 55 | 162 | Vân tay trước khi sinh | You got these before you were born. | Cùng kiểu toán với sọc ngựa vằn | Cơ thể |
+| 55 | 163 | Luôn thấy mũi mình | You can see your nose. Right now. | Não giấu nó đi | Cơ thể |
+| 55 | 164 | Máu không bao giờ xanh | Your blood is never blue. | Cua móng ngựa thì xanh thật | Cơ thể |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

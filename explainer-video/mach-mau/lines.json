@@ -1,0 +1,41 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  [
+   "hook",
+   "You've heard this one. And it's probably wrong.",
+   0.4
+  ],
+  [
+   "myth",
+   "Your blood vessels are 100,000 kilometres long.",
+   0.4
+  ],
+  [
+   "old",
+   "It came from a guess, a century ago. About a very muscular man.",
+   0.4
+  ],
+  [
+   "new",
+   "A newer count says maybe 9,000 to 19,000.",
+   0.4
+  ],
+  [
+   "far",
+   "That's still New York to Tokyo. Maybe almost back.",
+   0.4
+  ],
+  [
+   "thin",
+   "And most are thinner than a hair.",
+   0.4
+  ],
+  [
+   "loop",
+   "So next time you hear it, you'll know.",
+   0.35
+  ]
+ ]
+}

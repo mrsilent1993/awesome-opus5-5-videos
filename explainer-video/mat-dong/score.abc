@@ -1,0 +1,87 @@
+X:1
+T:The gap
+M:4/4
+L:1/8
+Q:1/4=98
+K:Em
+V:LD inst=violins role=melody gain=0.95
+[M:12/8] !mark:hook! !mp! e3bg'4 c'3g'  |
+[M:12/8] !mark:try! !mp! a3e'c''4 f3c'  |
+[M:9/8] !mark:friend! !mf! c'3g'e''4g'  |
+[M:12/8] !mark:blur! z12 |
+[M:9/8] !mark:three! !mf! f3c'a'4c'  |
+[M:6/8] !mark:fill! !mp! c'3g' a2  |
+[M:12/8] !mark:loop! !mf! e3bg'4 e3b  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=glock gain=0.75
+[M:12/8] z12 |
+[M:12/8] z12 |
+[M:9/8] !mf! cegec'gegc  |
+[M:12/8] z12 |
+[M:9/8] !mf! FAcAfcAcF  |
+[M:6/8] z6 |
+[M:12/8] !mf! EGBGeBGB EGBG  |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:12/8] z12 |
+[M:12/8] z12 |
+[M:9/8] !mf! C2G2C2G2z  |
+[M:12/8] z12 |
+[M:9/8] !mf! F,2C2F,2C2z  |
+[M:6/8] z6 |
+[M:12/8] z12 |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:12/8] !mp! [E,G,B,]8 [CEG]4  |
+[M:12/8] !mp! [A,CE]8 [F,A,C]4  |
+[M:9/8] !mf! [CEG]9  |
+[M:12/8] !mf! [A,CE]8 [B,DF]4  |
+[M:9/8] !mf! [F,A,C]9  |
+[M:6/8] !mp! [CEG]4 [A,CE]2  |
+[M:12/8] !mf! [E,G,B,]8 [E,G,B,]4  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:12/8] z12 |
+[M:12/8] z12 |
+[M:9/8] z9 |
+[M:12/8] !mf! [Ace]8 [Bdf]4  |
+[M:9/8] z9 |
+[M:6/8] z6 |
+[M:12/8] z12 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:12/8] z12 |
+[M:12/8] z12 |
+[M:9/8] z9 |
+[M:12/8] !mf! A,8 B,4  |
+[M:9/8] z9 |
+[M:6/8] z6 |
+[M:12/8] !mf! E,8 E,4  |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:12/8] !mp! b' z e'' z g'' z e'' z g'' z c''' z  |
+[M:12/8] !mp! e'' z a'' z c''' z a'' z c'' z f'' z  |
+[M:9/8] z9 |
+[M:12/8] z12 |
+[M:9/8] z9 |
+[M:6/8] !mp! g'' z c''' z e'' z  |
+[M:12/8] !mf! b' z e'' z g'' z e'' z b' z e'' z  |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:12/8] !mp! E,,8 C,4  |
+[M:12/8] !mp! A,,8 F,,4  |
+[M:9/8] !mf! C,9  |
+[M:12/8] !mf! A,,8 B,,4  |
+[M:9/8] !mf! F,,9  |
+[M:6/8] !mp! C,4 A,,2  |
+[M:12/8] !mf! E,,8 E,,4  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:12/8] z12 |
+[M:12/8] z12 |
+[M:9/8] !mf! C,,9  |
+[M:12/8] !mf! C,,8 C,,4  |
+[M:9/8] !mf! C,,9  |
+[M:6/8] z6 |
+[M:12/8] z12 |
+[M:8/8] z8 |

@@ -126,10 +126,10 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 39 | 116 | Titanic đang bị ăn (ĐÃ XONG) | Something is eating the Titanic. | Loài vi khuẩn mang tên con tàu | Biển sâu |
 | 39 | 117 | Cá mập 400 tuổi | This shark was born before the United States. | 150 tuổi mới trưởng thành | Biển sâu |
 | 40 | 118 | Nín thở 3 giờ 42 phút (ĐÃ XONG) | This whale held its breath for 3 hours and 42 minutes. | Thách người xem nín thở theo | Biển sâu |
-| 40 | 119 | Cú đấm tôm tít | This shrimp throws one of the fastest punches on Earth. | Nước bị xé, loé sáng | Biển sâu |
-| 40 | 120 | Nhạn bay hai cực | This bird weighs less than a phone. | Cả đời bay bằng 3 lần đi về Mặt Trăng | Bầu trời |
-| 41 | 121 | Tim chim ruồi | This bird's heart can beat 1,200 times a minute. | Đêm tim chỉ còn khoảng 50 nhịp | Thu nhỏ |
-| 41 | 122 | Gõ kiến không đau đầu | This bird hits its head thousands of times a day. | Sọ là búa cứng, bí mật ở kích thước | Thu nhỏ |
+| 40 | 119 | Cú đấm tôm tít (ĐÃ XONG) | This shrimp throws one of the fastest punches on Earth. | Nước bị xé, loé sáng | Biển sâu |
+| 40 | 120 | Nhạn bay hai cực (ĐÃ XONG) | This bird weighs less than a phone. | Cả đời bay bằng 3 lần đi về Mặt Trăng | Bầu trời |
+| 41 | 121 | Tim chim ruồi (ĐÃ XONG) | This bird's heart can beat 1,200 times a minute. | Đêm tim chỉ còn khoảng 50 nhịp | Thu nhỏ |
+| 41 | 122 | Gõ kiến không đau đầu (ĐÃ XONG) | This bird hits its head thousands of times a day. | Sọ là búa cứng, bí mật ở kích thước | Thu nhỏ |
 | 41 | 123 | Khu rừng một cây | This forest is one single tree. | 47.000 thân, một bộ rễ | Lòng đất |
 | 42 | 124 | Sứa bất tử | This animal can become a baby again. | Bị thương thì quay về tuổi thơ | Biển sâu |
 | 42 | 125 | Ve sầu 17 năm | These insects can count to seventeen. | Số nguyên tố giúp né kẻ thù | Lòng đất |

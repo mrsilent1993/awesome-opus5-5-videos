@@ -1,0 +1,87 @@
+X:1
+T:Two of you
+M:4/4
+L:1/8
+Q:1/4=100
+K:G
+V:LD inst=violins role=melody gain=0.95
+[M:9/8] !mark:hook! z9 |
+[M:11/8] !mark:what! !mf! e'3b' a3e' e'3  |
+[M:12/8] !mark:give! !mf! c'3g'e''4 c'3g'  |
+[M:6/8] !mark:grow! !mf! g3d' e'2  |
+[M:9/8] !mark:time! !f! c'3g' g3d'b'  |
+[M:13/8] !mark:old! !mp! a3e'c''4 a3e'c''  |
+[M:6/8] !mark:loop! !mf! g3d'b'2  |
+[M:8/8] !mark:end! z8 |
+V:OS inst=harp gain=0.75
+[M:9/8] z9 |
+[M:11/8] !mf! egbg Acec egb  |
+[M:12/8] !mf! cegec'geg cege  |
+[M:6/8] !mf! GBdB eg  |
+[M:9/8] !f! cege GBdBg  |
+[M:13/8] z13 |
+[M:6/8] !mf! GBdBgd  |
+[M:8/8] z8 |
+V:PZ inst=pizz gain=1.1
+[M:9/8] z9 |
+[M:11/8] z11 |
+[M:12/8] !mf! C2G2C2G2 C2G2  |
+[M:6/8] !mf! G,2D2 E2  |
+[M:9/8] z9 |
+[M:13/8] z13 |
+[M:6/8] z6 |
+[M:8/8] z8 |
+V:ST inst=strings gain=0.75
+[M:9/8] !mf! [G,B,D]4 [CEG]5  |
+[M:11/8] !mf! [EGB]4 [A,CE]4 [EGB]3  |
+[M:12/8] !mf! [CEG]8 [CEG]4  |
+[M:6/8] !mf! [G,B,D]4 [EGB]2  |
+[M:9/8] !f! [CEG]4 [G,B,D]5  |
+[M:13/8] !mp! [A,CE]8 [A,CE]5  |
+[M:6/8] !mf! [G,B,D]6  |
+[M:8/8] z8 |
+V:TR inst=trem gain=0.6
+[M:9/8] !mf! [GBd]4 [ceg]5  |
+[M:11/8] z11 |
+[M:12/8] z12 |
+[M:6/8] z6 |
+[M:9/8] z9 |
+[M:13/8] z13 |
+[M:6/8] z6 |
+[M:8/8] z8 |
+V:HN inst=horns gain=0.8
+[M:9/8] !mf! G,4 C5  |
+[M:11/8] !mf! E4 A,4 E3  |
+[M:12/8] z12 |
+[M:6/8] z6 |
+[M:9/8] !f! C4 G,5  |
+[M:13/8] z13 |
+[M:6/8] !mf! G,6  |
+[M:8/8] z8 |
+V:GL inst=glock gain=0.4
+[M:9/8] z9 |
+[M:11/8] !mf! b'' z e''' z e'' z a'' z b'' z z  |
+[M:12/8] z12 |
+[M:6/8] z6 |
+[M:9/8] z9 |
+[M:13/8] !mp! e'' z a'' z c''' z a'' z e'' z a'' z z  |
+[M:6/8] !mf! d'' z g'' z b'' z  |
+[M:8/8] z8 |
+V:BS inst=basses gain=1.1
+[M:9/8] !mf! G,,4 C,5  |
+[M:11/8] !mf! E,4 A,,4 E,3  |
+[M:12/8] !mf! C,8 C,4  |
+[M:6/8] !mf! G,,4 E,2  |
+[M:9/8] !f! C,4 G,,5  |
+[M:13/8] !mp! A,,8 A,,5  |
+[M:6/8] !mf! G,,6  |
+[M:8/8] z8 |
+V:TK inst=drums kit=cinematic gain=0.13
+[M:9/8] !mf! C,,4 C,,5  |
+[M:11/8] z11 |
+[M:12/8] !mf! C,,8 C,,4  |
+[M:6/8] !mf! C,,4 C,,2  |
+[M:9/8] !f! C,,4 C,,4C,,1  |
+[M:13/8] z13 |
+[M:6/8] z6 |
+[M:8/8] z8 |

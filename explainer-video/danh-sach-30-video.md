@@ -157,8 +157,8 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 50 | 147 | Não chạy bằng 20 watt | Your brain runs on less power than an old light bulb. | 2% cân nặng, 20% năng lượng | Cơ thể |
 | 50 | 148 | Mắt nhìn lộn ngược (ĐÃ XONG) | Right now, you're seeing upside down. | Đeo kính đảo hình vẫn đạp xe được | Cơ thể |
 | 50 | 149 | Một vòng cơ thể trong một phút (ĐÃ XONG) | This cell is about to run around your whole body. In one minute. | Hồng cầu gấp mình để chui qua | Cơ thể |
-| 51 | 150 | Gan cắt nửa vẫn to lại | Cut half of this away, and it grows back. | Một lá gan thành hai | Cơ thể |
-| 51 | 151 | Cay không phải vị | Spicy is not a taste. It's pain. | Ớt mở khoá chuông báo cháy | Cơ thể |
+| 51 | 150 | Gan cắt nửa vẫn to lại (ĐÃ XONG) | Cut half of this away, and it grows back. | Một lá gan thành hai | Cơ thể |
+| 51 | 151 | Cay không phải vị (ĐÃ XONG) | Spicy is not a taste. It's pain. | Ớt mở khoá chuông báo cháy | Cơ thể |
 | 51 | 152 | Hắt hơi chậm hơn lời đồn | A sneeze flies at 100 miles an hour. Right? | 10 dặm/giờ, nhưng bay xa 8 m | Cơ thể |
 | 52 | 153 | Da nhăn khi ngâm nước | Your fingers don't wrinkle because they soak up water. | Lốp đi mưa của bàn tay | Cơ thể |
 | 52 | 154 | Bản đồ lưỡi là sai | This map of your tongue is wrong. | Chỗ nào cũng nếm được mọi vị | Cơ thể |

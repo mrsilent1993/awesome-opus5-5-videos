@@ -140,7 +140,7 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 44 | 130 | Hai thiên hà va nhau (ĐÃ XONG) | Two galaxies may crash. And you wouldn't feel a thing. | Khả năng chỉ còn 50/50 | Vũ trụ |
 | 44 | 131 | Năm 372 ngày (ĐÃ XONG) | Dinosaurs had 372 days in a year. | Con sò ghi nhật ký mỗi ngày một vạch | Lòng đất |
 | 44 | 132 | Trẻ con nhiều xương hơn (ĐÃ XONG) | As a baby, you had more bones than you do now. | Gần 300 còn 206 | Thu nhỏ |
-| 45 | 133 | Dạ dày tự tiêu hoá | Your stomach could digest itself. | Lớp nhầy mỏng hơn thẻ tín dụng | Thu nhỏ |
-| 45 | 134 | Lá phổi trải ra | Unfold your lungs, and they'd cover a whole apartment. | 480 triệu bong bóng | Thu nhỏ |
+| 45 | 133 | Dạ dày tự tiêu hoá (ĐÃ XONG) | Your stomach could digest itself. | Lớp nhầy mỏng hơn thẻ tín dụng | Thu nhỏ |
+| 45 | 134 | Lá phổi trải ra (ĐÃ XONG) | Unfold your lungs, and they'd cover a whole apartment. | 480 triệu bong bóng | Thu nhỏ |
 
 Số tập theo bối cảnh: Biển sâu 8, Vũ trụ 7, Lòng đất 7, Bầu trời 4, Thu nhỏ 4.

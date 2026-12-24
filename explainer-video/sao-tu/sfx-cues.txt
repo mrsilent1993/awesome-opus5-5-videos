@@ -1,0 +1,17 @@
+  1.12s  digital-radio  -7 dB
+  2.28s  whoosh-slow-hard  -3 dB
+  3.59s  whoosh-fast-soft  -1 dB
+  5.04s  data-number-land  -6 dB
+  5.92s  whoosh-medium-soft  -1 dB
+  7.21s  whoosh-medium-soft  -1 dB
+  7.49s  impact-heavy-soft  -4 dB
+  9.28s  bass-rumble-long  -6 dB
+ 11.35s  whoosh-fast-soft  -1 dB
+ 13.44s  transform-deflate  -3 dB
+ 14.96s  whoosh-medium-soft  -1 dB
+ 17.10s  impact-heavy-hard  +0 dB
+ 17.28s  whoosh-slow-hard  -2 dB
+ 19.34s  cinematic-drum-big  -5 dB
+ 19.41s  digital-radio  -6 dB
+ 21.08s  whoosh-fast-soft  -1 dB
+ 22.00s  notification-success-sparkle  -9 dB

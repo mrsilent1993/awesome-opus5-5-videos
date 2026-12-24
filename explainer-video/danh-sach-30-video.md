@@ -135,11 +135,11 @@ Cột "Bối cảnh" cho biết tập nào dùng chung cảnh 3D, nên dựng th
 | 42 | 125 | Ve sầu 17 năm (ĐÃ XONG) | These insects can count to seventeen. | Số nguyên tố giúp né kẻ thù | Lòng đất |
 | 42 | 126 | Bay trên Titan (ĐÃ XONG) | There's a world where you could fly. | Đeo cánh là bay, mưa khí hoá lỏng | Vũ trụ |
 | 43 | 127 | Biển trên Europa (ĐÃ XONG) | This little moon has more water than Earth. | Biển sâu 100 km dưới băng | Vũ trụ |
-| 43 | 128 | Đêm 42 năm | On this planet, a night can last 42 years. | 42 tuổi mới thấy bình minh đầu tiên | Vũ trụ |
-| 43 | 129 | Sao từ | This star could wipe your credit card from halfway to the Moon. | Kéo nguyên tử thành cây kim | Vũ trụ |
-| 44 | 130 | Hai thiên hà va nhau | Two galaxies may crash. And you wouldn't feel a thing. | Khả năng chỉ còn 50/50 | Vũ trụ |
-| 44 | 131 | Năm 372 ngày | Dinosaurs had 372 days in a year. | Con sò ghi nhật ký mỗi ngày một vạch | Lòng đất |
-| 44 | 132 | Trẻ con nhiều xương hơn | As a baby, you had more bones than you do now. | Gần 300 còn 206 | Thu nhỏ |
+| 43 | 128 | Đêm 42 năm (ĐÃ XONG) | On this planet, a night can last 42 years. | 42 tuổi mới thấy bình minh đầu tiên | Vũ trụ |
+| 43 | 129 | Sao từ (ĐÃ XONG) | This star could wipe your credit card from halfway to the Moon. | Kéo nguyên tử thành cây kim | Vũ trụ |
+| 44 | 130 | Hai thiên hà va nhau (ĐÃ XONG) | Two galaxies may crash. And you wouldn't feel a thing. | Khả năng chỉ còn 50/50 | Vũ trụ |
+| 44 | 131 | Năm 372 ngày (ĐÃ XONG) | Dinosaurs had 372 days in a year. | Con sò ghi nhật ký mỗi ngày một vạch | Lòng đất |
+| 44 | 132 | Trẻ con nhiều xương hơn (ĐÃ XONG) | As a baby, you had more bones than you do now. | Gần 300 còn 206 | Thu nhỏ |
 | 45 | 133 | Dạ dày tự tiêu hoá | Your stomach could digest itself. | Lớp nhầy mỏng hơn thẻ tín dụng | Thu nhỏ |
 | 45 | 134 | Lá phổi trải ra | Unfold your lungs, and they'd cover a whole apartment. | 480 triệu bong bóng | Thu nhỏ |
 

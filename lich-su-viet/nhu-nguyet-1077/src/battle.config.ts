@@ -63,13 +63,13 @@ const raft = (i: number, z0: number): Group => { const v = 60 + i, x = VEHICLES[
 const wall = (i: number): Group => ({ id: 'luy-' + i, side: 0, type: 'viSpear', count: 60, at: [(i % 2 ? 1 : -1) * (53 + (i >> 1) * 78), 114], hdg: 0, cols: 30, dx: 2.5, dz: 2.4, bank: true, torch: .1, flag: true, doom: i < 2 ? [[25.5, 34, .22]] : [[44, 50, .06]], orders: [{ t: 0, state: 'HOLD' }] });
 const arch = (i: number): Group => ({ id: 'cung-' + i, side: 0, type: 'viArcher', count: 46, at: [(i % 2 ? 1 : -1) * (55 + (i >> 1) * 78), 120], hdg: 0, cols: 23, dx: 3.2, dz: 2.6, bank: true, doom: [[27, 33, i < 2 ? .1 : 0]], orders: [{ t: 0, state: 'HOLD' }, { t: 21, state: 'VOLLEY' }, { t: 40, state: 'HOLD' }, { t: 43, state: 'VOLLEY' }, { t: 52, state: 'HOLD' }] });
 /** reserve: counter-attack from three sides, later the crossing by boat */
-const res = (i: number, at: V2, hdg: number, hit: V2, push: V2): Group => { const x = -150 + ((-262 + (i * 3 + 1) * 13) + 150) * .8; return { id: 'du-binh-' + i, side: 0, type: 'viSpear', count: 130, at, hdg: 0, cols: 18, dx: 2.4, dz: 2.6, torch: .12, flag: true, ride: { from: 53.4, first: i * 6, n: 6 }, doom: [[31.5, 40, .1], [68, 75, .1]], orders: [
+const res = (i: number, at: V2, hdg: number, hit: V2, push: V2): Group => { const x = -150 + ((-262 + (i * 3 + 1) * 13) + 150) * .8; return { id: 'du-binh-' + i, side: 0, type: 'viSpear', count: 130, at, hdg: 0, cols: 18, dx: 2.4, dz: 2.6, torch: .12, flag: true, ride: { from: 56.7, first: i * 6, n: 6 }, doom: [[31.5, 40, .1], [68, 75, .1]], orders: [
   { t: 0, state: 'HOLD' }, { t: 29.4, state: 'CHARGE', to: hit, speed: 11, hdg }, { t: 34.6, state: 'CHARGE', to: push, speed: 7, hdg: 0, cols: 13 }, { t: 41.4, state: 'MARCH', to: [at[0], at[1] - 40], speed: 6 },
   { t: 65.3, state: 'CHARGE', jump: [x, -84], to: [x * .75 - 37, -128], speed: 7.5, hdg: 0, cols: 20, dx: 2 }, { t: 70, state: 'CHARGE', to: [x * .75 - 37, -178], speed: 6 }] }; };
 const fleet = (i: number): Group => { const x = 176 + i * 33; return { id: 'thuy-quan-' + i, side: 0, type: 'viSpear', count: 108, at: [x + 140, 10], hdg: 0, cols: 18, dx: 2, dz: 2.4, torch: .14, flag: true, ride: { from: 0, first: 36 + i * 6, n: 6 }, doom: [[62.5, 73, .55]], orders: [{ t: 0, state: 'HOLD' }, { t: 60.5, state: 'CHARGE', jump: [x, -70], to: [x, -112], speed: 7 }, { t: 70, state: 'MARCH', to: [x, -66], speed: 5 }] }; };
 export const GROUPS: Group[] = [
   // --- Đại Việt ---
-  { id: 'ly-thuong-kiet', side: 0, type: 'general', count: 1, fixed: true, at: [23, 112], hdg: 0, cols: 1, dx: 1, dz: 1, bank: true, ride: { from: 53.4, first: 16, n: 1 }, orders: [{ t: 0, state: 'HOLD' }, { t: 65.2, state: 'CHARGE', jump: [-139, -58], to: [-141, -98], speed: 5.5 }] },
+  { id: 'ly-thuong-kiet', side: 0, type: 'general', count: 1, fixed: true, at: [23, 112], hdg: 0, cols: 1, dx: 1, dz: 1, bank: true, ride: { from: 56.7, first: 16, n: 1 }, orders: [{ t: 0, state: 'HOLD' }, { t: 65.2, state: 'CHARGE', jump: [-139, -58], to: [-141, -98], speed: 5.5 }] },
   { id: 'hoang-chan', side: 0, type: 'general', count: 1, fixed: true, at: [300, 10], hdg: 0, cols: 1, dx: 1, dz: 1, ride: { from: 0, first: 42, n: 1 }, orders: [{ t: 0, state: 'HOLD' }, { t: 60.7, state: 'CHARGE', jump: [196, -64], to: [196, -84], speed: 5 }] },
   { id: 'chieu-van', side: 0, type: 'general', count: 1, fixed: true, at: [300, 10], hdg: 0, cols: 1, dx: 1, dz: 1, ride: { from: 0, first: 52, n: 1 }, orders: [{ t: 0, state: 'HOLD' }, { t: 60.7, state: 'CHARGE', jump: [246, -64], to: [246, -84], speed: 5 }] },
   ...[0, 1, 2, 3, 4, 5, 6, 7].map(wall), ...[0, 1, 2, 3, 4, 5].map(arch),
@@ -113,8 +113,8 @@ export const CAMERA: Way[] = [
   { t: 55.8, p: [56, 72, 90], look: [102, 3, 160] },
   { t: 57.6, p: [160, 106, 70], look: [252, 0, -6] },
   { t: 60.2, p: [146, 96, 34], look: [222, 0, -52] },
-  { t: 62.6, p: [138, 98, 6], look: [214, 0, -76] },
-  { t: 64.6, p: [-60, 92, 34], look: [-150, 0, -48] },
+  { t: 62.4, p: [138, 98, 6], look: [214, 0, -76] },
+  { t: 63.9, p: [-60, 92, 34], look: [-150, 0, -48] },
   { t: 67.4, p: [-70, 92, 0], look: [-150, 0, -84] },
   { t: 69, p: [-74, 116, 6], look: [-152, 0, -116] },
   { t: 70.4, p: [-70, 140, 8], look: [-150, 0, -140] },
@@ -161,6 +161,6 @@ export const CALLOUTS: { on: string | [number, number, number]; text: string; si
   { on: 'trieu-tiet', text: 'TRIỆU TIẾT', side: 1, from: .8, to: 4.6 }, { on: 'quach-quy', text: 'QUÁCH QUỲ', side: 1, from: 2.6, to: 7.4 }, { on: 'mieu-ly', text: 'MIÊU LÝ', side: 1, from: 6.6, to: 10 },
   { on: [-52, 2, 58], text: 'GIẬU TRE', side: 0, from: 12, to: 16.4 }, { on: [44, 5, 114], text: 'LŨY ĐẤT', side: 0, from: 11.6, to: 15.8 }, { on: 'ly-thuong-kiet', text: 'LÝ THƯỜNG KIỆT', side: 0, from: 16.6, to: 20.2 },
   { on: 'mieu-ly', text: 'MIÊU LÝ', side: 1, from: 21, to: 33 }, { on: [0, 1, -20], text: 'CẦU PHAO', side: 1, from: 20.6, to: 24.6 }, { on: [0, 1, 8], text: 'CẦU BỊ PHÁ', side: 0, from: 34.6, to: 38 }, { on: 'mieu-ly', text: 'MIÊU LÝ', side: 1, from: 36, to: 40.8 },
-  { on: 'be-1', text: 'BÈ LỚN', side: 1, from: 42, to: 46.4 }, { on: [96, 9, 172], text: 'ĐỀN BÊN SÔNG', side: 0, from: 53.4, to: 56 },
+  { on: 'be-1', text: 'BÈ LỚN', side: 1, from: 42, to: 46.4 }, { on: [96, 9, 172], text: 'ĐỀN BÊN SÔNG', side: 0, from: 53.6, to: 55.1 },
   { on: 'hoang-chan', text: 'HOẰNG CHÂN', side: 0, from: 57.4, to: 62.8 }, { on: 'chieu-van', text: 'CHIÊU VĂN', side: 0, from: 57.4, to: 62.8 }, { on: 'ly-thuong-kiet', text: 'LÝ THƯỜNG KIỆT', side: 0, from: 63.8, to: 71 }, { on: 'trieu-tiet', text: 'TRẠI TRIỆU TIẾT', side: 1, from: 66.6, to: 71 },
 ];

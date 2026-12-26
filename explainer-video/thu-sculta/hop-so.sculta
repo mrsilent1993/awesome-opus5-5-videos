@@ -1,0 +1,45 @@
+units("mm")
+# planetary gearbox: sun 12, planets 18, ring 48, module 2, ring fixed -> 5:1
+m = 2.0
+h = 16.0
+cd = 30.0
+def ringpos(n, r, z=0, a0=0) = [(r*cos(2*pi*i/n + a0), r*sin(2*pi*i/n + a0), z) for i in range(n)]
+_steel = 0.28
+
+# --- ring gear, real internal teeth
+_ringcut = gear(48, module=m, h=h+4, bore=1, z0=-h/2-2) | add(cyl(20, h+4)) | scale(1.008, 1.008, 1) | rot(0, 0, 3.75)
+ring = cyl(60, h, segs=96) | bevel(outer_rim, 0.8) | cut(_ringcut) | cut(cyl(2.6, h+4, segs=20), at=ringpos(8, 55.5, 0, pi/8))
+  | mat("ring", color=(0.62, 0.66, 0.72), metallic=0.95, roughness=0.3)
+
+sun = gear(12, module=m, h=h+2, bore=3, z0=-h/2-1) | add(pipe(8.6, 4, 40), at=(0,0,-24)) | cut(cyl(4, 90, segs=32))
+  | mat("sun", color=(0.92, 0.62, 0.2), metallic=0.95, roughness=0.26)
+
+planet = gear(18, module=m, h=h, bore=5.4, z0=-h/2) | cut(cyl(2.4, h+4, segs=20), at=ringpos(6, 10.2, 0))
+  | mat("planet", color=(0.42, 0.62, 0.86), metallic=0.92, roughness=0.28)
+
+pin = cyl(5.1, h+13, segs=32) | bevel(all, 0.45) | mat("pin", color=(0.85, 0.86, 0.88), metallic=1.0, roughness=0.18)
+
+_plate = cyl(41, 5, segs=96) | bevel(outer_rim, 0.7)
+_win = cyl(8.5, 12, segs=40)
+carrier = _plate | cut(_win, at=ringpos(3, 25, 0, pi/3)) | cut(cyl(5.2, 12, segs=32), at=ringpos(3, cd)) | move(0, 0, h/2+4)
+  | add(cyl(12, 34, segs=48), at=(0, 0, h/2+20)) | cut(box(4, 6, 24), at=(11.5, 0, h/2+30))
+  | mat("carrier", color=(0.78, 0.36, 0.28), metallic=0.85, roughness=0.34)
+
+# --- housing: cup + bearing nose
+_out = revolve([(0,-22),(63,-22),(66,-19),(66,24),(60,28),(30,30),(27,33),(27,42),(25,44),(0,44)], segs=128)
+_in = revolve([(0,-17),(60.2,-17),(60.2,20),(57,23.5),(20,25),(20,31),(0,31)], segs=128)
+_body = _out | cut(_in) | cut(cyl(15, 60, segs=64), at=(0,0,40)) | cut(cyl(9.6, 30, segs=48), at=(0,0,-20))
+  | add([cyl(5.5, 41, segs=28, at=(p[0], p[1], 1.5)) for p in ringpos(8, 66.5, 0, pi/8)]) | cut(cyl(2.4, 60, segs=20), at=ringpos(8, 67.5, 0, pi/8))
+_wedge = box(120, 120, 120) | move(60, -60, 0)
+housing = _body | cut(_wedge) | mat("housing", color=(0.2, 0.24, 0.29), metallic=0.75, roughness=0.42)
+# painted section faces: the solid itself, sliced 0.12 mm thin
+_slab1 = box(120, 0.12, 120) | move(60, 0.0, 0)
+_slab2 = box(0.12, 120, 120) | move(0.0, -60, 0)
+facea = _body | intersect(_slab1) | mat("section", color=(0.9, 0.2, 0.12), metallic=0.0, roughness=0.6)
+faceb = _body | intersect(_slab2) | mat("section", color=(0.9, 0.2, 0.12), metallic=0.0, roughness=0.6)
+
+# --- ball bearing in the nose
+race_out = revolve([(17.4,-3.5),(19.9,-3.5),(19.9,3.5),(17.4,3.5),(17.4,2),(16.9,0),(17.4,-2),(17.4,-3.5)], segs=96) | move(0,0,28) | mat("race", color=(0.86,0.87,0.9), metallic=1.0, roughness=0.15)
+race_in = revolve([(12.1,-3.5),(14.4,-3.5),(14.4,3.5),(12.1,3.5),(12.1,-3.5)], segs=96) | move(0,0,28) | mat("race", color=(0.86,0.87,0.9), metallic=1.0, roughness=0.15)
+bolt = cyl(4.2, 4, segs=6, z0=0) | add(thread(1.9, 2.3, 0.8, 18) | align_z0(-14.2)) | mat("bolt", color=(0.8,0.8,0.82), metallic=1.0, roughness=0.25)
+assert size_z(planet) < size_z(sun), "planet width"

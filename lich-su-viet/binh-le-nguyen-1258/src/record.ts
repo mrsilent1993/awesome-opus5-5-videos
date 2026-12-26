@@ -1,0 +1,15 @@
+import * as Mp4 from 'mp4-muxer';
+import * as Webm from 'webm-muxer';
+import { DURATION, FPS, HEIGHT, WIDTH } from './battle.config';
+/** offline recording: frame by frame at a fixed 30 fps; MP4 (H.264 + AAC) or WebM (VP9 + Opus) when the browser has no H.264 encoder */
+export async function record(draw: (frame: number) => HTMLCanvasElement, audio: AudioBuffer, onProgress: (k: number) => void, from = 0, to = DURATION * FPS): Promise<{ blob: Blob; ext: string }> {
+  const vc = (codec: string): VideoEncoderConfig => ({ codec, width: WIDTH, height: HEIGHT, framerate: FPS, bitrate: 16e6, latencyMode: 'quality' }), ac = (codec: string): AudioEncoderConfig => ({ codec, sampleRate: audio.sampleRate, numberOfChannels: 2, bitrate: 192000 });
+  let vcfg = vc('avc1.640033'), mp4 = !!(await VideoEncoder.isConfigSupported(vcfg)).supported; if (!mp4) { vcfg = vc('vp09.00.50.08'); if (!(await VideoEncoder.isConfigSupported(vcfg)).supported) throw new Error('Trình duyệt không có bộ nén video'); }
+  let acodec: 'aac' | 'opus' = 'opus', acfg = ac('opus'); if (mp4 && (await AudioEncoder.isConfigSupported(ac('mp4a.40.2'))).supported) { acodec = 'aac'; acfg = ac('mp4a.40.2'); }
+  const video = { width: WIDTH, height: HEIGHT, frameRate: FPS }, au = { numberOfChannels: 2, sampleRate: audio.sampleRate }, target = mp4 ? new Mp4.ArrayBufferTarget() : new Webm.ArrayBufferTarget();
+  const mux = mp4 ? new Mp4.Muxer({ target: target as Mp4.ArrayBufferTarget, video: { codec: 'avc', ...video }, audio: { codec: acodec, ...au }, fastStart: 'in-memory' }) : new Webm.Muxer({ target: target as Webm.ArrayBufferTarget, video: { codec: 'V_VP9', ...video }, audio: { codec: 'A_OPUS', ...au } });
+  let err: unknown = null; const ve = new VideoEncoder({ output: (c, m) => mux.addVideoChunk(c, m), error: e => { err = e; } }), ae = new AudioEncoder({ output: (c, m) => mux.addAudioChunk(c, m), error: e => { err = e; } }); ve.configure(vcfg); ae.configure(acfg);
+  const s0 = Math.round(from / FPS * audio.sampleRate), s1 = Math.round(to / FPS * audio.sampleRate), B = 4800; for (let s = s0; s < s1; s += B) { const n = Math.min(B, s1 - s), d = new Float32Array(n * 2); d.set(audio.getChannelData(0).subarray(s, s + n), 0); d.set(audio.getChannelData(1).subarray(s, s + n), n); const a = new AudioData({ format: 'f32-planar', sampleRate: audio.sampleRate, numberOfFrames: n, numberOfChannels: 2, timestamp: Math.round((s - s0) / audio.sampleRate * 1e6), data: d }); ae.encode(a); a.close(); }
+  for (let i = from; i < to; i++) { const f = new VideoFrame(draw(i), { timestamp: Math.round((i - from) * 1e6 / FPS), duration: Math.round(1e6 / FPS) }); ve.encode(f, { keyFrame: (i - from) % 60 === 0 }); f.close(); onProgress((i - from + 1) / (to - from)); while (ve.encodeQueueSize > 4) await new Promise(r => setTimeout(r, 2)); if (i % 5 === 0) await new Promise(r => setTimeout(r)); if (err) throw err; }
+  await ve.flush(); await ae.flush(); mux.finalize(); if (err) throw err; return { blob: new Blob([target.buffer], { type: mp4 ? 'video/mp4' : 'video/webm' }), ext: mp4 ? 'mp4' : 'webm' };
+}

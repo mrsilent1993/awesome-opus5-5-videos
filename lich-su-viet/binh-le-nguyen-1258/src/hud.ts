@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { CALLOUTS, COL, GROUPS, HEIGHT, KING_LANDING, PHASES, TEXT, WIDTH } from './battle.config';
 import { S, type Sim } from './sim';
-import { clamp, h2, ss } from './util';
+import { clamp, h2, lerp, ss } from './util';
 import type { View } from './view';
 const L = 60, R = 940, TOP = 148, BOT = 1570, UIF = '"Be Vietnam Pro"', MONO = '"JetBrains Mono"', W85 = 'rgba(255,255,255,.88)';
 const FONTS = [`800 64px ${UIF}`, `700 30px ${UIF}`, `600 34px ${UIF}`, `500 24px ${UIF}`, `700 26px ${MONO}`, `500 24px ${MONO}`];
@@ -50,7 +50,7 @@ export class Hud {
     const c = this.c, a = sim.a, B = this.boxes; B.length = 0; c.font = `700 25px ${UIF}`;
     for (const q of CALLOUTS) {
       if (t < q.from || t > q.to || B.length >= 3) continue; let x = KING_LANDING[0] + 48, y = 2, z = KING_LANDING[1] + 14;
-      if (q.on !== 'landing') { const k = GROUPS.findIndex(g => g.id === q.on); let i = sim.start[k]; if (q.on === 'voi') i = sim.firstEle; x = a.x[i]; z = a.z[i]; y = a.y[i] + (q.on === 'voi' || q.on === 'vua' ? 6 : 4); if ((q.on === 'vua' && sim.sc[1]) || (q.on === 'le-phu-tran' && sim.sc[7])) { const b = q.on === 'vua' ? 0 : 0; x = sim.b.bx[b]; z = sim.b.bz[b]; y = 4; if (q.on === 'le-phu-tran') continue; } if (a.st[i] === S.GONE) continue; }
+      if (q.on !== 'landing') { const k = GROUPS.findIndex(g => g.id === q.on); let i = sim.start[k]; if (q.on === 'voi') i = sim.firstEle; x = a.x[i]; z = a.z[i]; y = a.y[i] + (q.on === 'voi' || q.on === 'vua' ? 6 : 4); if ((q.on === 'vua' && sim.sc[1]) || (q.on === 'le-phu-tran' && sim.sc[7])) { const b = q.on === 'vua' ? 0 : 0; const w = sim.kingWalk(t); x = lerp(x, sim.b.bx[b], w); z = lerp(z, sim.b.bz[b], w); y = 4; if (q.on === 'le-phu-tran') continue; } if (a.st[i] === S.GONE) continue; }
       const v = this.v.set(x, y, z).project(view.cam); if (v.z > 1 || Math.abs(v.x) > .96 || v.y > .55 || v.y < -.4) continue; const px = (v.x * .5 + .5) * WIDTH, py = (.5 - v.y * .5) * HEIGHT, w = c.measureText(q.text).width + 26, al = Math.min(ss(q.from, q.from + .35, t), 1 - ss(q.to - .3, q.to, t)); let bx = clamp(px + 46, L, R - w), by = clamp(py - 120, 440, 1230); if (bx < px - w * .5) by -= 10; B.push({ a: al, x: bx, y: by, w, px, py, text: q.text, side: q.side });
     }
     for (let k = 0; k < 6; k++) for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) { const p = B[i], q = B[j]; if (p.x < q.x + q.w + 10 && q.x < p.x + p.w + 10 && Math.abs(p.y - q.y) < 54) { const d = (54 - Math.abs(p.y - q.y)) / 2 + .5, s = p.y <= q.y ? 1 : -1; p.y -= d * s; q.y += d * s; } }

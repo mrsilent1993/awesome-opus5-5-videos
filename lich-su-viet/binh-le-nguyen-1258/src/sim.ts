@@ -183,7 +183,7 @@ export class Sim {
     const p = this.p; for (let k = 0; k < NP; k++) if (p.plife[k] > 0) { p.page[k] += DT; if (p.page[k] > p.plife[k]) { p.plife[k] = 0; continue; } p.px[k] += p.pvx[k] * DT; p.py[k] += p.pvy[k] * DT; p.pz[k] += p.pvz[k] * DT; if (p.pkd[k] === 1 || p.pkd[k] === 3) p.pvy[k] -= 9.8 * DT; else { p.pvx[k] = lerp(p.pvx[k], .9, .03); p.pvz[k] = lerp(p.pvz[k], .3, .03); p.pvy[k] *= .975; } }
     for (let c = 0; c < this.foam.length; c++) if (this.foam[c] > 0) this.foam[c] = this.foam[c] < .01 ? 0 : this.foam[c] * .962;
     // king boards, planks go up
-    if (!this.sc[1] && ((t > SCRIPT.planksUp - 1 && Math.hypot(a.x[this.kingI] - KING_LANDING[0], a.z[this.kingI] - KING_LANDING[1]) < 9) || t > SCRIPT.kingSails)) this.sc[1] = 1; if (!this.sc[7] && t > SCRIPT.kingSails - .5) this.sc[7] = 1; if (this.sc[1]) this.sc[2] = Math.min(1, this.sc[2] + DT * 1.3);
+    if (!this.sc[1] && ((t > SCRIPT.planksUp - 1 && Math.hypot(a.x[this.kingI] - KING_LANDING[0], a.z[this.kingI] - KING_LANDING[1]) < 9) || t > SCRIPT.kingSails)) this.sc[1] = t; /* the moment the king steps down */ if (!this.sc[7] && t > SCRIPT.kingSails - .5) this.sc[7] = 1; if (this.sc[1] && t > this.sc[1] + 1.1) this.sc[2] = Math.min(1, this.sc[2] + DT * 1.3);
     this.track(.16); if ((n0 & 3) === 0) this.strength(); this.sc[0]++;
   }
   private spook(i: number) { const a = this.a; a.st[i] = S.PANIC; a.tm[i] = i === this.firstEle ? .5 : .5 + 2 * h2(i, 51); }
@@ -192,6 +192,8 @@ export class Sim {
     if (best < 0) { a.cd[i] = Math.min(a.cd[i], .5); return; } const T = Math.sqrt(bd) / 52 + .25, e = h2(i, n + 3) - .5, f = h2(i, n + 4) - .5; this.shoot(a.x[i], a.y[i] + 2.2, a.z[i], a.x[best] + a.vx[best] * T + e * 3, a.z[best] + a.vz[best] * T + f * 3, T, 0);
   }
   private feet(i: number) { const a = this.a; let best = this.eles[0], bd = 1e9; for (const j of this.eles) { if (this.type[j] !== 2) continue; const d = ((a.x[j] - a.x[i]) ** 2 + (a.z[j] - a.z[i]) ** 2) * (.25 + 1.5 * h2(i, j)); if (d < bd) { bd = d; best = j; } } for (let q = 0; q < 2; q++) this.shoot(a.x[i], a.y[i] + 2.4, a.z[i], a.x[best] + (h2(i, 61 + q) - .5) * 6, a.z[best] - 1 + (h2(i, 63 + q) - .5) * 6, SCRIPT.volleyFlight + h2(i, 65) * .25, 1, q * .22); }
+  /** the king on foot from his elephant to the boat: 0 at the elephant, 1 aboard */
+  kingWalk(t: number) { return this.sc[1] ? Math.min(1, Math.max(0, (t - this.sc[1]) / 1.6)) : 0; }
   private atBoats(i: number, n: number) { const a = this.a, b = this.b, king = h2(i, n) < .4 && this.sc[1] > 0, k = king ? 0 : 1 + Math.floor(h2(i, n + 1) * 39); const T = 1 + Math.hypot(b.bx[k] - a.x[i], b.bz[k] - a.z[i]) / 85; if (T > 3) return; this.shoot(a.x[i], a.y[i] + 2.4, a.z[i], b.bx[k] + Math.sin(b.byaw[k]) * b.bv[k] * T + (h2(i, n + 2) - .5) * 10, b.bz[k] + Math.cos(b.byaw[k]) * b.bv[k] * T + (h2(i, n + 3) - .5) * 9, T, 0); }
   private arrows(t: number, n0: number) {
     const r = this.ar, a = this.a, cs = this.cs, ci = this.ci;
